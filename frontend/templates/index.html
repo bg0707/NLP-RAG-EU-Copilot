@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EU Legal Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+
+  <body>
+
+    <!-- Answer / history -->
+    <div class="chat-wrapper">
+      <div class="chat-container">
+
+        {% if question %}
+        <div class="user-prompt">
+          <span>{{ question }}</span>
+        </div>
+        {% endif %}
+
+        {% if answer %}
+        <div class="assistant-answer">
+          {{ answer | safe }}
+        </div>
+        {% endif %}
+
+      </div>
+    </div>
+
+    <!-- Input -->
+    <form method="POST" action="/ask" class="ask-wrapper">
+      <div class="ask-card">
+        <input
+          type="text"
+          name="question"
+          placeholder="Ask anything about EU law, regulations, or compliance…"
+          required
+        />
+        <button class="send-btn" type="submit">→</button>
+      </div>
+    </form>
+
+  </body>
+</html>
