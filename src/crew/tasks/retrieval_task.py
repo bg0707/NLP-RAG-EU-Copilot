@@ -1,20 +1,18 @@
 from crewai import Task
+from src.crew.agents.retrieval_agent import retrieval_agent
+from src.crew.tools.legal_retrieval_tool import LegalRetrievalTool
 
-retrieval_prompt = """
-Given the reformulated legal question:
+# define the retrieval task factory
+def retrieval_task_factory(retriever):
+    retrieval_tool = LegalRetrievalTool(retriever)
 
-{reformulated_question}
-
-Use the retrieval tool to fetch the most relevant EU law passages.
-Return ONLY the JSON output from the retrieval tool.
-"""
-
-class RetrievalTask(Task):
-    def __init__(self, agent, question):
-        super().__init__(
-            description=retrieval_prompt.format(
-                reformulated_question=question
-            ),
-            expected_output="JSON object containing retrieved EU law chunks.",
-            agent=agent
-        )
+    return Task(
+        description=(
+            "Retrieve the 3-7 most relevant EU legal provisions "
+            "based on the legal issue identified in the previous step."
+        ),
+        expected_output="List of relevant EU legal articles with metadata.",
+        agent=retrieval_agent,
+        tools=[retrieval_tool],
+        output_key="retrieved_documents"
+    )

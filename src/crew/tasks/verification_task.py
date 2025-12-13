@@ -1,33 +1,15 @@
 from crewai import Task
+from src.crew.agents.verification_agent import verification_agent
 
-VERIFICATION_PROMPT = """
-You must verify the correctness and grounding of a legal answer.
+# define the verification task
+verification_task = Task(
+    description=(
+        "Review the legal reasoning produced in the previous step. "
+        "Check for unsupported claims or incorrect citations. "
+        "Return a corrected or confirmed answer."
+    ),
+    expected_output="Verified legal answer.",
+    agent=verification_agent,
+    output_key="final_answer"
+)
 
-INPUTS:
-1. Retrieved legal sources (the ONLY sources allowed):
-{sources}
-
-2. Legal answer to verify:
-{answer}
-
-RETURN ONLY a JSON object:
-
-{{
- "is_grounded": true/false,
- "hallucinations": [],
- "citation_errors": [],
- "corrections": "",
- "final_answer": ""
-}}
-"""
-
-class VerificationTask(Task):
-    def __init__(self, agent, answer, sources):
-        super().__init__(
-            description=VERIFICATION_PROMPT.format(
-                answer=answer,
-                sources=sources
-            ),
-            expected_output="A JSON verification report with a final_answer field.",
-            agent=agent
-        )

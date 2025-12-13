@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#1E4DB7"        # EU blue
+backgroundColor = "#F7F9FC"     # soft academic background
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C1C1C"
+font = "sans serif"

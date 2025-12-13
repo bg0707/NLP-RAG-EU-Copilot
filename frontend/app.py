@@ -1,36 +1,40 @@
-import sys
-sys.dont_write_bytecode = True
-
-
 from flask import Flask, render_template, request
-from src.crew.crew import LegalCrew
-from src.crew.tools.chroma_retrieval_tool import chroma_retrieval_tool
-
+from chromadb import PersistentClient
+from src.crew.crew import build_crew
 
 app = Flask(__name__)
 
-# Initialize retrieval tool + crew
-retrieval_tool = chroma_retrieval_tool  # it's already a tool
-legal_crew = LegalCrew(retrieval_tool=retrieval_tool)
+# Load vector database once
+client = PersistentClient(path="db/chroma")
+vectorstore = client.get_or_create_collection("eu_law_articles")
 
-@app.route("/", methods=["GET"])
+# Build the crew once
+crew = build_crew(vectorstore)
+
+
+@app.route("/", methods=["GET", "POST"])
 def index():
-    return render_template("index.html")
+    result = None
+    error = None
 
-@app.route("/ask", methods=["POST"])
-def ask():
-    question = request.form["question"]
+    if request.method == "POST":
+        query = request.form["query"]
 
-    # Run multi-agent pipeline
-    result = legal_crew.run(question)
+        try:
+            # Run the crew
+            crew_output = crew.kickoff(inputs={"user_query": query})
 
-    # CrewAI tends to return dict-like structures
-    if isinstance(result, dict):
-        answer = result.get("final_answer", "No answer generated.")
-    else:
-        answer = str(result)
+            # CrewAI returns the final answer in .raw
+            result = {
+                "final_answer": crew_output.raw
+            }
 
-    return render_template("index.html", answer=answer, question=question)
+        except Exception as e:
+            error = str(e)
+            print("Crew execution error:", e)
+
+    return render_template("index.html", result=result, error=error)
+
 
 if __name__ == "__main__":
     app.run(debug=True)
