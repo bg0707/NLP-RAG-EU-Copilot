@@ -1,10 +1,11 @@
 from chromadb import PersistentClient
 from src.embeddings.embedder import embed_chunks
 
+
 def build_chroma_db():
     print("Creating Chroma database...")
 
-    client = PersistentClient(path="embeddings/chroma")
+    client = PersistentClient(path="db/chroma")
 
     collection = client.get_or_create_collection(
         name="eu_law_articles",
@@ -13,7 +14,7 @@ def build_chroma_db():
 
     texts, embeddings, metadatas, ids = embed_chunks()
 
-    print("Storing embeddings in Chroma...")
+    print(f"Storing {len(texts)} embeddings in Chroma...")
     collection.add(
         ids=ids,
         documents=texts,
@@ -21,7 +22,8 @@ def build_chroma_db():
         metadatas=metadatas
     )
 
-    print("done, embeddings stored successfully.")
+    print("Chroma database built successfully.")
+
 
 if __name__ == "__main__":
     build_chroma_db()

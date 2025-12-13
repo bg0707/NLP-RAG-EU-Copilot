@@ -1,30 +1,19 @@
 from crewai import Task
+from src.crew.agents.interpretation_agent import interpretation_agent
 
-prompt = """
-Interpret the user's question about EU law.
-
-Return a JSON object:
-
-{
- "reformulated_question": "...",
- "legal_concepts": [...],
- "legal_domain": "Treaty | Regulation | Directive | GDPR | Case-law | Mixed",
- "ambiguous": true/false,
- "missing_information": "...",
- "article_references": [...]
-}
-
-Rules:
-- Use EU legal terminology.
-- Identify if the question touches multiple domains.
-- DO NOT assume facts not given.
-"""
-
-class InterpretationTask(Task):
-    def __init__(self, agent, question):
-        super().__init__(
-            description=prompt,
-            expected_output="JSON interpretation object",
-            agent=agent,
-            parameters={"question": question}
-        )
+# define the interpretation task
+interpretation_task = Task(
+    description=(
+        "Analyze the user question:\n\n"
+        "{user_query}\n\n"
+        "Return a structured JSON object with:\n"
+        "- jurisdiction\n"
+        "- legal_domain\n"
+        "- legal_issue\n"
+        "- key_concepts\n"
+        "- retrieval_query"
+    ),
+    expected_output="Structured JSON describing the legal issue.",
+    agent=interpretation_agent,
+    output_key="interpretation_output"
+)

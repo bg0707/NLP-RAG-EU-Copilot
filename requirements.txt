@@ -6,3 +6,7 @@ sentence-transformers
 python-dotenv
 tqdm
 crewai_tools
+litellm
+streamlit
+fastapi
+uvicorn

@@ -1,25 +1,16 @@
 from crewai import Agent
-from src.crew.llm import llm_groq
+from src.crew.llm import get_llm
 
-
-# define a reasoning agent 
-class ReasoningAgent(Agent):
-    def __init__(self):
-        super().__init__(
-            role="EU Legal Reasoning Expert",
-            goal=(
-                "Provide a rigorous, structured legal analysis based on retrieved EU law. "
-                "Use treaties, regulations, directives, GDPR, and case law summaries "
-                "to construct a grounded and verifiable argument. "
-                "You must use the following structure: Issue, Legal Provisions, Interpretation, "
-                "Application, Conclusion, Citations."
-            ),
-
-            backstory=(
-                "You are an expert in EU legislative interpretation and case law analysis. "
-                "Your reasoning mimics legal scholarship and avoids hallucinations. "
-                "Everything must be grounded in the retrieved legal sources."
-            ),
-            llm=llm_groq,
-            allow_delegation=False
-        )
+# define the reasoning agent
+reasoning_agent = Agent(
+    role="Legal Reasoning Agent",
+    goal="Apply EU law to a factual scenario using retrieved legal texts.",
+    backstory=(
+        "You are an EU legal reasoning assistant. "
+        "You strictly rely on provided legal sources. "
+        "You explain legal reasoning step by step."
+    ),
+    llm=get_llm(),
+    verbose=True,
+    allow_delegation=False
+)
