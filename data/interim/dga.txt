@@ -1,0 +1,1875 @@
+I
+(Legislative acts)
+REGUL ATIONS
+REGUL ATION (EU) 2022/868 OF THE EUR OPEAN PARLIAMENT AND OF THE COUNCIL 
+of 30 May 2022
+on European data governance and amending Regulation (EU) 2018/1724 (Dat a Governance Act) 
+(Text with EEA relevance) 
+THE EUR OPEAN PARLIAMENT AND THE COUNCIL OF THE EUR OPEAN UNION,
+Havi ng regar d to the Treaty on the Functioning of the European Union, and in particular Article 114 thereof,
+Havi ng regar d to the proposal from the European Commission,
+After transmission of the draf t legislative act to the national parliaments,
+Havi ng regar d to the opinion of the European Economic and Social Committee (1),
+After consulting the Committ ee of the Regions,
+Acting in accordance with the ordinar y legislative procedure (2),
+Whereas:
+(1) The Treaty on the Functioning of the European Union (TFEU) provides for the establishment of an internal mark et 
+and the institution of a system ensur ing that competition in the internal mark et is not distor ted. The establishment 
+of common rules and practices in the Member States relating to the development of a framewor k for data 
+governance should contr ibute to the achievement of those objectives, while fully respecting fundamental rights. It 
+should also guarantee the strengthening of the open strateg ic auton omy of the Union while fosteri ng intern ational 
+free flow of data.
+(2) Over the last decade, digital technologies have transf ormed the econom y and society , affecting all sectors of activity 
+and daily life. Data is at the centre of that transf ormation: data-dr iven innovati on will bring enor mous benefits to 
+both Union citizens and the econom y, for example by improving and personalising medicine, providing new 
+mobility , and contr ibuting to the communication of the Commission of 11 December 2019 on the European Green 
+Deal. In order to mak e the data-dr iven econom y inclusive for all Union citizens, particular attention must be paid to 
+reducing the digital divide, boosting the participation of women in the data economy and fosteri ng cutting-edg e 
+European exper tise in the technology sector . The data econom y has to be built in a way that enables under takings, 
+in particular micro, small and medium-sized enterprises (SMEs), as defined in the Annex to Commission 
+Recommendation 2003/361/EC (3), and start-ups to thrive, ensur ing data access neutrality and data portability and 
+inter operability , and avoiding lock -in effects. In its communication of 19 Febr uary 2020 on a European strategy for 
+data (the ‘European strateg y for data’), the Commission descr ibed the vision of a common European data space, 
+meaning an internal mark et for data in which data could be used irrespective of its physical storage location in the 
+Union in compl iance with applicable law, which, inter alia, could be pivota l for the rapid development of artificial 
+intellig ence technologies.
+(1)OJ C 286, 16.7.2021, p. 38.
+(2)Position of the European Parliament of 6 Apr il 2022 (not yet published in the Official Jour nal) and decision of the Council of 16 May 
+2022.
+(3)Commission Recommendation 2003/361/EC of 6 May 2003 concer ning the defin ition of micro, small and medium-sized enterpr ises 
+(OJ L 124, 20.5.2003, p. 36).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/1  
+The Commission also called for the free and safe flow of data with third countr ies, subject to excep tions and 
+restr ictions for public secur ity, public order and other legitimate public policy objectives of the Union, in line with 
+internati onal oblig ations, including on fundamental rights. In order to turn that vision into reality , the Commission 
+proposed establishing domain-specific common European data spaces for data shar ing and data pooling. As 
+proposed in the European strateg y for data, such common European data spaces could cover areas such as health, 
+mobility , manufa ctur ing, financial services, energy or agriculture, or a combination of such areas, for example 
+energy and climate , as well as thematic areas such as the European Green Deal or European data spaces for public 
+administration or skills. Common European data spaces should mak e data findable, accessible, interoperable and 
+re-usable (the ‘FAIR data principles’), while ensur ing a high level of cybersecur ity. Where there is a level playing field 
+in the data econom y, under takings compet e on quality of services, and not on the amount of data they control. For 
+the purposes of the design, creation and maint enance of the level playing field in the data economy , sound 
+governance is needed in whic h relevant stakeholders of a common European data space need to participate and be 
+represente d.
+(3) It is necessar y to improve the conditions for data shar ing in the internal market, by creating a harmonised 
+framewor k for data exchanges and laying down certain basic requirements for data govern ance, paying specifi c 
+attenti on to facilitating cooperation between Member State s. This Regulation should aim to develop further the 
+borderless digital internal mark et and a human-centr ic, trustwor thy and secure data society and econom y. Sect or- 
+specifi c Union law can develop, adapt and propose new and compl ementar y elements, depending on the 
+specifi cities of the sector , such as the Union law envisaged on the European health data space and on access to 
+vehicle data. Moreover , certain sector s of the econom y are already regulate d by sector -specifi c Union law, which 
+includes rules relating to the shar ing of or access to data across borders or across the Union, for example 
+Directive 2011/24/EU of the European Parliament and of the Council (4)in the context of the European health data 
+space, and relevant legislative acts in the field of transpor t, such as Regulations (EU) 2019/1239 (5)and 
+(EU) 2020/1056 (6)and Directive 2010/40/EU (7)of the European Parliament and of the Council in the context of 
+the European mobility data space.
+(4)Directive 2011/24/EU of the European Parliament and of the Council of 9 March 2011 on the application of patients’ rights in cross- 
+border healthcare (OJ L 88, 4.4.2011, p. 45).
+(5)Regulation (EU) 2019/1239 of the European Parliament and of the Council of 20 June 2019 establishing a European Mar itime Sing le 
+Windo w environment and repealing Directive 2010/65/EU (OJ L 198, 25.7.2019, p. 64).
+(6)Regulation (EU) 2020/1056 of the European Parliament and of the Council of 15 July 2020 on electronic freight transpor t 
+information (OJ L 249, 31.7.2020, p. 33).
+(7)Directive 2010/40/EU of the European Parliament and of the Council of 7 July 2010 on the framework for the deplo yment of 
+Intelligent Transpor t Syst ems in the field of road transpor t and for interfaces with other modes of transpor t (OJ L 207, 6.8.2010, p. 1).EN Offi cial Jour nal of the European Union L 152/2 3.6.2022  
+This Regulation should theref ore be without prejudice to Regulations (EC) No 223/2009 (8), (EU) 2018/858 (9)and 
+(EU) 2018/1807 (10)as well as Directives 2000/31/EC (11), 2001/29/EC (12), 2004/48/EC (13), 2007/2/EC (14), 
+2010/40/EU, (EU) 2015/849 (15), (EU) 2016/943 (16), (EU) 2017/1132 (17), (EU) 2019/790 (18)and 
+(EU) 2019/1024 (19)of the European Parliament and of the Council and any other sector -specifi c Union law that 
+regulates access to and re-use of data. This Regulation should be without prejudice to Union and national law on 
+the access to and use of data for the purpose of the prevention, investigation, detec tion or prosecution of criminal 
+offences or the executi on of criminal penalties, as well as internati onal cooperation in that context.
+This Regulation should be without prejudice to the compet ences of the Member States with regard to their activities 
+concer ning public secur ity, defence and national secur ity. The re-use of data protect ed for such reasons and held by 
+public sector bodies, including data from procurement procedures falling within the scope of Directive 2009/81/EC 
+of the European Parliament and of the Council (20), should not be covered by this Regulation. A horizontal regime 
+for the re-use of certain categor ies of prot ected data held by public sector bodies, the provision of data 
+interm ediation services and of services based on data altruism in the Union should be established. Specifi c 
+character istics of diffe rent sector s may require the design of sectoral data-based systems, while building on the 
+requirements of this Regulation. Data intermediati on services providers that meet the requirements laid down in 
+this Regulation should be able to use the label ‘data intermediation services provider recognised in the Union’ . Legal 
+persons that seek to suppor t objectives of general interest by making available relevant data based on data altruism at 
+scale and that meet the requirements laid down in this Regulation should be able to register as and use the label ‘data 
+altruism organisation recognised in the Union’. Where sector -specifi c Union or national law requires public sector 
+bodies, such data interm ediation services provid ers or such legal persons (recognised data altruism organisations) to 
+compl y with specific additional technical, administrative or organisational requirements, including through an 
+author isation or certificat ion regime, those provisions of that sector-specific Union or national law should also 
+apply .
+(8)Regulation (EC) No 223/2009 of the European Parliament and of the Council of 11 March 2009 on European statistics and repealing 
+Regulation (EC, Euratom) No 1101/2008 of the European Parliament and of the Council on the transmission of data subject to 
+statistical confidential ity to the Statistical Offi ce of the European Communities, Council Regulation (EC) No 322/97 on Community 
+Statistics, and Council Decision 89/382/EEC, Eurato m establishing a Committee on the Statistical Programmes of the European 
+Communities (OJ L 87, 31.3.2009, p. 164).
+(9)Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of 
+mot or vehicles and their trailers, and of systems, compo nents and separate technical units intended for such vehicles, amending 
+Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (OJ L 151, 14.6.2018, p. 1).
+(10)Regulation (EU) 2018/1807 of the European Parliament and of the Council of 14 November 2018 on a framework for the free flow of 
+non-personal data in the European Union (OJ L 303, 28.11.2018, p. 59).
+(11)Directive 2000/31/EC of the European Parliament and of the Council of 8 June 2000 on certain legal aspects of information society 
+services, in particular electronic commerce, in the Intern al Market (‘Directive on electronic commerce’) (OJ L 178, 17.7.2000, p. 1).
+(12)Directive 2001/29/EC of the European Parliament and of the Council of 22 May 2001 on the harmonisation of certain aspects of 
+copyright and related rights in the information society (OJ L 167, 22.6.2001, p. 10).
+(13)Directive 2004/48/EC of the European Parliament and of the Council of 29 Apr il 2004 on the enforcement of intellectual proper ty 
+rights (OJ L 157, 30.4.2004, p. 45).
+(14)Directive 2007/2/EC of the European Parliament and of the Council of 14 March 2007 establishing an Infrastr ucture for Spatial 
+Information in the European Community (INSPIRE) (OJ L 108, 25.4.2007, p. 1).
+(15)Directive (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of the financial 
+system for the purposes of money launder ing or terrorist financing, amending Regulation (EU) No 648/2012 of the European 
+Parliament and of the Council, and repealing Directive 2005/60/EC of the European Parliament and of the Council and Commission 
+Directive 2006/70/EC (OJ L 141, 5.6.2015, p. 73).
+(16)Directive (EU) 2016/943 of the European Parliament and of the Council of 8 June 2016 on the protection of undisclosed know-ho w 
+and business information (trade secrets) again st their unlawful acquisition, use and disclosure (OJ L 157, 15.6.2016, p. 1).
+(17)Directive (EU) 2017/1132 of the European Parliament and of the Council of 14 June 2017 relating to certain aspects of compan y law 
+(OJ L 169, 30.6.2017, p. 46).
+(18)Directive (EU) 2019/790 of the European Parliament and of the Council of 17 Apr il 2019 on copyright and related rights in the 
+Digital Sing le Market and amending Directives 96/9/EC and 2001/29/EC (OJ L 130, 17.5.2019, p. 92).
+(19)Directive (EU) 2019/1024 of the European Parliament and of the Council of 20 June 2019 on open data and the re-use of public 
+sector information (OJ L 172, 26.6.2019, p. 56).
+(20)Directive 2009/81/EC of the European Parliament and of the Council of 13 July 2009 on the coordination of procedures for the 
+award of certain works contracts, supply contracts and service contracts by contracting author ities or entities in the fields of defence 
+and secur ity, and amending Directives 2004/17/EC and 2004/18/EC (OJ L 216, 20.8.2009, p. 76).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/3  
+(4) This Regulation should be without prejudice to Regulations (EU) 2016/679 (21)and (EU) 2018/1725 (22)of the 
+European Parliament and of the Council and to Directives 2002/58/EC (23)and (EU) 2016/680 (24)of the 
+European Parliament and of the Council and the corresponding provisions of national law, including where 
+personal and non-personal data in a data set are inextr icably linke d. In particular , this Regulation should not be read 
+as creating a new legal basis for the processing of personal data for any of the regulat ed activities, or as amending the 
+information requirements laid down in Regulation (EU) 2016/679. The implementation of this Regulation should 
+not prevent cross-border transfe rs of data in accordance with Chapt er V of Regulation (EU) 2016/679. In the event 
+of a conf lict between this Regulation and Union law on the protection of personal data or national law adopt ed in 
+accordance with such Union law, the relevant Union or national law on the prot ection of personal data should 
+prevail. It should be possible to consider data protection author ities to be compet ent author ities under this 
+Regulation. Where other author ities function as compet ent author ities under this Regulation, they should do so 
+without prejudice to the super visor y powers and compet ences of data prot ection author ities under Regulation 
+(EU) 2016/679.
+(5) Action at Union level is necessar y to increase trust in data shar ing by establishing appropr iate mec hanisms for 
+control by data subjects and data holders over data that relat es to them, and in order to address other barriers to a 
+well-functioning and competitive data-dr iven econom y. That action should be without prejudice to oblig ations and 
+commitments in the intern ational trade agreements concluded by the Union. A Union-wide governance framework 
+should have the objective of building trust among individuals and under takings in relation to data access, control, 
+shar ing, use and re-use, in particular by establishing appropr iate mechanis ms for data subjects to kno w and 
+meaningfully exercise their rights, as well as with rega rd to the re-use of certain types of data held by the public 
+sector bodies, the provision of services by data interm ediation services providers to data subjects, data holders and 
+data users, as well as the collection and processing of data made available for altruistic purposes by natural and legal 
+persons. In particular , more transparency regar ding the purpose of data use and conditions under which data is 
+store d by under takings can help increase trust.
+(6) The idea that data that has been generat ed or collect ed by public sector bodies or other entities at the expense of 
+public budgets should benefit society has been part of Union policy for a long time. Directive (EU) 2019/1024 and 
+sector -specifi c Union law ensure that the public sector bodies make more of the data they produce easily available 
+for use and re-use. However , certain cate gories of data, such as commercially confidential data, data that are subject 
+to statistical confidentiality and data prote cted by intellectual proper ty rights of third parties, including trade secrets 
+and personal data, in public databases are often not made available, not even for research or innovati ve activities in 
+the public interest, despit e such availability being possible in accordance with the applicable Union law, in particular 
+Regulation (EU) 2016/679 and Directives 2002/58/EC and (EU) 2016/680. Due to the sensitivity of such data, 
+certain technical and legal procedural requirements must be met before they are made available, not least in order to 
+ensure the respect of rights others have over such data or to limit the negat ive impa ct on fundamental rights, the 
+principle of non-discr imination and data prot ection. The fulfilment of such requirements is usually time- and 
+knowledg e-inte nsive. This has led to the insuffi cient use of such data. While some Member States are establishing 
+structures, processes or legislation to facilitate that type of re-use, this is not the case across the Union. In order to 
+facilitate the use of data for European research and innovati on by private and public entities, clear conditions for 
+access to and use of such data are needed across the Union.
+(21)Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 Apr il 2016 on the prot ection of natural persons with 
+regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data 
+Protection Regulation) (OJ L 119, 4.5.2016, p. 1).
+(22)Regulation (EU) 2018/1725 of the European Parliament and of the Council of 23 October 2018 on the protection of natural persons 
+with regar d to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of 
+such data, and repealing Regulation (EC) No 45/2001 and Decision No 1247/2002/EC (OJ L 295, 21.11.2018, p. 39).
+(23)Directive 2002/58/EC of the European Parliament and of the Council of 12 July 2002 concer ning the processing of personal data and 
+the protection of privacy in the electronic communications secto r (Directive on privacy and electronic communications) (OJ L 201, 
+31.7.2002, p. 37).
+(24)Directive (EU) 2016/680 of the European Parliament and of the Council of 27 Apr il 2016 on the prot ection of natural persons with 
+regard to the processing of personal data by compet ent author ities for the purposes of the prevention, investig ation, detection or 
+prosecution of criminal offences or the execu tion of criminal penalties, and on the free mov ement of such data, and repealing 
+Council Framework Decision 2008/977/JHA (OJ L 119, 4.5.2016, p. 89).EN Offi cial Jour nal of the European Union L 152/4 3.6.2022  
+(7) There are techniques enabling analyses on databases that contain personal data, such as anonymisation, diffe rential 
+privacy , generalisation, suppression and randomisation, the use of synthetic data or similar methods and other 
+state -of-the-ar t privacy-preser ving methods that could contr ibut e to a more privacy-fr iendly processing of data. 
+Member State s should provid e suppor t to public sector bodies to make optimal use of such techniques, thus making 
+as much data as possible available for shar ing. The application of such techniques, together with comprehensive data 
+prote ction impact assessments and other safeg uards, can contr ibute to more safety in the use and re-use of personal 
+data and should ensure the safe re-use of commercially confidential business data for research, innovati on and 
+statistical purposes. In man y cases the application of such techniques, impact assessments and other safeguards 
+imp lies that data can be used and re-used only in a secure processing environment that is provid ed or controlled by 
+the public sector body . There is exper ience at Union level with such secure processing environments that are used for 
+research on statistical microdata on the basis of Commission Regulation (EU) No 557/2013 (25). In general, insof ar as 
+personal data are concer ned, the processing of personal data should be based upon one or more of the legal bases for 
+processing provid ed in Articles 6 and 9 of Regulation (EU) 2016/679.
+(8) In accordance with Regulation (EU) 2016/679, the principles of data prot ection should not apply to anony mous 
+information, namely information whic h does not relate to an identified or identif iable natural person, or to 
+personal data rendered anonym ous in such a manner that the data subject is not or no longer identif iable. 
+Re-identif ication of data subjects from anony mised datasets should be prohibited. This should not prejudice the 
+possibility to conduct research into anony misation techniques, in particular for the purpose of ensur ing 
+information secur ity, impro ving existing anony misation techniques and contr ibuting to the overall robustness of 
+anony misation, under taken in accordance with Regulation (EU) 2016/679.
+(9) In order to facilita te the protection of personal data and confidential data and to speed up the process of making 
+such data available for re-use under this Regulation, Member States should encourag e public sector bodies to create 
+and make available data in accordance with the principle of ‘open by design and by default’ referred to in Article 
+5(2) of Directive (EU) 2019/1024 and to promot e the creation and the procurement of data in formats and 
+structures that facilitate anonymisation in that regar d.
+(10) The cate gories of data held by public sector bodies which should be subject to re-use under this Regulation fall 
+outside the scope of Directive (EU) 2019/1024 that excludes data whic h is not accessible due to commercial and 
+statistical conf identiality and data that is included in works or other subject matte r over whic h third parties have 
+intellectual proper ty rights. Commercially conf idential data includes data prot ected by trade secrets, prote cted 
+know-ho w and any other information the undue disclosure of which would have an impact on the mark et position 
+or financial health of the under taking. This Regulation should apply to personal data that fall outside the scope of 
+Directive (EU) 2019/1024 insofa r as the access regime excl udes or restr icts access to such data for reasons of data 
+prote ction, privacy and the integrit y of the individual, in particular in accordance with data prote ction rules. The 
+re-use of data, whic h may contain trade secrets, should take place without prejudice to Directive (EU) 2016/943, 
+which sets out the framework for the lawful acquisition, use or disclosure of trade secrets.
+(11) This Regulation should not creat e an oblig ation to allow the re-use of data held by public sector bodies. In particular , 
+each Member State should theref ore be able to decide whether data is made accessible for re-use, also in term s of the 
+purposes and scope of such access. This Regulation should compl ement and be without prejudice to more specifi c 
+oblig ations on public sector bodies to allow re-use of data laid down in sector -specifi c Union or national law. Public 
+access to official documents may be considered to be in the public inter est. Taking into account the role of public 
+access to official documents and transparency in a democratic society , this Regulation should also be without 
+prejudice to Union or national law on granting access to and disclosing offici al documents. Access to official 
+documents may in particular be granted in accordance with national law without imposing specifi c conditions or 
+by impos ing specif ic conditions that are not provided by this Regulation.
+(25)Commission Regulation (EU) No 557/2013 of 17 June 2013 implem enting Regulation (EC) No 223/2009 of the European Parliament 
+and of the Council on European Statistics as regar ds access to confidential data for scientific purposes and repealing Commission 
+Regulation (EC) No 831/2002 (OJ L 164, 18.6.2013, p. 16).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/5  
+(12) The re-use regime provided for in this Regulation should apply to data the supply of which forms part of the public 
+tasks of the public sector bodies concer ned under law or other binding rules in the Member State s. In the absence of 
+such rules, the public task s should be defined in accordance with common administrative practice in the 
+Member States, provid ed that the scope of the public task s is transparent and subject to review . The public tasks 
+could be defined general ly or on a case-by-ca se basis for individual public sector bodies. As public under takings are 
+not covered by the definition of public sector body , the data held by public under takings should not be covered by 
+this Regulation. Data held by cultural establishments, such as librar ies, archives and museums as well as orch estras, 
+operas, ballets and theatres, and by educational establishments should not be covered by this Regulation since the 
+works and other documents they hold are predominantly covered by third party intellectual proper ty rights. 
+Research-perf orming orga nisations and researc h-funding organisations could also be organised as public sector 
+bodies or bodies governed by public law.
+This Regulation should apply to such hybrid orga nisations only in their capacity as research-pe rforming 
+organisations. If a researc h-perform ing organisation holds data as a part of a specifi c public-pr ivate association with 
+private sector organisations or other public sector bodies, bodies govern ed by public law or hybrid research - 
+performin g organisations, i.e. organised as either public sector bodies or public under takings, with the main 
+purpose of pursuing researc h, those data should also not be covered by this Regulation. Where relevant, 
+Member State s should be able to apply this Regulation to public under takings or private under takings that exer cise 
+public sector duties or provide services of general inter est. The exchang e of data, purely in pursuit of their public 
+tasks, among public sector bodies in the Union or between public sector bodies in the Union and public sector 
+bodies in third countr ies or internati onal organisations, as well as the exchange of data between researche rs for 
+non-commercial scientifi c research purposes, should not be subject to the provisions of this Regulation concer ning 
+the re-use of certain cate gories of prote cted data held by public sector bodies.
+(13) Public sector bodies should compl y with competition law when establishing the principles for re-use of data they 
+hold, avoiding the conclusion of agreements whic h might have as their objective or effect the creation of excl usive 
+rights for the re-use of certain data. Such agreements should be possible only where justif ied and necessar y for the 
+provision of a service or the supply of a product in the general interest. This may be the case where the excl usive 
+use of the data is the only way to maximise the societal benefits of the data in question, for example where there is 
+only one entity (which has specialised in the processing of a specific dataset) capable of providing the service or 
+supplying the product which allows the public sector body to provi de a service or supply a product in the general 
+inter est. Such arrang ements should, however , be concluded in accordance with applicable Union or national law 
+and be subject to regular review based on a mark et analysis in order to ascer tain whether such excl usivity continues 
+to be necessar y. In addition, such arrang ements should compl y with the relevant State aid rules, as appropr iate, and 
+should be concluded for a limited duration whic h should not exceed 12 months. In order to ensure transparency , 
+such exclusive agreements should be published online, in a form that complies with relevant Union law on public 
+procurement. Where an excl usive right to re-use data does not compl y with this Regulation, that excl usive right 
+should be invalid.
+(14) Prohibit ed exclusive agreements and other practices or arrang ements pertaining to the re-use of data held by public 
+sector bodies whic h do not expressly grant exclusive rights but which can reasonably be expect ed to restr ict the 
+availability of data for re-use that have been concluded or were already in place before the date of entr y into force of 
+this Regulation should not be renewed after the expir y of their term . In the case of indef inite or longer -term 
+agreements, they should be term inated within 30 months of the date of entr y into force of this Regulation.
+(15) This Regulation should lay down conditions for re-use of prot ected data that apply to public sector bodies designate d 
+as compet ent under national law to grant or refuse access for re-use, and whic h are without prejudice to rights or 
+oblig ations concer ning access to such data. Those conditions should be non-discr iminator y, transparent, 
+propor tionat e and objectively justif ied, while not restr icting competition, with a specifi c focus on promoting access 
+to such data by SMEs and start-ups. The conditions for re-use should be designed in a manner promoting scientifi c 
+research so that, for examp le, privileging scientific researc h should, as a rule, be considered to be non- 
+discr iminato ry. Public sector bodies allowing re-use should have in place the technical means necessar y to ensure 
+the prot ection of rights and inter ests of third parties and should be empo wered to request the necessar y 
+information from the re-user . Conditions attac hed to the re-use of data should be limited to what is necessar y to 
+preser ve the rights and interests of third parties in the data and the integrity of the information technology and 
+communication systems of the public sector bodies. Public sector bodies should apply conditions whic h best serve 
+the interests of the re-user without leading to a dispropor tionat e burden on the public sector bodies. Conditions EN Offi cial Jour nal of the European Union L 152/6 3.6.2022  
+attache d to the re-use of data should be designed to ensure effective safeg uards with regard to the protect ion of 
+personal data. Before transmission, personal data should be anonym ised, in order not to allow the identification of 
+the data subjects, and data containing commercially confidential information should be modifi ed in such a way that 
+no conf idential information is disclosed. Where the provision of anony mised or modified data would not respond to 
+the needs of the re-user , subject to fulfilling any requirements to carry out a data prot ection imp act assessment and 
+consult the super visor y author ity pursuant to Articles 35 and 36 of Regulation (EU) 2016/679 and where the risks 
+to the rights and inter ests of data subjects have been found to be minimal, on-premise or remot e re-use of the data 
+within a secure processing envi ronment could be allowed.
+This could be a suitable arrang ement for the re-use of pseudonymised data. Data analyses in such secure processing 
+environments should be super vised by the public sector body , so as to protect the rights and interests of third parties. 
+In particular , personal data should be transmitted to a third party for re-use only where a legal basis under data 
+prote ction law allows such transmission. Non-personal data should be transmitte d only where there is no reason to 
+believe that the combination of non-personal data sets would lead to the identif ication of data subjects. This should 
+also apply to pseudonymised data which retain their status as personal data. In the event of the reidentification of 
+data subjects, an obligation to notify such a data breach to the public sector body should apply in addition to an 
+oblig ation to notify such a data breac h to a super visor y author ity and to the data subject in accordance with 
+Regulation (EU) 2016/679. Where relevant, the public sector bodies should facilitat e the re-use of data on the basis 
+of the consent of data subjects or the permission of data holders on the re-use of data pertaining to them through 
+adequate technical means. In that respect, the public sector body should make best efforts to provi de assistance to 
+poten tial re-users in seeking such consent or permission by establishing technical mechani sms that permit 
+transmitting requests for consent or permission from re-users, where practically feasible. No contact information 
+should be given that allows re-users to contact data subjects or data holders directly . Where the public sector body 
+transmits a request for consent or permission, it should ensure that the data subject or data holder is clearly 
+informed of the possibility to refuse consent or permission.
+(16) In order to facilitate and encourage the use of data held by public sector bodies for the purposes of scientifi c 
+research, public sector bodies are encourage d to develop a harmonised approac h and harmonised processes to 
+make that data easily accessible for the purposes of scientific researc h in the public inter est. That could mean, inter 
+alia, creating streamlined administrative procedures, standardised data formatting, informative metadata on the 
+methodological and data collection choices and standardised data fields that enable the easy joining of data sets 
+from different public sector data sources where relevant for the purposes of analysis. The objective of those 
+practices should be to promote the publicly funded and produced data for the purposes of scientifi c research in 
+accordance with the principle of ‘as open as possible, as closed as necessar y’.
+(17) The intellectual proper ty rights of third parties should not be affect ed by this Regulation. This Regulation should 
+neither affect the existen ce or ownership of intellectual proper ty rights of public sector bodies nor limit the exercise 
+of those rights in any way. The oblig ations imposed in accordance with this Regulation should apply only insof ar as 
+they are compati ble with internati onal agreements on the prote ction of intellectual proper ty rights, in particular the 
+Berne Convention for the Protection of Liter ary and Artistic Works (Ber ne Convention), the Agreement on Trade- 
+relat ed Aspects of Intellectual Proper ty Rights (TRIPS Agreement) and the World Intellectual Proper ty Org anization 
+Cop yright Treaty (WCT), and Union or national intellectual proper ty law. Public sector bodies should, howe ver, 
+exer cise their copyright in a way that facilitates re-use.
+(18) Data subject to intellectual proper ty rights as well as trade secrets should be transmitte d to a third party only where 
+such transmission is lawful by virtue of Union or national law or with the agreement of the rights holder . Where 
+public sector bodies are holders of the right of the make r of a database provi ded for in Article 7(1) of Directive 96/ 
+9/EC of the European Parliament and of the Council (26)they should not exer cise that right in order to prevent the 
+re-use of data or to restr ict re-use beyond the limits set by this Regulation.
+(26)Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases (OJ L 77, 
+27.3.1996, p. 20).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/7  
+(19) Under takings and data subjects should be able to have conf idence in the fact that the re-use of certain catego ries of 
+prote cted data which are held by the public sector bodies will take place in a manner that respects their rights and 
+inter ests. Additional safeg uards should theref ore be put in place for situations in which the re-use of such public 
+sector data takes place on the basis of a processing of the data outside the public sector, such as a requirement that 
+public sector bodies ensure that the rights and interests of natural and lega l persons are fully prote cted, in particular 
+with regar d to personal data, commercially sensitive data and intellectual proper ty rights, in all cases, including 
+where such data is transferred to third countr ies. Public sector bodies should not allow the re-use of information 
+store d in e-health applications by insurance under takings or any other service provi der for the purpose of 
+discr iminating in the setting of prices, as this would run counter to the fundamental right of access to health.
+(20) Further more, in order to preser ve fair competition and the open mark et economy it is of the utmost importance to 
+safeg uard prote cted data of non-personal nature, in particular trade secrets, but also non-personal data representing 
+conte nt protect ed by intellectual proper ty rights from unlawful access that may lead to intellectual proper ty thef t or 
+industr ial espionage . In order to ensure the prot ection of the rights or interests of data holders, it should be possible 
+to transfe r non-personal data which is to be prot ected from unlawful or unauthor ised access in accordance with 
+Union or national law and which is held by public sector bodies to third countr ies, but only where appropr iate 
+safeg uards for the use of data are provid ed. Such appropr iate safeguards should include a requirement that the 
+public sector body transmit prot ected data to a re-user only if that re-user mak es contractual commitments in the 
+inter est of the prote ction of the data. A re-user that intends to transfer the protect ed data to a third countr y should 
+compl y with the obligations laid down in this Regulation even after the data has been transferred to the third 
+countr y. To ensure the proper enforcement of such oblig ations, the re-user should also accep t the jurisdiction of the 
+Member State of the public sector body that allowed the re-use for the judicial settlement of dispute s.
+(21) Appropr iate safeguards should also be considered to be implemented where, in the third countr y to which non- 
+personal data is being transfe rred, there are equivalent measures in place whic h ensure that data benefi t from a level 
+of protection similar to that applicable by means of Union law, in particular with regard to the protection of trade 
+secrets and intellectual proper ty rights. To that end, the Commission should be able to declare, by means of 
+imp lementing acts, where justified because of the substantial number of requests across the Union concer ning the 
+re-use of non-personal data in specific third countr ies, that a third countr y provid es a level of prot ection that is 
+essentially equivalent to that provided by Union law. The Commission should assess the necessity of such 
+imp lementing acts on the basis of information provid ed by the Member State s through the European Data 
+Innovatio n Board. Such implementing acts would reassure public sector bodies that re-use of data held by public 
+sector bodies in the third countr y concer ned would not compr omise the protect ed nature of that data. The 
+assessment of the level of prot ection afforded in the third countr y concer ned should, in particular , take into 
+consideration the relevant general and sector al law, including on public secur ity, defence, national secur ity and 
+criminal law, concer ning access to and prot ection of non-personal data, any access by the public sector bodies of 
+that third countr y to the data transferr ed, the existence and effective functioning of one or more independent 
+super visor y author ities in the third countr y with responsibility for ensur ing and enforcing compl iance with the 
+lega l regime ensur ing access to such data, the third countr y’s internati onal commitments regar ding the prot ection 
+of data, or other obligations arising from legally binding conven tions or instr uments as well as from its 
+participation in multilateral or regional systems.
+The existence of effective legal remedies for data holders, public sector bodies or data intermediati on services 
+provid ers in the third countr y concer ned is of particular impor tance in the context of the transfe r of non-personal 
+data to that third countr y. Such safeguards should theref ore include the availability of enforceable rights and of 
+effective legal remedies. Such implementing acts should be without prejudice to any legal oblig ation or contractual 
+arrange ments already under taken by a re-user in the interest of the prote ction of non-personal data, in particular 
+industr ial data, and to the right of public sector bodies to oblig e re-users to compl y with conditions for re-use, in 
+accordance with this Regulation.
+(22) Some third countr ies adopt laws, regulations and other legal acts whic h aim to directly transfe r or provid e 
+governmental access to non-personal data in the Union under the control of natural and lega l persons under the 
+jurisdiction of the Member States. Decisions and judgments of third-countr y cour ts or tribunals or decisions of 
+third-countr y administrative author ities requir ing such transfer of or access to non-personal data should be 
+enforceable where they are based on an international agreement, such as a mutual legal assistance treaty , in force 
+between the requesting third countr y and the Union or a Member State. In some cases, situations may arise where EN Offi cial Jour nal of the European Union L 152/8 3.6.2022  
+the oblig ation to transfer or provide access to non-personal data arising from a third countr y law conf licts with a 
+competing oblig ation to prot ect such data under Union or national law, in particular with regard to the protection 
+of the fundamental rights of the individual or of the fundamental inter ests of a Member State relat ed to national 
+secur ity or defence, as well as the prote ction of commercially sensitive data and the prote ction of intellectua l 
+proper ty rights, including contractual under takings regarding conf identiality in accordance with such law. In the 
+absence of international agreements regulating such matte rs, the transfer of or access to non-personal data should 
+be allowed only if, in particular , it has been verified that the third-countr y’s legal system requires the reasons and 
+propor tionality of the decision or judgment to be set out, that the decision or judgment is specific in charact er, and 
+that the reasoned objection of the addressee is subject to a review by a compet ent third-countr y cour t or tribunal, 
+which is empo wered to take duly into account the relevant legal interests of the provider of such data.
+Moreover , public sector bodies, natural or legal persons to whic h the right to re-use data was granted, data 
+interm ediation services providers and recognised data altruism organisations should ensure, where they sign 
+contractual agreements with other private parties, that non-personal data held in the Union are accessed in or 
+transferr ed to third countr ies only in accordance with Union law or the national law of the relevant Member State.
+(23) To foster further trust in the data economy of the Union, it is essential that the safeg uards in relation to Union 
+citizens, the public sector and under takings that ensure control over their strateg ic and sensitive data are 
+imp lemented and that Union law, values and standards are upheld in term s of, but not limited to, secur ity, data 
+prote ction and consumer protection. In order to prevent unlawful access to non-personal data, public sector bodies, 
+natural or legal persons to which the right to re-use data was granted, data interm ediation services provid ers and 
+recognised data altruism organisations should take all reasonable measures to prevent access to the systems where 
+non-personal data is stored, including encr yption of data or corporate policies. To that end, it should be ensured 
+that public sector bodies, natural or lega l persons to whic h the right to re-use data was granted, data intermediation 
+services provid ers and recognised data altruism organisations adhere to all relevant technical standards, codes of 
+conduct and certificat ions at Union level.
+(24) In order to build trust in re-use mech anisms, it may be necessar y to attach stricter conditions for certain types of 
+non-personal data that may be identif ied as highly sensitive in future specifi c Union legislative acts, with regar d to 
+the transfer to third countr ies, if such transfer could jeopardise Union public policy objectives, in line with 
+internati onal commitments. For example, in the health domain, certain datasets held by actors in the public health 
+system, such as public hospitals, could be identif ied as highly sensitive health data. Other relevant sectors include 
+transpor t, energy , environment and finance. In order to ensure harmonised practices across the Union, such types 
+of highly sensitive non-personal public data should be defined by Union law, for exam ple in the cont ext of the 
+European health data space or other sectoral law. Those conditions attached to the transfer of such data to third 
+countr ies should be laid down in delegat ed acts. Conditions should be propor tionate , non-discr iminato ry and 
+necessar y to prote ct legitimate Union public policy objectives identif ied, such as the prote ction of public health, 
+safety , the environment, public morality , consumer prote ction, privacy and personal data protection. The 
+conditions should correspond to the risks identif ied in relation to the sensitivity of such data, including in term s of 
+the risk of the re-identification of individuals. Such conditions could include term s applicable for the transfer or 
+technical arrange ments, such as the requirement to use a secure processing environment, limitations with regard to 
+the re-use of data in third countr ies or categor ies of persons entitled to transfer such data to third countr ies or to 
+access the data in the third countr y. In excep tional cases such conditions could also include restr ictions to the 
+transfer of the data to third countr ies to protect the public interest.
+(25) Public sector bodies should be able to charge fees for the re-use of data but should also be able to allow re-use at a 
+discounte d fee or free of charge, for examp le for certain categor ies of re-use such as non-commercial re-use for 
+scientific research purposes, or re-use by SMEs and start-ups, civil society and educational establishments, so as to 
+provid e incentives for such re-use in order to stimulate research and innovati on and suppor t under takings that are 
+an important source of innovati on and typically find it more difficult to collect relevant data themselves, in 
+accordance with State aid rules. In that specifi c context, scientifi c research purposes should be understood to 
+include any type of research-relat ed purpose regar dless of the organisational or financial structure of the research 
+institution in question, with the excep tion of researc h that is being conduct ed by an under taking with the aim of EN Offi cial Jour nal of the European Union 3.6.2022 L 152/9  
+developing, enhancing or optimising products or services. Such fees should be transparent, non-discr iminato ry and 
+limited to the necessar y costs incur red and should not restr ict competition. A list of catego ries of re-users to whic h 
+a discount ed fee or no charge applies, together with the criteria used to establish that list, should be made public.
+(26) In order to provid e incentives for the re-use of specifi c catego ries of data held by public sector bodies, Member States 
+should establish a sing le information point to act as an interface for re-users that seek to re-use that data. It should 
+have a cross-sect or remit, and should compl ement, if necessar y, arrang ements at the sectoral level. The sing le 
+information point should be able to rely on automat ed means where it transmits enquir ies or requests for re-use. 
+Suffi cient human oversight should be ensured in the transmission process. For that purpose existing practical 
+arrange ments such as open data portals could be used. The sing le information point should have an asset list 
+containing an overview of all available data resources including, where relevant, those data resources that are 
+available at sectoral, regional or local information points, with relevant information descr ibing the available data. In 
+addition, Member States should designat e, establish or facilitate the establishment of compet ent bodies to suppor t 
+the activities of public sector bodies allowing re-use of certain catego ries of prot ected data. Their tasks may include 
+granting access to data, where mandated under sector al Union or national law. Those compe tent bodies should 
+provid e assistance to public sector bodies with state-of-the-ar t techniques, including on how to best structure and 
+store data to make data easily accessible, in particular through application programming interf aces, as well as make 
+data interoperable, transferable and searchable, taking into account best practices for data processing, as well as any 
+existing regulatory and technical standards and secure data processing environments, whic h allow data analysis in a 
+manner that preser ves the privacy of the information.
+The compet ent bodies should act in accordance with the instr uctions received from the public sector body . Such an 
+assistance structure could assist the data subjects and data holders with management of the consent or permission 
+for re-use, including consent and permission to certain areas of scientifi c research where in keeping with recognised 
+ethical standards for scientifi c research. The compet ent bodies should not have a super visor y function, whic h is 
+reser ved for super visor y author ities under Regulation (EU) 2016/679. Without prejudice to the super visor y powers 
+of data prote ction author ities, data processing should be carried out under the responsibility of the public sector 
+body responsible for the register containing the data, which remains a data controller as defined in Regulation 
+(EU) 2016/679 insofar as personal data are concer ned. Member States should be able to have one or more 
+compet ent bodies, whic h could act in differ ent sector s. The internal services of public sector bodies could also act as 
+compet ent bodies. A compet ent body could be a public sector body assisting other public sector bodies in allowing 
+re-use of data, where relevant, or a public sector body allowing re-use itself. Assisting other public sector bodies 
+should entail informing them, upon request, about best practices on how to fulfil the requirements laid down in this 
+Regulation such as the technical means to make a secure processing environment available or the technical means to 
+ensure privacy and conf identiality where access to re-use of data within the scope of this Regulation is provid ed.
+(27) Data interm ediation services are expected to play a key role in the data economy , in particular in suppor ting and 
+promoting voluntar y data shar ing practices between under takings or facilitating data shar ing in the cont ext of 
+oblig ations set by Union or national law. They could become a tool to facilitate the exchange of substantial amounts 
+of relevant data. Data intermediati on services provid ers, which may include public sector bodies, that offer services 
+that connect the different actor s have the poten tial to contr ibut e to the efficient pooling of data as well as to the 
+facilitation of bilat eral data shar ing. Specialised data interm ediation services that are independent from data 
+subjects, data holders and data users could have a facilitating role in the emergence of new data-dr iven ecosystems 
+independent from any player with a signif icant degree of mark et power , while allowing non-discr iminato ry access 
+to the data economy for under takings of all sizes, in particular SMEs and start-ups with limited financial, legal or 
+administrative means. This will be particularly imp ortant in the cont ext of the establishment of common European 
+data spaces, namely purpose- or sector -specifi c or cross-sectoral interoperable frameworks of common standards 
+and practices to share or jointly process data for, inter alia, the development of new products and services, scientific 
+research or civil society initiatives. Data interm ediation services could include bilate ral or multilat eral shar ing of 
+data or the creation of platf orms or databases enabling the shar ing or joint use of data, as well as the establishment 
+of specifi c infrastr ucture for the inter connection of data subjects and data holders with data users.EN Offi cial Jour nal of the European Union L 152/10 3.6.2022  
+(28) This Regulation should cover services which aim to establish commercial relationships for the purposes of data 
+shar ing between an undeterm ined number of data subjects and data holders on the one hand and data users on the 
+other , through technical, legal or other means, including for the purpose of exercising the rights of data subjects in 
+relation to personal data. Where under takings or other entities offer multiple data-related services, only the 
+activities which directly concer n the provi sion of data interm ediation services should be covered by this Regulation. 
+The provision of cloud storage, analytics, data shar ing software, web browse rs, browse r plug-ins or email services 
+should not be considered to be data intermediation services within the meaning of this Regulation, provided that 
+such services only provide technical tools for data subjects or data holders to share data with others, but the 
+provision of such tools neither aims to establish a commercial relationship between data holders and data users nor 
+allows the data intermediation services provid er to acquire information on the establishment of commercial 
+relationships for the purposes of data shar ing. Examples of data intermediation services include data marketplaces 
+on which under takings could mak e data available to others, orchestrat ors of data shar ing ecosyste ms that are open 
+to all inter ested parties, for instance in the conte xt of common European data spaces, as well as data pools 
+established jointly by several lega l or natural persons with the intention to license the use of such data pools to all 
+inter ested parties in a manner that all participants that contr ibut e to the data pools would receive a reward for their 
+contr ibution.
+This would exclude services that obtain data from data holders and aggregat e, enrich or transf orm the data for the 
+purpose of adding substantial value to it and license the use of the resulting data to data users, without establishing 
+a commercial relationship between data holders and data users. This would also excl ude services that are excl usively 
+used by one data holder in order to enable the use of the data held by that data holder , or that are used by multiple 
+lega l persons in a closed group, including supplier or custome r relationships or collaborations established by 
+contract, in particular those that have as a main objective to ensure the functionalities of objects and devices 
+connected to the Internet of Things.
+(29) Services that focus on the intermediation of copyright-protect ed conte nt, such as online conte nt-shar ing service 
+provid ers as defined in Article 2, point (6), of Directive (EU) 2019/790, should not be covered by this Regulation. 
+Consolidated tape providers as defined in Article 2(1), point (35), of Regulation (EU) No 600/2014 of the 
+European Parliament and of the Council (27)and account information service provid ers as defined in Article 4, point 
+(19), of Directive (EU) 2015/2366 of the European Parliament and of the Council (28)should not be considered to be 
+data interm ediation services providers for the purposes of this Regulation. This Regulation should not apply to 
+services offered by public sector bodies in order to facilita te either the re-use of prot ected data held by public sector 
+bodies in accordance with this Regulation or the use of any other data, insofa r as those services do not aim to 
+establish commercial relationships. Data altruism organisations regulated by this Regulation should not be 
+considered to be offer ing data interm ediation services provided that those services do not establish a commercial 
+relationship between poten tial data users, on the one hand, and data subjects and data holders who make data 
+available for altruistic purposes, on the other . Other services that do not aim to establish commercial relationships, 
+such as reposit ories that aim to enable the re-use of scientific researc h data in accordance with open access 
+principles should not be considered to be data interm ediation services within the meaning of this Regulation.
+(30) A specific catego ry of data interm ediation services includes providers of services that offer their services to data 
+subjects. Such data interm ediation services providers seek to enhance the agency of data subjects, and in particular 
+individuals’ control over data relating to them. Such provid ers would assist individuals in exercisi ng their rights 
+under Regulation (EU) 2016/679, in particular giving and withdrawing their consent to data processing, the right of 
+access to their own data, the right to the rectification of inaccurat e personal data, the right of erasure or right ‘to be 
+forgotten ’, the right to restr ict processing and the right to data portability , which allows data subjects to move their 
+personal data from one data controller to the other . In that context, it is important that the business model of such 
+provid ers ensures that there are no misaligned incentives that encourage individuals to use such services to make 
+more data relating to them available for processing than would be in their interest. This could include advising 
+individuals on the possible uses of their data and making due diligence checks on data users before allowing them 
+to contact data subjects, in order to avoid fraudulent practices. In certain situations, it could be desirable to collate 
+actual data within a personal data space so that processing can happen within that space without personal data 
+being transmitted to third parties in order to maximise the protection of personal data and privacy . Such personal 
+(27)Regulation (EU) No 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instr uments 
+and amending Regulation (EU) No 648/2012 (OJ L 173, 12.6.2014, p. 84).
+(28)Directive (EU) 2015/2366 of the European Parliament and of the Council of 25 November 2015 on payment services in the inter nal 
+market, amending Directives 2002/65/EC, 2009/110/EC and 2013/36/EU and Regulation (EU) No 1093/2010, and repealing 
+Directive 2007/64/EC (OJ L 337, 23.12.2015, p. 35).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/11  
+data spaces could contain static personal data such as name, address or date of birth as well as dynamic data that an 
+individual generates through, for example, the use of an online service or an object connected to the Intern et of 
+Things. They could also be used to store verified identity information such as passpor t numbers or social secur ity 
+information, as well as credentials such as driving licences, diplomas or bank account information.
+(31) Data cooperatives seek to achieve a number of objectives, in particular to strengthen the position of individuals in 
+making informed choices before consenting to data use, influencing the terms and conditions of data user 
+organisations attac hed to data use in a manner that gives better choices to the individual members of the group or 
+poten tially finding solutions to conf licting positions of individual members of a group on how data can be used 
+where such data relat es to several data subjects within that group. In that conte xt it is important to ackn owle dge 
+that the rights under Regulation (EU) 2016/679 are personal rights of the data subject and that data subjects cannot 
+waive such rights. Data cooperatives could also provid e a useful means for one-person under takings and SMEs 
+which , in term s of knowledg e of data shar ing, are often comparable to individuals.
+(32) In order to increase trust in such data interm ediation services, in particular relat ed to the use of data and compl iance 
+with the conditions impos ed by data subjects and data holders, it is necessar y to creat e a Union-level regulatory 
+framewor k whic h establishes highly harmonised requirements relat ed to the trustwor thy provision of such data 
+interm ediation services, and whic h is implemented by the compet ent author ities. That framework will contr ibut e to 
+ensur ing that data subjects and data holders, as well as data users, have better control over access to and use of their 
+data, in accordance with Union law. The Commission could also encourage and facilita te the development of codes 
+of conduct at Union level, involving relevant stak eholders, in particular on interoperability . Both in situations where 
+data shar ing occurs in a business-t o-business conte xt and where it occurs in a business-to-consumer context, data 
+interm ediation services provid ers should offer a novel, ‘European’ way of data governance , by providing a 
+separation in the data econom y between data provision, intermediati on and use. Data intermediati on services 
+provid ers could also mak e available specific technical infrastr ucture for the interconnection of data subjects and 
+data holders with data users. In that regard, it is of particular impor tance to shape that infrastr ucture in such a way 
+that SMEs and start-ups encount er no technical or other barriers to their participation in the data econom y.
+Data intermediation services provi ders should be allowed to offer additional specifi c tools and services to data 
+holders or data subjects for the specifi c purpose of facilitating the exchange of data, such as temporar y storag e, 
+curation, conversion, anonymisation and pseudony misation. Those tools and services should be used only at the 
+explicit request or approval of the data holder or data subject and third-par ty tools offered in that context should 
+not use data for other purposes. At the same time, data interm ediation services providers should be allowed to 
+adapt the data exchanged in order to impro ve the usability of the data by the data user where the data user so 
+desires, or to improve interoperability by, for example, conver ting the data into specifi c formats.
+(33) It is impor tant to enable a compet itive environment for data shar ing. A key element by whic h to increase the trust 
+and control of data holders, data subjects and data users in data intermediati on services is the neutrality of data 
+interm ediation services providers with regard to the data exchange d between data holders or data subjects and data 
+users. It is theref ore necessar y that data intermediati on services providers act only as interm ediar ies in the 
+transactions, and do not use the data exchanged for any other purpose. The commercial term s, including pricing, 
+for the provision of data intermediation services should not be dependent on whether a poten tial data holder or 
+data user is using other services, including storage, analytics, artificial intellig ence or other data-based applications, 
+provid ed by the same data intermediation services provid er or by a relat ed entity , and if so to what degree the data 
+holder or data user uses such other services. This will also require structural separation between the data 
+interm ediation service and any other services provided, so as to avoid conf licts of inter est. This means that the data 
+interm ediation service should be provi ded through a legal person that is separate from the other activities of that 
+data interm ediation services provider . However , the data intermediation services provid ers should be able to use the 
+data provid ed by the data holder for the improvement of their data intermediation services.
+Data interm ediation services providers should be able to put at the disposal of data holders, data subjects or data 
+users their own or third-par ty tools for the purpose of facilitating the exchange of data, for example tools for the 
+convers ion or curation of data only at the explicit request or approval of the data subject or data holder . The third- 
+party tools offered in that context should not use data for purposes other than those relat ed to data interm ediation 
+services. Data interm ediation services providers that interm ediate the exchange of data between individuals as data EN Offi cial Jour nal of the European Union L 152/12 3.6.2022  
+subjects and legal persons as data users should, in addition, bear fiduci ary duty towards the individuals, to ensure 
+that they act in the best interest of the data subjects. Questions of liability for all mater ial and immate rial damage 
+and detr iment resulting from any conduct of the data interm ediation services provid er could be addressed in the 
+relevant contract, on the basis of national liability regimes.
+(34) Data interm ediation services providers should take reasonable measures to ensure interoperability within a sector 
+and between differ ent sector s to ensure the proper functioning of the internal mark et. Reasonable measures could 
+include following the existing, commonly-used standards in the sector where the data intermediation services 
+provid ers operat e. The European Data Innovation Board should facilitat e the emergence of additional industr y 
+standards, where necessar y. Data intermediation services provid ers should implement in due time the measures for 
+inter operability between the data interm ediation services adopt ed by the European Data Inno vation Board.
+(35) This Regulation should be without prejudice to the oblig ation of data interm ediation services providers to comply 
+with Regulation (EU) 2016/679 and the responsibility of super visor y author ities to ensure compl iance with that 
+Regulation. Where data interm ediation services providers process personal data, this Regulation should not affect 
+the prote ction of personal data. Where the data intermediation services provid ers are data controllers or processors 
+as defined in Regulation (EU) 2016/679 they are bound by the rules of that Regulation.
+(36) Data intermediati on services providers are expect ed to have in place procedures and measures to impose penalties 
+for fraudulent or abusive practices in relation to parties seeking access through their data interm ediation services, 
+including measures such as the excl usion of data users that breach the term s of service or infringe existing law.
+(37) Data interm ediation services providers should also take measures to ensure compl iance with competition law and 
+have procedures in place to that effect. This applies in particular in situations where data shar ing enables 
+under takings to become aware of mark et strategies of their actual or potential compet itors. Com petitively sensitive 
+information typically includes information on customer data, future prices, production costs, quantities, turnover s, 
+sales or capacities.
+(38) A notifi cation procedure for data interm ediation services should be established in order to ensure that data 
+governance within the Union is based on trustwor thy exchange of data. The benefits of a trustwor thy environment 
+would be best achieve d by imposing a number of requirements for the provision of data interm ediation services, 
+but without requir ing any explicit decision or administrative act by the compe tent author ity for data intermediation 
+services for the provis ion of such services. The notification procedure should not impose undue obstacles for SMEs, 
+start-ups and civil society orga nisations and should compl y with the principle of non-discr imination.
+(39) In order to suppor t effective cross-border provis ion of services, the data intermediation services provid er should be 
+requeste d to send a notifi cation only to the compe tent author ity for data interm ediation services from the 
+Member State where its main establishment is locat ed or where its legal representative is locat ed. Such a notification 
+should not entail more than a mere declaration of the intention to provid e such services and should be compl eted 
+only by providing the information set out in this Regulation. After the relevant notifi cation the data interm ediation 
+services provider should be able to start operating in any Member State without further notificati on oblig ations.
+(40) The notifi cation procedure laid down in this Regulation should be without prejudice to specific additional rules for 
+the provision of data interm ediation services applicable by means of sector-specific law.
+(41) The main establishment of a data intermediation services provi der in the Union should be the place of its central 
+administration in the Union. The main establishment of a data intermediation services provi der in the Union should 
+be determined in accordance with objective criteria and should imply the effective and real exercise of manag ement 
+activities. Activities of a data intermediation services provi der should compl y with the national law of the 
+Member State in which it has its main establishment.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/13  
+(42) In order to ensure the compl iance of data interm ediation services provi ders with this Regulation, they should have 
+their main establishment in the Union. Where a data interm ediation services provid er not established in the Union 
+offers services within the Union, it should designate a legal representative. The designation of a legal representative 
+in such cases is necessar y, given that such data interm ediation services providers handle personal data as well as 
+commercially conf idential data, which necessitates the close monitori ng of the compliance of data interm ediation 
+services provi ders with this Regulation. In order to determi ne whether such a data interm ediation services provid er 
+is offer ing services within the Union, it should be ascer tained whether it is apparent that the data intermediation 
+services provi der is planning to offer services to persons in one or more Member State s. The mere accessibility in 
+the Union of the website or of an email address and other contact details of the data interm ediation services 
+provid er, or the use of a languag e generally used in the third countr y where the data interm ediation services 
+provid er is established, should be considered to be insuffi cient to ascer tain such an intention. However , factors such 
+as the use of a language or a currency generally used in one or more Member State s with the possibility of order ing 
+services in that languag e, or the mentioning of users who are in the Union, could mak e it apparent that the data 
+interm ediation services provider is planning to offer services within the Union.
+A designat ed legal representative should act on behalf of the data intermediati on services provid er and it should be 
+possible for compet ent author ities for data interm ediation services to address the legal representative in addition to 
+or instead of a data intermediation services provi der, including in the case of an infringement, for the purpose of 
+initiating enforcement proceedings against a non-com pliant data intermediation services provider not established in 
+the Union. The lega l representative should be designat ed by a written mandate of the data intermediation services 
+provid er to act on the latter ’s behalf with regar d to the latter ’s oblig ations under this Regulation.
+(43) In order to assist data subjects and data holders to easily identify , and thereby increase their trust in, data 
+interm ediation services providers recognised in the Union, a common logo recognisable throughout the Union 
+should be established, in addition to the label ‘data intermediation services provider recognised in the Union’ .
+(44) The compet ent author ities for data intermediation services designat ed to monitor compliance of data intermediation 
+services provid ers with the requirements of this Regulation should be chosen on the basis of their capacity and 
+exper tise regarding horizontal or sectoral data shar ing They should be independent of any data interm ediation 
+services provider as well as transparent and impar tial in the exercise of their task s. Member States should notify the 
+Commission of the identity of those compet ent author ities for data intermediati on services. The powers and 
+compet ences of the compe tent author ities for data interm ediation services should be without prejudice to the 
+powers of the data prot ection author ities. In particular , for any question requir ing an assessment of compl iance 
+with Regulation (EU) 2016/679, the compet ent author ity for data interm ediation services should seek, where 
+relevant, an opinion or decision of the compet ent super visor y author ity established pursuant to that Regulation.
+(45) There is a strong poten tial for objectives of general interest in the use of data made available volun tarily by data 
+subjects on the basis of their informed consent or, where it concer ns non-personal data, made available by data 
+holders. Such objectives would include healthcare, combating climat e change, impro ving mobility , facilitating the 
+development, production and dissemination of official statistics, impro ving the provision of public services, or 
+public policy making. Suppor t to scientific research should also be considered to be an objective of general interest. 
+This Regulation should aim to contr ibut e to the emergence of sufficiently-sized data pools made available on the 
+basis of data altruism in order to enable data analytics and machine learning, including across the Union. In order 
+to achi eve that objective, Member States should be able to have in place organisational or technical arrangements, 
+or both, which would facilita te data altruism. Such arrang ements could include the availability of easily useable 
+tools for data subjects or data holders for giving consent or permission for the altruistic use of their data, the 
+organisation of awar eness campa igns, or a structured exchang e between compet ent author ities on how public 
+policies, such as impro ving traff ic, public health and combating climate change, benefit from data altruism. To that 
+end, Member State s should be able to establish national policies for data altruism. Data subjects should be able to 
+receive compe nsation related only to the costs they incur when making their data available for objectives of 
+general inter est.
+(46) The registration of recognised data altruism organisati ons and use of the label ‘data altruism organisation recognised 
+in the Union’ is expect ed to lead to the establishment of data repositori es. Registration in a Member State would be 
+valid across the Union and is expect ed to facilita te cross-border data use within the Union and the emerg ence of 
+data pools cover ing several Member States. Data holders could give permission to the processing of their non- 
+personal data for a range of purposes not established at the moment of giving the permission. The compl iance of EN Offi cial Jour nal of the European Union L 152/14 3.6.2022  
+such recognised data altruism organisations with a set of requirements as laid down in this Regulation should bring 
+trust that the data made available for altruistic purposes is serving an objective of general inter est. Such trust should 
+result in particular from having a place of establishment or a legal representative within the Union, as well as from 
+the requirement that recognised data altruism organisations are not-f or-profit organisations, from transparency 
+requirements and from specifi c safeguards in place to protect rights and inter ests of data subjects and under takings.
+Further safeguards should include making it possible to process relevant data within a secure processing 
+environment operat ed by the recognised data altruism organisations, oversight mechanis ms such as ethics councils 
+or boards, including representatives from civil society to ensure that the data controller maintains high standards of 
+scientific ethics and protection of fundamental rights, effective and clearly communicate d technical means to 
+withdra w or modify consent at any moment, on the basis of the information oblig ations of data processors under 
+Regulation (EU) 2016/679, as well as means for data subjects to stay informed about the use of data they made 
+available. Registration as a recognised data altruism organisation should not be a precondition for exercisi ng data 
+altruism activities. The Commission should, by means of delegat ed acts, prepare a rulebook in close cooperation 
+with data altruism organisations and relevant stak eholders. Com pliance with that rulebook should be a requirement 
+for registration as a recognised data altruism organisation.
+(47) In order to assist data subjects and data holders to easily identify , and thereby to increase their trust in, recognised 
+data altruism organisations, a common logo that is recognisable throughout the Union should be established. The 
+common logo should be accompanied by a QR code with a link to the public Union register of recognised data 
+altruism organisations.
+(48) This Regulation should be without prejudice to the establishment, organisation and functioning of entities that seek 
+to engag e in data altruism pursuant to national law and build on national law requirements to operate lawfully in a 
+Member State as a not-f or-profit organisation.
+(49) This Regulation should be without prejudice to the establishment, organisation and functioning of entities other 
+than public sector bodies that engage in the shar ing of data and cont ent on the basis of open licenses, thereby 
+contr ibuting to the creation of common resources available to all. This should include open collaborative 
+knowledg e shar ing platf orms, open access scientifi c and academic repositori es, open source software development 
+platf orms and open access cont ent aggregat ion platf orms.
+(50) Recognised data altruism organisations should be able to collect relevant data directly from natural and legal persons 
+or to process data collected by others. Processing of collect ed data could be done by data altruism organisations for 
+purposes which they establish themselves or, where relevant, they could allow the processing by third parties for 
+those purposes. Where recognised data altruism organisations are data controllers or processors as defined in 
+Regulation (EU) 2016/679, they should comply with that Regulation. Typically , data altruism would rely on consent 
+of data subjects within the meaning of Article 6(1), point (a), and Article 9(2), point (a), of Regulation (EU) 2016/679 
+that should be in compl iance with requirements for lawful consent in accordance with Articles 7 and 8 of that 
+Regulation. In accordance with Regulation (EU) 2016/679, scientific research purposes could be suppor ted by 
+consent to certain areas of scientifi c research where in keeping with recognised ethical standards for scientifi c 
+research or only to certain areas of researc h or parts of research projects. Article 5(1), point (b), of Regulation 
+(EU) 2016/679 specifi es that further processing for scientific or histo rical research purposes or statistical purposes 
+should, in accordance with Article 89(1) of Regulation (EU) 2016/679, not be considered to be incompatible with 
+the initial purposes. For non-personal data the usag e limitations should be found in the permission given by the 
+data holder .
+(51) The compet ent author ities for the registration of data altruism organisations designat ed to monitor compliance of 
+recognised data altruism orga nisations with the requirements of this Regulation should be chosen on the basis of 
+their capacity and exper tise. They should be independent of any data altruism organisation as well as transparent 
+and impartial in the exer cise of their tasks. Member States should notify the Commission of the identity of those 
+compet ent author ities for the registration of data altruism organisations. The powers and compe tences of the 
+compet ent author ities for the registration of data altruism organisations should be without prejudice to the powers 
+of the data prot ection author ities. In particular , for any question requir ing an assessment of compl iance with 
+Regulation (EU) 2016/679, the compet ent author ity for the registration of data altruism organisations should seek, 
+where relevant, an opinion or decision of the compet ent super visor y author ity established pursuant to that 
+Regulation.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/15  
+(52) To promot e trust and bring additional legal certainty and user -friendliness to the process of granting and 
+withdra wing consent, in particular in the conte xt of scientifi c research and statistical use of data made available on 
+an altruistic basis, a European data altruism consent form should be developed and used in the cont ext of altruistic 
+data shar ing. Such a form should contr ibut e to additional transparency for data subjects that their data will be 
+accessed and used in accordance with their consent and also in full compl iance with the data protection rules. It 
+should also facilitat e the granting and withdra wing of consent and be used to streamline data altruism carried out 
+by under takings and provi de a mech anism allowing such under takings to withdra w their permission to use the 
+data. In order to take into account the specificities of individual sectors, including from a data protection 
+perspective, the European data altruism consent form should use a modular approach allowing customi sation for 
+specifi c sectors and for diffe rent purposes.
+(53) In order to successfully implement the data govern ance framew ork, a European Data Innovation Board should be 
+established, in the form of an exper t group. The European Data Innovation Board should consist of representatives 
+of the compet ent author ities for data interm ediation services and the compet ent author ities for the registration of 
+data altruism orga nisations of all Member State s, the European Data Prot ection Board, the European Data 
+Protection Super visor , the European Union Agen cy for Cybersecur ity (ENISA) , the Commission, the EU SME Envoy 
+or a representative appointed by the netw ork of SME envoys, and other representatives of relevant bodies in specifi c 
+sector s as well as bodies with specifi c exper tise. The European Data Inno vation Board should consist of a number of 
+subgroups, including a subgroup for stake holder involvement composed of relevant representatives of industr y, such 
+as health, envi ronment, agriculture, transpor t, energy , industr ial manufactur ing, media, cultural and creative sector s, 
+and statistics, as well as of research, academia, civil society , standardisation organisations, relevant common 
+European data spaces and other relevant stak eholders and third parties, inter alia bodies with specifi c exper tise such 
+as national statistical office s.
+(54) The European Data Innovation Board should assist the Commission in coordinating national practices and policies 
+on the topi cs covered by this Regulation, and in suppor ting cross-sect or data use by adher ing to the European 
+Inter operability Framew ork principles and through the use of European and intern ational standards and 
+specifi cations, including through the EU Multi-Stakeholder Platf orm for ICT Standardisation, the Core Vocabular ies 
+and the CEF Building Bloc ks, and should take into account standardisation work taking place in specifi c sectors or 
+domains. Work on technical standardisation could include the identif ication of priorities for the development of 
+standards and establishing and maintaining a set of technical and lega l standards for transmitting data between two 
+processing envi ronments that allows data spaces to be orga nised, in particular clarifying and distinguishing which 
+standards and practices are cross-sect oral and which are sectoral. The European Data Inno vation Board should 
+cooperate with sectoral bodies, netw orks or exper t groups, or other cross-sectoral organisations dealing with the 
+re-use of data. Regarding data altruism, the European Data Innovation Board should assist the Commission in the 
+development of the data altruism consent form, after consulting the European Data Protection Board. By proposing 
+guidelines on common European data spaces, the European Data Innovation Board should suppor t the development 
+of a functioning European data econom y on the basis of those data spaces, as set out in the European strategy for 
+data.
+(55) Member States should lay down rules on penalties applicable to infringements of this Regulation and should take all 
+measures necessar y to ensure that they are implemented . The penalties provi ded for should be effective, 
+propor tionat e and dissuasive. Large discrepancies between rules on penalties could lead to distor tion of competiti on 
+in the digital sing le market. The harmonisation of such rules could be of benefit in that regar d.
+(56) In order to provid e for an efficient enforcement of this Regulation and to ensure that data intermediati on services 
+provid ers and entities that wish to registe r as recognised data altruism organisations are able to access and compl ete 
+the procedures of notifi cation and registration fully online and in a cross-border manner , such procedures should be 
+offered through the sing le digital gatewa y established pursuant to Regulation (EU) 2018/1724 of the 
+European Parliament and of the Council (29). Those procedures should be added to the list of procedures included in 
+Annex II to Regulation (EU) 2018/1724.
+(57) Regulation (EU) 2018/1724 should theref ore be amended according ly.
+(29)Regulation (EU) 2018/1724 of the European Parliament and of the Council of 2 Octo ber 2018 establishing a sing le digital gatewa y to 
+provide access to information, to procedures and to assistance and problem-solving services and amending Regulation (EU) 
+No 1024/2012 (OJ L 295, 21.11.2018, p. 1).EN Offi cial Jour nal of the European Union L 152/16 3.6.2022  
+(58) In order to ensure the effectiveness of this Regulation, the power to adopt acts in accordance with Article 290 TFEU 
+should be delegat ed to the Commission for the purpose of supplementing this Regulation by laying down special 
+conditions applicable to transfe rs to third countr ies of certain non-personal data cate gories deemed to be highly 
+sensitive in specifi c Union legislative acts and by establishing a rulebook for recognised data altruism organisations, 
+with whic h those organisations are to comply , that provides for information, technical and secur ity requirements as 
+well as communication roadmaps and inter operability standards. It is of particular impor tance that the Commission 
+carry out appropr iate consultations during its preparatory work, including at exper t level, and that those 
+consultations be conduct ed in accordance with the principles laid down in the Interin stitutional Agreement 
+of 13 Apr il 2016 on Bett er Law-Making (30). In particular , to ensure equal participation in the preparation of 
+delegat ed acts, the European Parliament and the Council receive all documents at the same time as Member States’ 
+exper ts, and their exper ts system atically have access to meetings of Commission exper t groups dealing with the 
+preparation of delegat ed acts.
+(59) In order to ensure unif orm conditions for the imp lementation of this Regulation, implementing powers should be 
+conferr ed on the Commission to assist public sector bodies and re-users in their compl iance with conditions for 
+re-use set out in this Regulation by establishing model contractual clauses for the transfer by re-users of non- 
+personal data to a third countr y, to declare that the lega l, super visor y and enforcement arrang ements of a third 
+countr y are equivalent to the protection ensured under Union law, to develop the design of the common logo for 
+data interm ediation services providers and of the common logo for recognised data altruism organisations, and to 
+establish and develop the European data altruism consent form. Those powers should be exer cised in accordance 
+with Regulation (EU) No 182/2011 of the European Parliament and of the Council (31).
+(60) This Regulation should not affect the application of the rules on competition, and in particular Articles 101 and 102 
+TFEU. The measures provided for in this Regulation should not be used to restr ict competition in a manner contrar y 
+to the TFEU. This concer ns in particular the rules on the exchange of competitively sensitive information between 
+actual or potential compet itors through data interm ediation services.
+(61) The European Data Prot ection Super visor and the European Data Protect ion Board were consult ed in accordance 
+with Article 42(1) of Regulation (EU) 2018/1725 and delivered their opinion on 10 March 2021 .
+(62) This Regulation uses as its guiding principles the respect for the fundamental rights and principles recognised in 
+particular by the Char ter of Fundamental Rights of the European Union, including the right to privacy , the 
+prote ction of personal data, the freedom to conduct a business, the right to proper ty and the integration of persons 
+with disabilities. In the context of the latter , the public service bodies and services under this Regulation should, 
+where relevant, comply with Directives (EU) 2016/2102 (32)and (EU) 2019/882 (33)of the European Parliament and 
+of the Council. Further more, Design for All in the conte xt of information and communications technology , which is 
+the conscious and system atic effort to proactively apply principles, methods and tools to promote universal design 
+in comput er-relat ed technologies, including intern et-based technologies, thus avoiding the need for a posterior i 
+adapt ations or specialised design, should be taken into account.
+(63) Since the objectives of this Regulation, namely the re-use, within the Union, of certain cate gories of data held by 
+public sector bodies as well as the establishment of a notific ation and super visor y framewor k for the provision of 
+data interm ediation services, a framew ork for volun tary registration of entities whic h mak e data available for 
+altruistic purposes and a framew ork for the establishment of a European Data Innovatio n Board, cannot be 
+suffi ciently achi eved by the Member State s, but can rather , by reason of its scale and effects, be better achieve d at 
+Union level, the Union may adopt measures, in accordance with the principle of subsidiar ity as set out in Article 5 
+of the Treaty on European Union. In accordance with the principle of propor tionality as set out in that Article, this 
+Regulation does not go beyond what is necessar y in order to achi eve those objectives,
+(30)OJ L 123, 12.5.2016, p. 1.
+(31)Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 Febr uary 2011 laying down the rules and general 
+principles concer ning mec hanisms for control by the Member States of the Commission's exercise of implementing pow ers (OJ L 55, 
+28.2.2011, p. 13).
+(32)Directive (EU) 2016/2102 of the European Parliament and of the Council of 26 Octo ber 2016 on the accessibility of the websites and 
+mobile applications of public sector bodies (OJ L 327, 2.12.2016, p. 1).
+(33)Directive (EU) 2019/882 of the European Parliament and of the Council of 17 Apr il 2019 on the accessibility requirements for 
+products and services (OJ L 151, 7.6.2019, p. 70).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/17  
+HAVE ADOPTED THIS REGUL ATION:
+CHAPTE R I
+Gener al provisions
+Article 1
+Subject matter and scope
+1. This Regulation lays down :
+(a) conditions for the re-use, within the Union, of certain catego ries of data held by public sector bodies;
+(b) a notification and super visor y framew ork for the provision of data intermediation services;
+(c) a framework for voluntar y registration of entities whic h collect and process data made available for altruistic purposes; 
+and
+(d) a framew ork for the establishment of a European Data Inno vation Board.
+2. This Regulation does not creat e any obligation on public sector bodies to allow the re-use of data, nor does it release 
+public sector bodies from their conf identiality oblig ations under Union or national law.
+This Regulation is without prejudice to:
+(a) specifi c provisions in Union or national law regar ding the access to or re-use of certain categor ies of data, in particular 
+with regard to the granting of access to and disclosure of official documents; and
+(b) the oblig ations of public sector bodies under Union or national law to allow the re-use of data or to requirements 
+related to processing of non-personal data.
+Where sector -specif ic Union or national law requires public sector bodies, data intermediati on services providers or 
+recognised data altruism organisations to compl y with specific additional technical, administrative or organisational 
+requirements, including through an author isation or certificat ion regime, those provisions of that sector -specific Union or 
+national law shall also apply . Any such specific additional requirements shall be non-discr iminato ry, propor tionate and 
+objectively justified.
+3. Union and national law on the protection of personal data shall apply to any personal data processed in connection 
+with this Regulation. In particular , this Regulation is without prejudice to Regulations (EU) 2016/679 and (EU) 2018/1725 
+and Directives 2002/58/EC and (EU) 2016/680, including with regar d to the powers and compe tences of super visor y 
+author ities. In the event of a conf lict between this Regulation and Union law on the protection of personal data or national 
+law adopt ed in accordance with such Union law, the relevant Union or national law on the prote ction of personal data shall 
+prevail. This Regulation does not create a legal basis for the processing of personal data, nor does it affect any of the rights 
+and oblig ations set out in Regulations (EU) 2016/679 or (EU) 2018/1725 or Directives 2002/58/EC or (EU) 2016/680.
+4. This Regulation is without prejudice to the application of competition law.
+5. This Regulation is without prejudice to the compet ences of the Member States with regar d to their activities 
+concer ning public secur ity, defence and national secur ity.EN Offi cial Jour nal of the European Union L 152/18 3.6.2022  
+Article 2
+Def initions
+For the purposes of this Regulation, the followi ng definitions apply:
+(1) ‘data’ means any digital representation of acts, facts or information and any compilation of such acts, facts or 
+information, including in the form of sound, visual or audiovisual recording;
+(2) ‘re-use’ means the use by natural or legal persons of data held by public sector bodies, for commercial or non- 
+commercial purposes other than the initial purpose within the public task for whic h the data were produced, excep t 
+for the exchang e of data between public sector bodies purely in pursuit of their public tasks;
+(3) ‘personal data’ means personal data as defined in Article 4, point (1), of Regulation (EU) 2016/679;
+(4) ‘non-personal data’ means data other than personal data;
+(5) ‘consent ’ means consent as defined in Article 4, point (11), of Regulation (EU) 2016/679;
+(6) ‘permission’ means giving data users the right to the processing of non-personal data;
+(7) ‘data subject ’ means data subject as referred to in Article 4, point (1), of Regulation (EU) 2016/679;
+(8) ‘data holder ’ means a legal person, including public sector bodies and international orga nisations, or a natural person 
+who is not a data subject with respect to the specif ic data in question, which, in accordance with applicable Union or 
+national law, has the right to grant access to or to share certain personal data or non-personal data;
+(9) ‘data user ’ means a natural or legal person who has lawful access to certain personal or non-personal data and has the 
+right, including under Regulation (EU) 2016/679 in the case of personal data, to use that data for commercial or non- 
+commercial purposes;
+(10) ‘data shar ing’ means the provi sion of data by a data subject or a data holder to a data user for the purpose of the joint 
+or individual use of such data, based on volun tary agreements or Union or national law, directly or through an 
+interm ediar y, for example under open or commercial licences subject to a fee or free of charge;
+(11) ‘data interm ediation service’ means a service which aims to establish commercial relationships for the purposes of 
+data shar ing between an undeterm ined number of data subjects and data holders on the one hand and data users on 
+the other , through technical, legal or other means, including for the purpose of exer cising the rights of data subjects 
+in relation to personal data, excl uding at least the following:
+(a) services that obtain data from data holders and aggreg ate, enrich or transf orm the data for the purpose of adding 
+substantial value to it and license the use of the resulting data to data users, without establishing a commercial 
+relationship between data holders and data users;
+(b) services that focus on the interm ediation of copyright-protect ed cont ent;
+(c) services that are excl usively used by one data holder in order to enable the use of the data held by that data holder , 
+or that are used by multiple legal persons in a closed group, including supplier or customer relationships or 
+collaborations established by contract, in particular those that have as a main objective to ensure the 
+functionalities of objects and devices connected to the Internet of Things;
+(d) data shar ing services offered by public sector bodies that do not aim to establish commercial relationships;
+(12) ‘processing’ means processing as defined in Article 4, point (2), of Regulation (EU) 2016/679 with rega rd to personal 
+data or Article 3, point (2), of Regulation (EU) 2018/1807 with regard to non-personal data;
+(13) ‘access ’ means data use, in accordance with specific technical, legal or organisational requirements, without 
+necessar ily implying the transmission or down loading of data;
+(14) ‘main establishment’ of a legal person means the place of its central administration in the Union;EN Offi cial Jour nal of the European Union 3.6.2022 L 152/19  
+(15) ‘services of data cooperatives’ means data interm ediation services offered by an organisational structure constitut ed by 
+data subjects, one-person under takings or SMEs who are members of that structure, having as its main objectives to 
+suppor t its members in the exer cise of their rights with respect to certain data, including with regar d to making 
+informed choices before they consent to data processing, to exchange views on data processing purposes and 
+conditions that would best represent the interests of its members in relation to their data, and to negotiate terms and 
+conditions for data processing on behalf of its members before giving permission to the processing of non-personal 
+data or before they consent to the processing of personal data;
+(16) ‘data altruism’ means the voluntar y shar ing of data on the basis of the consent of data subjects to process personal 
+data pertaining to them, or permissions of data holders to allow the use of their non-personal data without seeking 
+or receiving a reward that goes beyond compensation related to the costs that they incur where they make their data 
+available for objectives of general inter est as provided for in national law, where applicable, such as healthcare, 
+combating climate chang e, improving mobility , facilitating the development, production and dissemination of official 
+statistics, improving the provision of public services, public policy making or scientific research purposes in the 
+general inter est;
+(17) ‘public sector body’ means the State, regional or local author ities, bodies governed by public law or associations 
+formed by one or more such author ities, or one or more such bodies governed by public law;
+(18) ‘bodies governed by public law’ means bodies that have the follo wing charact eristics:
+(a) they are established for the specific purpose of meeting needs in the general inter est, and do not have an industr ial 
+or commercial character;
+(b) they have legal personality ;
+(c) they are financed, for the most part, by the State, regional or local author ities, or other bodies governed by public 
+law, are subject to management super vision by those author ities or bodies, or have an administrative, manage rial 
+or super visor y board, more than half of whose members are appointe d by the State, regional or local author ities, 
+or by other bodies govern ed by public law;
+(19) ‘public under taking’ means any under taking over which the public sector bodies may exercise directly or indirectly a 
+dominant influence by virtue of their ownership of it, their financia l participation therein, or the rules which govern 
+it; for the purposes of this definit ion, a dominant influence on the part of the public sector bodies shall be presumed 
+in any of the follo wing cases in which those bodies, directly or indirectly :
+(a) hold the major ity of the under taking’s subscr ibed capital;
+(b) control the majority of the votes attach ing to shares issued by the under taking;
+(c) can appoint more than half of the under taking’s administrative, manag ement or super visor y body ;
+(20) ‘secure processing environment’ means the physical or virtual environment and organisational means to ensure 
+compl iance with Union law, such as Regulation (EU) 2016/679, in particular with regard to data subjects’ rights, 
+intellectual proper ty rights, and commercial and statistical conf identiality , integr ity and accessibility , as well as with 
+applicable national law, and to allow the entity provid ing the secure processing environment to determine and 
+super vise all data processing actions, including the displa y, storage, down load and expor t of data and the calculation 
+of derivative data through computati onal algor ithms;
+(21) ‘legal representative’ means a natural or legal person established in the Union explicitly designat ed to act on behalf of a 
+data interm ediation services provider or an entity that collects data for objectives of general interest made available by 
+natural or legal persons on the basis of data altruism not established in the Union, whic h may be addressed by the 
+compet ent author ities for data intermediati on services and the compet ent author ities for the registration of data 
+altruism organisations in addition to or instead of the data interm ediation services provid er or entity with rega rd to 
+the oblig ations under this Regulation, including with regar d to initiating enforcement proceedings against a non- 
+compl iant data interm ediation services provid er or entity not established in the Union.EN Offi cial Jour nal of the European Union L 152/20 3.6.2022  
+CHAPTER II
+Re-use of certain categor ies of protected data held by public sector bodies
+Article 3
+Categor ies of data
+1. This Chapt er applies to data held by public sector bodies which are prote cted on grounds of:
+(a) commercial confidentiality , including business, professional and compan y secrets;
+(b) statistical conf identiality ;
+(c) the protection of intellectual proper ty rights of third parties; or
+(d) the protection of personal data, insofa r as such data fall outside the scope of Directive (EU) 2019/1024.
+2. This Chapt er does not apply to:
+(a) data held by public under takings;
+(b) data held by public service broadcaste rs and their subsidiar ies, and by other bodies or their subsidiar ies for the 
+fulfilment of a public service broadcasting remit ;
+(c) data held by cultural establishments and educational establishments;
+(d) data held by public sector bodies whic h are prot ected for reasons of public secur ity, defence or national secur ity; or
+(e) data the supply of which is an activity falling outside the scope of the public task of the public sector bodies concer ned 
+as defined by law or by other binding rules in the Member State concer ned, or, in the absence of such rules, as defined 
+in accordance with common administrative practice in that Member State , provided that the scope of the public tasks is 
+transparent and subject to review .
+3. This Chapt er is without prejudice to:
+(a) Union and national law and international agreements to whic h the Union or Member State s are party on the prot ection 
+of categor ies of data refer red to in paragraph 1; and
+(b) Union and national law on access to documents.
+Article 4
+Prohibition of exclusiv e arrangements
+1. Agreements or other practices pertaining to the re-use of data held by public sector bodies containing catego ries of 
+data refer red to in Article 3(1) which grant exclusive rights or whic h have as their objective or effect to grant such 
+excl usive rights or to restr ict the availability of data for re-use by entities other than the parties to such agreements or 
+other practices shall be prohibit ed.
+2. By way of derogation from paragraph 1, an excl usive right to re-use data refer red to in that paragraph may be granted 
+to the extent necessar y for the provision of a service or the supply of a product in the general interest that would not 
+other wise be possible.
+3. An exclusive right as refer red to in paragraph 2 shall be grant ed through an administrative act or contractual 
+arrange ment in accordance with applicable Union or national law and in compl iance with the principles of transparency , 
+equal treatment and non-discr imination.
+4. The duration of an excl usive right to re-use data shall not excee d 12 months. Where a contract is concluded, the 
+duration of the contract shall be the same as the duration of the excl usive right.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/21  
+5. The grant of an excl usive right pursuant to paragraphs 2, 3 and 4, including the reasons as to why it is necessar y to 
+grant such a right, shall be transparent and be made publicly available online, in a form that complies with relevant Union 
+law on public procurement.
+6. Agreements or other practices falling within the scope of the prohibition refer red to in paragraph 1 whic h do not 
+meet the conditions laid down in paragraphs 2 and 3 and which were concluded before 23 June 2022 shall be term inated 
+at the end of the applicable contract and in any event by 24 December 2024 .
+Article 5
+Conditions for re-use
+1. Public sector bodies which are compet ent under national law to grant or refuse access for the re-use of one or more of 
+the catego ries of data refer red to in Article 3(1) shall make publicly available the conditions for allowing such re-use and the 
+procedure to request the re-use via the sing le information point refer red to in Article 8. Where they grant or refuse access 
+for re-use, they may be assisted by the compet ent bodies referred to in Article 7(1).
+Member States shall ensure that public sector bodies are equipped with the necessar y resources to compl y with this Article.
+2. Conditions for re-use shall be non-discr iminato ry, transparent, propor tionate and objectively justif ied with regard to 
+the catego ries of data and the purposes of re-use and the nature of the data for which re-use is allowed. Those conditions 
+shall not be used to restr ict competition.
+3. Public sector bodies shall, in accordance with Union and national law, ensure that the prot ected nature of data is 
+preser ved. They may provid e for the followi ng requirements:
+(a) to grant access for the re-use of data only where the public sector body or the compet ent body , follo wing the request for 
+re-use, has ensured that data has been:
+(i) anony mised, in the case of personal data; and
+(ii) modified, aggregat ed or treate d by any other method of disclosure control, in the case of commercially confidential 
+information, including trade secrets or content prot ected by intellectual proper ty rights;
+(b) to access and re-use the data remotely within a secure processing environment that is provided or controlled by the 
+public sector body ;
+(c) to access and re-use the data within the physical premises in which the secure processing environment is located in 
+accordance with high secur ity standards, provid ed that remot e access cannot be allowed without jeopardising the 
+rights and inter ests of third parties.
+4. In the case of re-use allowed in accordance with paragraph 3, points (b) and (c), the public sector bodies shall impose 
+conditions that preser ve the integr ity of the functioning of the technical system s of the secure processing environment 
+used. The public sector body shall reser ve the right to verify the process, the means and any results of processing of data 
+under take n by the re-user to preser ve the integrity of the protection of the data and reser ve the right to prohibit the use of 
+results that contain information jeopardising the rights and interests of third parties. The decision to prohibit the use of the 
+results shall be comprehensible and transparent to the re-user .
+5. Unless national law provid es for specifi c safeguards on applicable confidentiality obligations relating to the re-use of 
+data refer red to in Article 3(1), the public sector body shall make the re-use of data provid ed in accordance with 
+paragraph 3 of this Article conditional on the adherence by the re-user to a conf identiality oblig ation that prohibits the 
+disclosure of any information that jeopardises the rights and inter ests of third parties that the re-user may have acquired 
+despite the safeguards put in place. Re-users shall be prohibit ed from re-identifying any data subject to whom the data 
+relat es and shall take technical and operational measures to prevent re-identifi cation and to notify any data breac h 
+resulting in the re-identifi cation of the data subjects concer ned to the public sector body . In the event of the unauthor ised 
+re-use of non-personal data, the re-user shall, without dela y, where appropr iate with the assistance of the public sector 
+body , inform the legal persons whose rights and inter ests may be affect ed.EN Offi cial Jour nal of the European Union L 152/22 3.6.2022  
+6. Where the re-use of data cannot be allowe d in accordance with the obligations laid down in paragraphs 3 and 4 of 
+this Article and there is no legal basis for transmitting the data under Regulation (EU) 2016/679, the public sector body 
+shall make best efforts, in accordance with Union and national law, to provi de assistance to poten tial re-users in seeking 
+consent of the data subjects or permission from the data holders whose rights and inter ests may be affected by such re-use, 
+where it is feasible without a dispropor tionate burden on the public sector body . Where it provi des such assistance, the 
+public sector body may be assisted by the compet ent bodies refer red to in Article 7(1).
+7. Re-use of data shall be allowed only in compl iance with intellectual proper ty rights. The right of the maker of a 
+database as provid ed for in Article 7(1) of Directive 96/9/EC shall not be exercised by public sector bodies in order to 
+prevent the re-use of data or to restr ict re-use beyond the limits set by this Regulation.
+8. Where data requested is considered to be confidential, in accordance with Union or national law on commercial or 
+statistical confidentiality , the public sector bodies shall ensure that the confidential data is not disclosed as a result of 
+allowin g re-use, unless such re-use is allowed in accordance with paragraph 6.
+9. Where a re-user intends to transfer non-personal data protect ed on the grounds set out in Article 3(1) to a third 
+countr y, it shall inform the public sector body of its intenti on to transfer such data and the purpose of such transfer at the 
+time of requesting the re-use of such data. In the case of re-use in accordance with paragraph 6 of this Article, the re-user 
+shall, where appropr iate with the assistance of the public sector body , inform the lega l person whose rights and inter ests 
+may be affected of that intention, purpose and the appropr iate safeg uards. The public sector body shall not allow the 
+re-use unless the legal person gives permission for the transfer .
+10. Public sector bodies shall transmit non-personal conf idential data or data protect ed by intellectua l proper ty rights to 
+a re-user which intends to transfe r those data to a third countr y other than a countr y designat ed in accordance with 
+paragraph 12 only if the re-user contractually commits to:
+(a) complying with the oblig ations imposed in accordance with paragraphs 7 and 8 even after the data is transfe rred to the 
+third countr y; and
+(b) accepting the jurisdiction of the cour ts or tribunals of the Member State of the transmitting public sector body with 
+regard to any dispute relat ed to compl iance with paragraphs 7 and 8.
+11. Public sector bodies shall, where relevant and to the extent of their capabilities, provid e guidance and assistance to 
+re-users in compl ying with the oblig ations referred to in paragraph 10 of this Article.
+In order to assist public sector bodies and re-users, the Commission may adopt implemen ting acts establishing model 
+contractual clauses for compl ying with the oblig ations referred to in paragraph 10 of this Article. Those implementing acts 
+shall be adop ted in accordance with the examination procedure refer red to in Article 33(3).
+12. Where justif ied because of the substantial number of requests across the Union concer ning the re-use of non- 
+personal data in specifi c third countr ies, the Commission may adopt implementing acts declar ing that the legal, 
+super visor y and enforcement arrang ements of a third countr y:
+(a) ensure prot ection of intellectual proper ty and trade secrets in a way that is essentially equivalent to the prot ection 
+ensured under Union law;
+(b) are being effectively applied and enforced; and
+(c) provide effective judicial redress.
+Those implementing acts shall be adop ted in accordance with the examination procedure refer red to in Article 33(3).EN Offi cial Jour nal of the European Union 3.6.2022 L 152/23  
+13. Specifi c Union legislative acts may deem certain non-personal data categor ies held by public sector bodies to be 
+highly sensitive for the purposes of this Article where their transfer to third countr ies may put at risk Union public policy 
+objectives, such as safety and public health or may lead to the risk of re-identifi cation of non-personal, anony mised data. 
+Where such an act is adopt ed, the Commission shall adopt delegat ed acts in accordance with Article 32 supplementing 
+this Regulation by laying down special conditions applicable to the transfe rs of such data to third countr ies.
+Those special conditions shall be based on the nature of the non-personal data categor ies identified in the specific Union 
+legislative act and on the grounds for deeming those cate gories to be highly sensitive, taking into account the risks of 
+re-identifi cation of non-personal, anonymised data. They shall be non-discr iminator y and limited to what is necessar y to 
+achi eve the Union public policy objectives identif ied in that act, in accordance with the Union’s internati onal oblig ations.
+If required by specific Union legislative acts as refer red to in the first subparagraph, such special conditions may include 
+term s applicable for the transfer or technical arrangemen ts in this regar d, limitations with regard to the re-use of data in 
+third countr ies or categor ies of persons entitled to transfer such data to third countr ies or, in excep tional cases, restr ictions 
+with regar d to transfers to third countr ies.
+14. The natural or legal person to which the right to re-use non-personal data was granted may transfer the data only to 
+those third countr ies for whic h the requirements in paragraphs 10, 12 and 13 are met.
+Article 6
+Fees
+1. Public sector bodies whic h allow re-use of the cate gories of data referred to in Article 3(1) may charge fees for 
+allowin g the re-use of such data.
+2. Any fees charg ed pursuant to paragraph 1 shall be transparent, non-discr iminato ry, propor tionate and objectively 
+justif ied and shall not restr ict competition.
+3. Public sector bodies shall ensure that any fees can also be paid online through widely available cross-border payment 
+services, without discr imination based on the place of establishment of the payment service provider , the place of issue of 
+the payment instr ument or the location of the payment account within the Union.
+4. Where public sector bodies charg e fees, they shall take measures to provide incentives for the re-use of the categor ies 
+of data referred to in Article 3(1) for non-commercial purposes, such as scientific research purposes, and by SMEs and start- 
+ups in accordance with State aid rules. In that regar d, public sector bodies may also make the data available at a discounte d 
+fee or free of charg e, in particular to SMEs and start-ups, civil society and educational establishments. To that end, public 
+sector bodies may establish a list of categor ies of re-users to whic h data for re-use is made available at a discount ed fee or 
+free of charge. That list, together with the criteria used to establish it, shall be made public.
+5. Any fees shall be derived from the costs relat ed to conducting the procedure for requests for the re-use of the 
+catego ries of data refer red to in Article 3(1) and limited to the necessar y costs in relation to:
+(a) the reproduction, provision and dissemination of data;
+(b) the clearance of rights;
+(c) anonymisation or other forms of preparation of personal data and commercially conf idential data as provid ed for in 
+Article 5(3);
+(d) the maintenance of the secure processing environment ;
+(e) the acquisition of the right to allow re-use in accordance with this Chapt er by third parties outside the public sector; 
+and
+(f) assisting re-users in seeking consent from data subjects and permission from data holders whose rights and interests 
+may be affected by such re-use.EN Offi cial Jour nal of the European Union L 152/24 3.6.2022  
+6. The criteria and methodology for calculating fees shall be laid down by the Member States and published. The public 
+sector body shall publish a descr iption of the main cate gories of costs and the rules used for the allocation of costs.
+Article 7
+Competent bodies
+1. For the purpose of carrying out the tasks refer red to in this Article, each Member State shall designate one or more 
+compet ent bodies, which may be compet ent for particular sectors, to assist the public sector bodies which grant or refuse 
+access for the re-use of the cate gories of data refer red to in Article 3(1). Member States may either establish one or more 
+new compet ent bodies or rely on existing public sector bodies or on internal services of public sector bodies that fulfil the 
+conditions laid down in this Regulation.
+2. The compet ent bodies may be empo wered to grant access for the re-use of the cate gories of data refer red to in Article 
+3(1) pursuant to Union or national law whic h provides for such access to be grant ed. Where they grant or refuse access for 
+the re-use, Articles 4, 5, 6 and 9 shall apply to those compet ent bodies.
+3. The compet ent bodies shall have adequate legal, financial, technical and human resources to carry out the tasks 
+assigned to them, including the necessar y technical kno wledge to be able to comply with relevant Union or national law 
+concer ning the access regimes for the cate gories of data referred to in Article 3(1).
+4. The assistance provid ed for in paragraph 1 shall include, where necessar y:
+(a) providing technical suppor t by making available a secure processing environment for provid ing access for the re-use of 
+data;
+(b) providing guidance and technical suppor t on how to best structure and store data to make that data easily accessible;
+(c) providing technical suppor t for pseudonymisation and ensur ing data processing in a manner that effectively preser ves 
+the privacy , conf identiality , integr ity and accessibility of the information contained in the data for whic h re-use is 
+allowed, including techniques for the anonymisation, generalisation, suppression and randomisation of personal data 
+or other state-of-the-ar t privacy-preser ving methods, and the deletion of commercially confidential information, 
+including trade secrets or conte nt protect ed by intellectual proper ty rights;
+(d) assisting the public sector bodies, where relevant, to provi de suppor t to re-users in requesting consent for re-use from 
+data subjects or permission from data holders in line with their specifi c decisions, including on the jurisdiction in 
+which the data processing is intended to take place and assisting the public sector bodies in establishing technical 
+mechanisms that allow the transmission of requests for consent or permission from re-users, where practically feasible;
+(e) providing public sector bodies with assistance in assessing the adequacy of contractual commitments made by a re-user 
+pursuant to Article 5(10).
+5. Each Member State shall notify the Commission of the identity of the compet ent bodies designate d pursuant to 
+paragraph 1 by 24 Sept ember 2023 . Each Member State shall also notify the Commission of any subsequent change to the 
+identity of those compet ent bodies.
+Article 8
+Single information points
+1. Member States shall ensure that all relevant information concer ning the application of Articles 5 and 6 is available 
+and easily accessible through a sing le information point. Member States shall establish a new body or designate an existing 
+body or structure as the sing le information point. The sing le information point may be linked to sector al, regional or local 
+information points. The functions of the sing le information point may be automat ed provid ed that the public sector body 
+ensures adequate suppor t.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/25  
+2. The sing le information point shall be compet ent to receive enquir ies or requests for the re-use of the categor ies of 
+data refer red to in Article 3(1) and shall transmit them, where possible and appropr iate by autom ated means, to the 
+compet ent public sector bodies, or the compe tent bodies refer red to in Article 7(1), where relevant. The sing le information 
+point shall make available by electronic means a searchable asset list containing an overview of all available data resources 
+including, where relevant, those data resources that are available at sectoral, regional or local information points, with 
+relevant information descr ibing the available data, including at least the data format and size and the conditions for 
+their re-use.
+3. The sing le information point may establish a separate, simplified and well-documented information channel for SMEs 
+and start-ups, addressing their needs and capabilities in requesting the re-use of the catego ries of data refer red to in 
+Article 3(1).
+4. The Commission shall establish a European sing le access point offer ing a searchable electronic register of data 
+available in the national sing le information points and further information on how to request data via those national sing le 
+information points.
+Article 9
+Procedure for reques ts for re-use
+1. Unless shor ter time limits have been established in accordance with national law, the compet ent public sector bodies 
+or the compet ent bodies referred to in Article 7(1) shall adopt a decision on the request for the re-use of the cate gories of 
+data referred to in Article 3(1) within two months of the date of receip t of the request.
+In the case of exce ptionally extensi ve and compl ex requests for re-use, that two-month period may be extended by up to 
+30 days. In such cases the compe tent public sector bodies or the compet ent bodies refer red to in Article 7(1) shall notify 
+the applicant as soon as possible that more time is needed for conducting the procedure, together with the reasons for the 
+dela y.
+2. Any natural or legal person directly affected by a decision as refer red to in paragraph 1 shall have an effective right of 
+redress in the Member State where the relevant body is locat ed. Such a right of redress shall be laid down in national law 
+and shall include the possibility of review by an impa rtial body with the appropr iate exper tise, such as the national 
+competition author ity, the relevant access-to-documents author ity, the super visor y author ity established in accordance 
+with Regulation (EU) 2016/679 or a national judicial author ity, whose decisions are binding upon the public sector body 
+or the compe tent body concer ned.
+CHAPTER III
+Requir ements applicable to data inter mediation services
+Article 10
+Data inter mediation services
+The provision of the followi ng data intermediation services shall comply with Article 12 and shall be subject to a 
+notificati on procedure:
+(a) interm ediation services between data holders and poten tial data users, including making available the technical or other 
+means to enable such services; those services may include bilate ral or multilat eral exchanges of data or the creation of 
+platf orms or databases enabling the exchange or joint use of data, as well as the establishment of other specific 
+infrastr ucture for the inter connection of data holders with data users;
+(b) interm ediation services between data subjects that seek to mak e their personal data available or natural persons that 
+seek to make non-personal data available, and poten tial data users, including making available the technical or other 
+means to enable such services, and in particular enabling the exer cise of the data subjects’ rights provided in Regulation 
+(EU) 2016/679;
+(c) services of data cooperatives.EN Offi cial Jour nal of the European Union L 152/26 3.6.2022  
+Article 11
+Notif ication by data inter mediation services providers
+1. Any data intermediation services provid er who intends to provi de the data intermediation services referred to in 
+Article 10 shall submit a notification to the compet ent author ity for data interm ediation services.
+2. For the purposes of this Regulation, a data intermediation services provid er with establishments in more than one 
+Member State shall be deemed to be under the jurisdiction of the Member State in whic h it has its main establishment, 
+without prejudice to Union law regulating cross-border actions for damages and relat ed proceedings.
+3. A data intermediation services provider that is not established in the Union, but which offers the data intermediation 
+services refer red to in Article 10 within the Union, shall designat e a legal representative in one of the Member States in 
+which those services are offered.
+For the purpose of ensur ing compl iance with this Regulation, the legal representative shall be mandated by the data 
+interm ediation services provi der to be addressed in addition to or instead of it by compe tent author ities for data 
+interm ediation services or data subjects and data holders, with regard to all issues related to the data interm ediation 
+services provi ded. The legal representative shall cooperate with and compreh ensively demonstrate to the compet ent 
+author ities for data intermediati on services, upon request, the actions taken and provi sions put in place by the data 
+interm ediation services provider to ensure compl iance with this Regulation.
+The data interm ediation services provider shall be deemed to be under the jurisdiction of the Member State in which the 
+lega l representative is located. The designation of a legal representative by the data intermediation services provider shall 
+be without prejudice to any legal actions which could be initiate d against the data interm ediation services provider .
+4. After having submitted a notificati on in accordance with paragraph 1, the data interm ediation services provider may 
+start the activity subject to the conditions laid down in this Chapt er.
+5. The notificati on refer red to in paragraph 1 shall entitle the data intermediation services provider to provide data 
+interm ediation services in all Member States.
+6. The notifi cation refer red to in paragraph 1 shall include the followi ng information:
+(a) the name of the data interm ediation services provi der;
+(b) the data interm ediation services provider ’s legal status, form, ownership structure, relevant subsidiar ies and, where the 
+data intermediation services provider is registere d in a trade or other similar public national register , registration 
+number ;
+(c) the address of the data interm ediation services provid er’s main establishment in the Union, if any, and, where 
+applicable, of any secondar y branch in another Member State or that of the legal representative;
+(d) a public website where complet e and up-to-dat e information on the data interm ediation services provider and the 
+activities can be found, including as a minimum the information referred to in points (a), (b), (c) and (f);
+(e) the data interm ediation services provi der’s contact persons and contact details;
+(f) a descr iption of the data interm ediation service the data intermediation services provid er intends to provide, and an 
+indication of the categor ies listed in Article 10 under which such data intermediation service falls;
+(g) the estimated date for starting the activity , if different from the date of the notific ation.
+7. The compe tent author ity for data interm ediation services shall ensure that the notificati on procedure is non- 
+discr iminato ry and does not distor t the competition.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/27  
+8. At the request of the data interm ediation services provid er, the compet ent author ity for data interm ediation services 
+shall, within one week of a duly and fully compl eted notification, issue a standardised declaration, confir ming that the data 
+interm ediation services provider has submitt ed the notifi cation refer red to in paragraph 1 and that the notifi cation contains 
+the information refer red to in paragraph 6.
+9. At the request of the data interm ediation services provid er, the compet ent author ity for data interm ediation services 
+shall conf irm that the data interm ediation services provider compl ies with this Article and Article 12. Upon receip t of 
+such a conf irmation, that data interm ediation services provider may use the label ‘data interm ediation services provider 
+recognised in the Union’ in its written and spoken communication, as well as a common logo.
+In order to ensure that data interm ediation services provid ers recognised in the Union are easily identifiable throughout the 
+Union, the Commission shall, by means of implementing acts, establish a design for the common logo. Data intermediati on 
+services providers recognised in the Union shall displa y the common logo clearly on ever y online and offline publication 
+that relat es to their data interm ediation activities.
+Those implementing acts shall be adop ted in accordance with the advisor y procedure referred to in Article 33(2).
+10. The compet ent author ity for data intermediation services shall notify the Commission of each new notification by 
+electronic means without dela y. The Commission shall keep and regularly update a public register of all data 
+interm ediation services providers provi ding their services in the Union. The information refer red to in paragraph 6, points 
+(a), (b), (c), (d), (f) and (g), shall be published in the public register .
+11. The compe tent author ity for data intermediation services may charg e fees for the notifi cation in accordance with 
+national law. Such fees shall be propor tionate and objective and be based on the administrative costs relat ed to the 
+monitori ng of compliance and other mark et control activities of the compet ent author ity for data interm ediation services 
+in relation to notifi cations of data interm ediation services providers. In the case of SMEs and start-ups, the compe tent 
+author ity for data interm ediation services may charge a discounted fee or waive the fee.
+12. Data intermediati on services provid ers shall notify the compet ent author ity for data interm ediation services of any 
+changes to the information provided pursuant to paragraph 6 within 14 days of the date of the change.
+13. Where a data intermediation services provider ceases its activities, it shall notify the relevant compet ent author ity 
+for data interm ediation services deter mined pursuant to paragraphs 1, 2 and 3 within 15 days.
+14. The compet ent author ity for data intermediation services shall notify the Commission of each notificati on refer red 
+to in paragraphs 12 and 13 by electronic means without dela y. The Commission shall update the public register of the data 
+interm ediation services providers in the Union according ly.
+Article 12
+Conditions for providing data inter mediation services
+The provision of data intermediation services refer red in Article 10 shall be subject to the follo wing conditions:
+(a) the data interm ediation services provider shall not use the data for which it provid es data interm ediation services for 
+purposes other than to put them at the disposal of data users and shall provid e data intermediation services through a 
+separate legal person;
+(b) the commercial terms, including pricing, for the provision of data intermediation services to a data holder or data user 
+shall not be dependent upon whether the data holder or data user uses other services provi ded by the same data 
+interm ediation services provid er or by a relat ed entity , and if so to what degree the data holder or data user uses such 
+other services;EN Offi cial Jour nal of the European Union L 152/28 3.6.2022  
+(c) the data collect ed with respect to any activity of a natural or legal person for the purpose of the provision of the data 
+interm ediation service, including the date, time and geolocation data, duration of activity and connections to other 
+natural or lega l persons established by the person who uses the data interm ediation service, shall be used only for the 
+development of that data interm ediation service, which may entail the use of data for the detection of fraud or 
+cybersecur ity, and shall be made available to the data holders upon request ;
+(d) the data interm ediation services provider shall facilitat e the exchange of the data in the format in which it receives it 
+from a data subject or a data holder , shall conver t the data into specifi c formats only to enhance inter operability 
+within and across sector s or if request ed by the data user or where mandate d by Union law or to ensure 
+harmonisation with intern ational or European data standards and shall offer an opt-out possibility regarding those 
+conversions to data subjects or data holders, unless the conver sion is mandate d by Union law;
+(e) data interm ediation services may include offer ing additional specifi c tools and services to data holders or data subjects 
+for the specifi c purpose of facilita ting the exchange of data, such as temporar y storag e, curation, conver sion, 
+anonym isation and pseudony misation, such tools being used only at the explicit request or approval of the data 
+holder or data subject and third-par ty tools offered in that cont ext not being used for other purposes;
+(f) the data intermediation services provider shall ensure that the procedure for access to its service is fair, transparent and 
+non-discr iminator y for both data subjects and data holders, as well as for data users, including with regar d to prices 
+and term s of service;
+(g) the data interm ediation services provi der shall have procedures in place to prevent fraudulent or abusive practices in 
+relation to parties seeking access through its data interm ediation services;
+(h) the data interm ediation services provider shall, in the event of its insolvency , ensure a reasonable continuity of the 
+provision of its data intermediation services and, where such data interm ediation services ensure the storag e of data, 
+shall have mechanisms in place to allow data holders and data users to obtain access to, to transfer or to retrieve their 
+data and, where such data interm ediation services are provid ed between data subjects and data users, to allow data 
+subjects to exercise their rights;
+(i) the data interm ediation services provid er shall take appropr iate measures to ensure inter operability with other data 
+interm ediation services, inter alia, by means of commonly used open standards in the sector in which the data 
+interm ediation services provi der operat es;
+(j) the data intermediation services provid er shall put in place adequate technical, legal and organisational measures in 
+order to prevent the transfer of or access to non-personal data that is unlawful under Union law or the national law of 
+the relevant Member State ;
+(k) the data interm ediation services provider shall without dela y inform data holders in the event of an unauthor ised 
+transfer , access or use of the non-personal data that it has shared;
+(l) the data interm ediation services provid er shall take necessar y measures to ensure an appropr iate level of secur ity for 
+the storag e, processing and transmission of non-personal data, and the data intermediation services provid er shall 
+further ensure the highest level of secur ity for the storage and transmission of competiti vely sensitive information;
+(m) the data interm ediation services provider offer ing services to data subjects shall act in the data subjects’ best inter est 
+where it facilitates the exer cise of their rights, in particular by informing and, where appropr iate, advising data 
+subjects in a concise, transparent, intelligible and easily accessible manner about intended data uses by data users and 
+standard terms and conditions attached to such uses before data subjects give consent ;
+(n) where a data interm ediation services provi der provid es tools for obtaining consent from data subjects or permissions 
+to process data made available by data holders, it shall, where relevant, specify the third-countr y jurisdiction in whic h 
+the data use is intended to take place and provide data subjects with tools to both give and withdra w consent and data 
+holders with tools to both give and withdra w permissions to process data;
+(o) the data interm ediation services provider shall maintain a log record of the data intermediati on activity .EN Offi cial Jour nal of the European Union 3.6.2022 L 152/29  
+Article 13
+Competent author ities for data inter mediation services
+1. Each Member State shall designat e one or more compe tent author ities to carry out the tasks related to the notificati on 
+procedure for data interm ediation services and shall notify the Commission of the identity of those compet ent author ities 
+by 24 Sept ember 2023 . Each Member State shall also notify the Commission of any subsequent change to the identity of 
+those compet ent author ities.
+2. The compet ent author ities for data intermediation services shall compl y with the requirements set out in Article 26.
+3. The powers of the compet ent author ities for data interm ediation services are without prejudice to the powers of the 
+data protect ion author ities, national competition author ities, author ities in charg e of cybersecur ity and other relevant 
+sector al author ities. In accordance with their respective compet ences under Union and national law, those author ities shall 
+establish strong cooperation and exchang e information as is necessar y for the exer cise of their tasks in relation to data 
+interm ediation services providers, and shall aim to achi eve consiste ncy in the decisions taken in applying this Regulation.
+Article 14
+Monito ring of compliance
+1. The compet ent author ities for data intermediation services shall monitor and super vise compliance of data 
+interm ediation services providers with the requirements of this Chapt er. The compet ent author ities for data intermediation 
+services may also monit or and super vise the compl iance of data interm ediation services providers, on the basis of a request 
+by a natural or legal person.
+2. The compet ent author ities for data interm ediation services shall have the power to request from data intermediation 
+services providers or their legal representatives all the information that is necessar y to verify compl iance with the 
+requirements of this Chapt er. Any request for information shall be propor tionate to the performa nce of the task and shall 
+be reasoned.
+3. Where the compet ent author ity for data interm ediation services finds that a data interm ediation services provider 
+does not comply with one or more of the requirements of this Chapt er, it shall notify that data intermediation services 
+provid er of those findings and give it the oppor tunity to state its views, within 30 days of the receipt of the notifi cation.
+4. The compet ent author ity for data intermediation services shall have the power to require the cessation of the 
+infringement refer red to in paragraph 3 within a reasonable time limit or immediat ely in the case of a serious infringement 
+and shall take appropr iate and propor tionate measures with the aim of ensur ing compl iance. In that regard, the compet ent 
+author ity for data interm ediation services shall have the power, where appropr iate:
+(a) to impose, through administrative procedures, dissuasive financial penalties, which may include periodic penalties and 
+penalties with retroactive effect, to initiate lega l proceedings for the imposition of fines, or both;
+(b) to require a postponement of the commencement or a suspension of the provi sion of the data intermediati on service 
+until any changes to the conditions request ed by the compet ent author ity for data interm ediation services have been 
+made; or
+(c) to require the cessation of the provision of the data interm ediation service in the event that serious or repeated 
+infringements have not been remedied despite prior notification in accordance with paragraph 3.
+The compet ent author ity for data interm ediation services shall request the Commission to remo ve the data intermediation 
+services provid er from the register of data interm ediation services provi ders once it has ordered the cessation of the 
+provision of the data intermediation service in accordance with the first subparagraph, point (c).EN Offi cial Jour nal of the European Union L 152/30 3.6.2022  
+If a data interm ediation services provid er remedies infringements, that data interm ediation services provid er shall re-notify 
+the compet ent author ity for data interm ediation services. The compet ent author ity for data intermediation services shall 
+notify the Commission of each new re-notif ication.
+5. Where a data interm ediation services provider that is not established in the Union fails to designat e a legal 
+representative or the legal representative fails, upon request of the compet ent author ity for data interm ediation services, to 
+provid e the necessar y information that compreh ensively demonstrates compl iance with this Regulation, the compet ent 
+author ity for data intermediation services shall have the power to postpone the commencement of or to suspend the 
+provision of the data intermediation service until the lega l representative is designat ed or the necessar y information is 
+provid ed.
+6. The compet ent author ities for data interm ediation services shall notify the data intermediation services provid er 
+concer ned of the measures imposed pursuant to paragraphs 4 and 5 and the reasons on whic h they are based, as well as 
+the necessar y steps to be taken to rectify the relevant shor tcomings, without dela y, and shall stipulat e a reasonable period, 
+which shall not be long er than 30 days, for the data intermediation services provid er to compl y with those measures.
+7. If a data intermediation services provi der has its main establishment or its lega l representative in a Member State but 
+provid es services in other Member States, the compet ent author ity for data interm ediation services of the Member State of 
+the main establishment or where the legal representative is locat ed and the compe tent author ities for data interm ediation 
+services of those other Member States shall cooperate and assist each other . Such assistance and cooperation may cover 
+information exchanges between the compet ent author ities for data interm ediation services concer ned for the purposes of 
+their task s under this Regulation and reasoned requests to take the measures referred to in this Article.
+Where a compet ent author ity for data interm ediation services in one Member State requests assistance from a compet ent 
+author ity for data interm ediation services in another Member State, it shall submit a reasoned request. The compe tent 
+author ity for data intermediation services shall, upon such a request, provid e a response without dela y and within a 
+timeframe propor tionate to the urgency of the request.
+Any information exchanged in the conte xt of assistance requested and provided under this paragraph shall be used only in 
+respect of the matte r for whic h it was requeste d.
+Article 15
+Exceptions
+This Chapt er shall not apply to recognised data altruism organisati ons or other not-f or-profi t entities insof ar as their 
+activities consist of seeking to collect data for objectives of general interest, made available by natural or legal persons on 
+the basis of data altruism, unless those organisations and entities aim to establish commercial relationships between an 
+undeterm ined number of data subjects and data holders on the one hand and data users on the other .
+CHAPTER IV
+Data altruism
+Article 16
+National arrangements for data altruism
+Member States may have in place orga nisational or technical arrangements, or both, to facilita te data altruism. To that end, 
+Member States may establish national policies for data altruism. Those national policies may, in particular , assist data 
+subjects in making personal data related to them held by public sector bodies available voluntar ily for data altruism, and 
+set out the necessar y information that is required to be provided to data subjects concer ning the re-use of their data in the 
+general inter est.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/31  
+If a Member State develops such national policies, it shall notify the Commission thereof.
+Article 17
+Public registers of recognised data altruism organisations
+1. Each compet ent author ity for the registration of data altruism organisations shall keep and regularly updat e a public 
+national register of recognised data altruism organisations.
+2. The Commission shall maintain a public Union register of recognised data altruism orga nisations for information 
+purposes. Prov ided that an entity is registered in the public national register of recognised data altruism organisations in 
+accordance with Article 18, it may use the label ‘data altruism orga nisation recognised in the Union’ in its written and 
+spoken communication, as well as a common logo.
+In order to ensure that recognised data altruism organisations are easily identifiable throughout the Union, the Commission 
+shall, by means of implementing acts, establish a design for the common logo. Recognised data altruism organisations shall 
+displa y the common logo clearly on ever y online and offline publication that relat es to their data altruism activities. The 
+common logo shall be accompanied by a QR code with a link to the public Union register of recognised data altruism 
+organisations.
+Those implementing acts shall be adop ted in accordance with the advisor y procedure referred to in Article 33(2).
+Article 18
+General requirements for registrati on
+In order to qualify for registration in a public national register of recognised data altruism organisations, an entity shall:
+(a) carry out data altruism activities;
+(b) be a legal person established pursuant to national law to meet objectives of general interest as provi ded for in national 
+law, where applicable;
+(c) operate on a not-f or-profit basis and be legally independent from any entity that operates on a for-profit basis;
+(d) carry out its data altruism activities through a structure that is functionally separate from its other activities;
+(e) comply with the rulebook referred to Article 22(1), at the latest 18 months after the date of entr y into force of the 
+delegat ed acts refer red to in that paragraph.
+Article 19
+Registration of recognised data altruism organisations
+1. An entity which meets the requirements of Article 18 may submit an application for registration in the public 
+national register of recognised data altruism organisations in the Member State in which it is established.
+2. An entity which meets the requirements of Article 18 and has establishments in more than one Member State may 
+submit an application for registration in the public national register of recognised data altruism organisations in the 
+Member State in which it has its main establishment.
+3. An entity whic h meets the requirements of Article 18 but which is not established in the Union shall designate a legal 
+representative in one of the Member States in which the data altruism services are offered.EN Offi cial Jour nal of the European Union L 152/32 3.6.2022  
+For the purpose of ensur ing compl iance with this Regulation, the lega l representative shall be mandat ed by the entity to be 
+addressed in addition to or inste ad of it by compet ent author ities for the registration of data altruism organisations or data 
+subjects and data holders, with regar d to all issues related to that entity . The legal representative shall cooperate with and 
+compreh ensively demonstrate to the compet ent author ities for the registration of data altruism organisations, upon 
+request, the actions take n and provisions put in place by the entity to ensure compl iance with this Regulation.
+The entity shall be deemed to be under the jurisdiction of the Member State in which the legal representative is located. 
+Such an entity may submit an application for registration in the public national register of recognised data altruism 
+organisations in that Member State. The designation of a legal representative by the entity shall be without prejudice to any 
+lega l actions whic h could be initiated again st the entity .
+4. Applications for registration referred to in paragraphs 1, 2 and 3 shall contain the followi ng information:
+(a) the name of the entity ;
+(b) the entity’s legal status, form and, where the entity is register ed in a public national registe r, registration number ;
+(c) the statute s of the entity , where appropr iate;
+(d) the entity’s sources of income;
+(e) the address of the entity’s main establishment in the Union, if any, and, where applicable, any secondar y branch in 
+another Member State or that of the legal representative;
+(f) a public website where compl ete and up-to-dat e information on the entity and the activities can be found, including as 
+a minimum the information refer red to in points (a), (b), (d), (e) and (h);
+(g) the entity’s contact persons and contact details;
+(h) the objectives of general inter est it intends to promote when collecting data;
+(i) the nature of the data that the entity intends to control or process, and, in the case of personal data, an indication of the 
+categor ies of personal data;
+(j) any other documents which demonstrate that the requirements of Article 18 are met.
+5. Where the entity has submitted all necessar y information pursuant to paragraph 4 and after the compet ent author ity 
+for the registration of data altruism organisations has evaluate d the application for registration and found that the entity 
+compl ies with the requirements of Article 18, it shall register the entity in the public national register of recognised data 
+altruism organisations within 12 week s after the receipt of the application for registration. The registration shall be valid 
+in all Member States.
+The compe tent author ity for the registration of data altruism organisations shall notify the Commission of any registration. 
+The Commission shall include that registration in the public Union register of recognised data altruism organisations.
+6. The information refer red to in paragraph 4, points (a), (b), (f), (g) and (h), shall be published in the relevant public 
+national register of recognised data altruism organisations.
+7. A recognised data altruism orga nisation shall notify the relevant compe tent author ity for the registration of data 
+altruism organisations of any change s to the information provided pursuant to paragraph 4 within 14 days of the date of 
+the change.
+The compet ent author ity for the registration of data altruism organisations shall notify the Commission of each such 
+notificati on by electronic means without dela y. Based on such a notification, the Commission shall updat e the public 
+Union registe r of recognised data altruism organisations without dela y.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/33  
+Article 20
+Transparency requirements
+1. A recognised data altruism organisation shall keep full and accurate records concer ning:
+(a) all natural or lega l persons that were given the possibility to process data held by that recognised data altruism 
+organisation, and their contact details;
+(b) the date or duration of the processing of personal data or use of non-personal data;
+(c) the purpose of the processing as declared by the natural or legal person that was given the possibility of processing;
+(d) the fees paid by natural or legal persons processing the data, if any.
+2. A recognised data altruism organisati on shall draw up and transmit to the relevant compe tent author ity for the 
+registration of data altruism organisations an annual activity repor t whic h shall contain at least the following:
+(a) information on the activities of the recognised data altruism organisation;
+(b) a descr iption of the way in which the objectives of general interest for which data was collected have been promot ed 
+during the given financial year;
+(c) a list of all natural and legal persons that were allowed to process data it holds, including a summar y descr iption of the 
+objectives of general inter est pursued by such data processing and the descr iption of the technical means used for it, 
+including a descr iption of the techniques used to preser ve privacy and data prote ction;
+(d) a summar y of the results of the data processing allowe d by the recognised data altruism organisation, where applicable;
+(e) information on sources of revenue of the recognised data altruism organisation, in particular all revenue from allowing 
+access to the data, and on expenditure.
+Article 21
+Specif ic requirements to safe guard rights and interests of data subjects and data holders with regard to their data
+1. A recognised data altruism organisation shall inform data subjects or data holders prior to any processing of their 
+data in a clear and easily compreh ensible manner of:
+(a) the objectives of general interest and, if applicable, the specifi ed, explicit and legitimate purpose for which personal data 
+is to be processed, and for which it permits the processing of their data by a data user;
+(b) the location of and the objectives of general interest for which it permits any processing carried out in a third countr y, 
+where the processing is carried out by the recognised data altruism organisation.
+2. The recognised data altruism organisation shall not use the data for other objectives than those of general interest for 
+which the data subject or data holder allows the processing. The recognised data altruism organisation shall not use 
+misleading mark eting practices to solicit the provis ion of data.
+3. The recognised data altruism organisation shall provide tools for obtaining consent from data subjects or permissions 
+to process data made available by data holders. The recognised data altruism organisation shall also provi de tools for easy 
+withdra wal of such consent or permission.
+4. The recognised data altruism organisation shall take measures to ensure an appropr iate level of secur ity for the 
+storag e and processing of non-personal data that it has collect ed based on data altruism.
+5. The recognised data altruism organisation shall, without dela y, inform data holders in the event of any unauthor ised 
+transfer , access or use of the non-personal data that it has shared.EN Offi cial Jour nal of the European Union L 152/34 3.6.2022  
+6. Where the recognised data altruism organisation facilitat es data processing by third parties, including by provi ding 
+tools for obtaining consent from data subjects or permissions to process data made available by data holders, it shall, 
+where relevant, specify the third-countr y jurisdiction in which the data use is intended to take place.
+Article 22
+Rulebook
+1. The Commission shall adop t delegat ed acts in accordance with Article 32, supplementing this Regulation by 
+establishing a rulebook laying down :
+(a) appropr iate information requirements to ensure that data subjects and data holders are provided, before a consent or 
+permission for data altruism is given, with sufficiently detailed, clear and transparent information regar ding the use of 
+data, the tools for giving and withdrawing consent or permission, and the measures taken to avoid misuse of the data 
+shared with the data altruism organisation;
+(b) appropr iate technical and secur ity requirements to ensure the appropr iate level of secur ity for the storage and 
+processing of data, as well as for the tools for giving and withdra wing consent or permission;
+(c) communication roadmaps taking a multi-disciplinar y approac h to raise awareness of data altruism, of the designation 
+as a ‘data altruism organisation recognised in the Union’ and of the rulebook among relevant stak eholders, in 
+particular data holders and data subjects that would pote ntially share their data;
+(d) recommendations on relevant inter operability standards.
+2. The rulebook refer red to in paragraph 1 shall be prepared in close cooperation with data altruism organisations and 
+relevant stakeholders.
+Article 23
+Competent author ities for the registration of data altruism organisations
+1. Each Member State shall designat e one or more compet ent author ities responsible for its public national register of 
+recognised data altruism organisations.
+The compet ent author ities for the registration of data altruism organisations shall compl y with the requirements set out in 
+Article 26.
+2. Each Member State shall notify the Commission of the identity of their compet ent author ities for the registration of 
+data altruism organisations by 24 Sept ember 2023 . Each Member State shall also notify the Commission of any 
+subsequent chang e to the identity of those compet ent author ities.
+3. The compe tent author ity for the registration of data altruism organisations of a Member State shall under take its tasks 
+in cooperation with the relevant data protection author ity, where such tasks are related to processing of personal data, and 
+with relevant sectora l author ities of that Member State.
+Article 24
+Monito ring of compliance
+1. The compet ent author ities for the registration of data altruism organisations shall monit or and super vise compl iance 
+of recognised data altruism organisations with the requirements laid down in this Chapt er. The compe tent author ity for the 
+registration of data altruism organisations may also monitor and super vise the compliance of such recognised data altruism 
+organisations, on the basis of a request by a natural or legal person.
+2. The compe tent author ities for the registration of data altruism organisations shall have the power to request 
+information from recognised data altruism organisations that is necessar y to verify compl iance with the requirements of 
+this Chapt er. Any request for information shall be propor tionate to the performa nce of the task and shall be reasoned.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/35  
+3. Where the compet ent author ity for the registration of data altruism organisations finds that a recognised data 
+altruism organisation does not compl y with one or more of the requirements of this Chapt er, it shall notify the recognised 
+data altruism orga nisation of those findings and give it the oppor tunity to state its views within 30 days of the receipt of the 
+notificati on.
+4. The compet ent author ity for the registration of data altruism organisations shall have the power to require the 
+cessation of the infringe ment referred to in paragraph 3 either immediately or within a reasonable time limit and shall take 
+appropr iate and propor tionat e measures with the aim of ensur ing compl iance.
+5. If a recognised data altruism organisati on does not comply with one or more of the requirements of this Chapt er even 
+after having been notified in accordance with paragraph 3 by the compet ent author ity for the registration of data altruism 
+organisations, that recognised data altruism organisati on shall:
+(a) lose its right to use the label ‘data altruism orga nisation recognised in the Union’ in any written and spok en 
+communication;
+(b) be remo ved from the relevant public national register of recognised data altruism organisations and the public Union 
+register of recognised data altruism organisations.
+Any decision revoki ng the right to use the label ‘data altruism organisation recognised in the Union’ under the first 
+subparagraph, point (a), shall be made public by the compet ent author ity for the registration of data altruism organisations.
+6. If a recognised data altruism organisation has its main establishment or its legal representative in a Member State but 
+is active in other Member States, the compet ent author ity for the registration of data altruism organisations of the 
+Member State of the main establishment or where the legal representative is locat ed and the compet ent author ities for the 
+registration of data altruism organisations of those other Member States shall cooperate and assist each other . Such 
+assistance and cooperation may cover information exchanges between the compet ent author ities for the registration of 
+data altruism organisations concer ned for the purposes of their task s under this Regulation and reasoned requests to take 
+the measures refer red to in this Article.
+Where a compet ent author ity for the registration of data altruism organisations in one Member State requests assistance 
+from a compet ent author ity for the registration of data altruism organisations in another Member State, it shall submit a 
+reasoned request. The compet ent author ity for the registration of data altruism organisations shall, upon such a request, 
+provid e a response without dela y and within a timeframe propor tionate to the urgency of the request.
+Any information exchanged in the conte xt of assistance requested and provided under this paragraph shall be used only in 
+respect of the matte r for whic h it was requeste d.
+Article 25
+European data altruism consent form
+1. In order to facilitate the collection of data based on data altruism, the Commission shall adopt implementing acts 
+establishing and developing a European data altruism consent form, after consulting the European Data Protection Board, 
+taking into account the advice of the European Data Innovatio n Board and duly involving relevant stake holders. The form 
+shall allow the collection of consent or permission across Member State s in a unif orm format. Those implementing acts 
+shall be adop ted in accordance with the advisor y procedure referred to in Article 33(2).
+2. The European data altruism consent form shall use a modular approach allowing customi sation for specif ic sectors 
+and for diffe rent purposes.
+3. Where personal data are provided, the European data altruism consent form shall ensure that data subjects are able to 
+give consent to and withdra w consent from a specific data processing operation in compl iance with the requirements of 
+Regulation (EU) 2016/679.
+4. The form shall be available in a manner that can be printed on paper and is easily understandable as well as in an 
+electronic, mach ine-readable form.EN Offi cial Jour nal of the European Union L 152/36 3.6.2022  
+CHAPTER V
+Compe tent author ities and procedur al provisions
+Article 26
+Requirements relating to competent author ities
+1. The compet ent author ities for data intermediation services and the compet ent author ities for the registration of data 
+altruism organisations shall be legally distinct from, and functionally independent of, any data interm ediation services 
+provid er or recognised data altruism organisation. The functions of the compet ent author ities for data intermediation 
+services and the compet ent author ities for the registration of data altruism organisations may be carried out by the same 
+author ity. Member States may either establish one or more new author ities for those purposes or rely on existing ones.
+2. Com petent author ities for data interm ediation services and compet ent author ities for the registration of data altruism 
+organisations shall exercise their tasks in an impartial, transparent, consistent, reliable and timely manner . Where they 
+exer cise their tasks, they shall safeg uard fair competition and non-discr imination.
+3. The top- level manage ment and personnel responsible for carrying out the relevant tasks of the compe tent author ities 
+for data intermediation services and the compet ent author ities for the registration of data altruism organisations shall not 
+be the designer , manufa cturer , supplier , installer , purchaser , owner , user or maintainer of the services which they evaluate, 
+nor the author ised representative of any of those parties. This shall not preclude the use of evaluated services that are 
+necessar y for the operations of the compet ent author ity for data intermediation services and the compet ent author ity for 
+the registration of data altruism organisations or the use of such services for personal purposes.
+4. The top- level manag ement and personnel of the compet ent author ities for data intermediation services and the 
+compet ent author ities for the registration of data altruism organisations shall not engag e in any activity that may conf lict 
+with their independence of judgment or integrity in relation to evaluation activities assigned to them.
+5. The compet ent author ities for data intermediation services and the compet ent author ities for the registration of data 
+altruism organisations shall have at their disposal the adequate financia l and human resources to carry out the tasks 
+assigned to them, including the necessar y technical knowledg e and resources.
+6. The compet ent author ities for data intermediation services and the compet ent author ities for the registration of data 
+altruism organisations of a Member State shall provid e the Commission and compet ent author ities for data intermediation 
+services and the compet ent author ities for the registration of data altruism organisations from other Member States, on 
+reasoned request and without dela y, with the information necessar y to carry out their tasks under this Regulation. Where a 
+compet ent author ity for data interm ediation services or a compet ent author ity for the registration of data altruism 
+organisations considers the information requested to be conf idential in accordance with Union and national law on 
+commercial and professional confidentiality , the Commission and any other compe tent author ities for data intermediation 
+services or compet ent author ities for the registration of data altruism organisations concer ned shall ensure such 
+conf identiality .
+Article 27
+Right to lodge a complaint
+1. Natural and legal persons shall have the right to lodge a compl aint in relation to any matte r falling within the scope of 
+this Regulation, individually or, where relevant, collectively , with the relevant compe tent author ity for data interm ediation 
+services against a data interm ediation services provid er or with the relevant compet ent author ity for the registration of 
+data altruism organisations against a recognised data altruism organisation.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/37  
+2. The compet ent author ity for data interm ediation services or the compet ent author ity for the registration of data 
+altruism organisations with whic h the compl aint has been lodg ed shall inform the compl ainant of:
+(a) the progress of the proceedings and of the decision taken; and
+(b) the judicial remedies provided for in Article 28.
+Article 28
+Right to an effectiv e judicial remedy
+1. Notwithstanding any administrative or other non-judicial remedies, any affect ed natural and legal persons shall have 
+the right to an effective judicial remedy with regar d to legally binding decisions refer red to in Article 14 take n by the 
+compet ent author ities for data interm ediation services in the manage ment, control and enforcement of the notifi cation 
+regime for data interm ediation services providers and legally binding decisions refer red to in Articles 19 and 24 taken by 
+the compet ent author ities for the registration of data altruism organisations in the monitori ng of recognised data altruism 
+organisations.
+2. Proceedings pursuant to this Article shall be brought before the cour ts or tribunals of the Member State of the 
+compet ent author ity for data intermediation services or the compe tent author ity for the registration of data altruism 
+organisations against which the judicial remedy is sought individually or, where relevant, collectively by the representatives 
+of one or more natural or legal persons.
+3. Where a compet ent author ity for data intermediati on services or a compet ent author ity for the registration of data 
+altruism organisati ons fails to act on a compl aint, any affected natural and legal persons shall, in accordance with national 
+law, either have the right to an effective judicial remedy or access to review by an impartial body with the appropr iate 
+exper tise.
+CHAPTER VI
+European Data Innovatio n Boar d
+Article 29
+European Data Inno vation Board
+1. The Commission shall establish a European Data Inno vation Board in the form of an exper t group, consisting of 
+representatives of the compet ent author ities for data interm ediation services and the compet ent author ities for the 
+registration of data altruism organisations of all Member States, the European Data Prote ction Board, the European Data 
+Protection Super visor , ENISA, the Commission, the EU SME Envoy or a representative appoint ed by the netw ork of SME 
+envoys, and other representatives of relevant bodies in specific sector s as well as bodies with specifi c exper tise. In its 
+appointments of individual exper ts, the Commission shall aim to achi eve gender and geographical balance among the 
+members of the exper t group.
+2. The European Data Innovation Board shall consist of at least the followi ng three subgroups:
+(a) a subgroup compo sed of the compet ent author ities for data intermediation services and the compe tent author ities for 
+the registration of data altruism organisations, with a view to carrying out the tasks pursuant to Article 30, points (a), 
+(c), (j) and (k);
+(b) a subgroup for technical discussions on standardisation, portability and inter operability pursuant to Article 30, points 
+(f) and (g);EN Offi cial Jour nal of the European Union L 152/38 3.6.2022  
+(c) a subgroup for stak eholder involvement compo sed of relevant representatives from industr y, research, academia, civil 
+society , standardisation organisations, relevant common European data spaces and other relevant stak eholders and 
+third parties advising the European Data Innovation Board on tasks pursuant to Article 30, points (d), (e), (f), (g) and (h).
+3. The Commission shall chair the meetings of the European Data Innovatio n Board.
+4. The European Data Innovation Board shall be assisted by a secretar iat provided by the Commission.
+Article 30
+Tasks of the European Data Inno vation Board
+The European Data Inno vation Board shall have the following tasks:
+(a) to advise and assist the Commission with regard to developing a consistent practice of public sector bodies and 
+compet ent bodies refer red to in Article 7(1) in handling requests for the re-use of the catego ries of data referred to in 
+Article 3(1);
+(b) to advise and assist the Commission with rega rd to developing a consiste nt practice for data altruism across the Union;
+(c) to advise and assist the Commission with rega rd to developing a consistent practice of the compet ent author ities for 
+data interm ediation services and the compet ent author ities for the registration of data altruism organisations in the 
+application of requirements applicable to data intermediation services provi ders and recognised data altruism 
+orga nisations;
+(d) to advise and assist the Commission with regard to developing consistent guidelines on how to best protect, in the 
+context of this Regulation, commercially sensitive non-personal data, in particular trade secrets, but also non- 
+personal data representing conte nt prot ected by intellectual proper ty rights from unla wful access that risks 
+intellectual proper ty thef t or industr ial espionage;
+(e) to advise and assist the Commission with regard to developing consistent guidelines for cybersecur ity requirements for 
+the exchang e and storag e of data;
+(f) to advise the Commission, in particular taking into account the input from standardisation organisations, on the 
+prioritisation of cross-sect or standards to be used and developed for data use and cross-sect or data shar ing between 
+emerging common European data spaces, cross-sect oral compari son and exchange of best practices with rega rd to 
+sectoral requirements for secur ity and access procedures, taking into account sector-specif ic standardisation activities, 
+in particular clarifying and distinguishing whic h standards and practices are cross-sect oral and whic h are sectoral;
+(g) to assist the Commission, in particular taking into account the input from standardisation organisations, in addressing 
+fragmentation of the internal mark et and the data economy in the internal mark et by enhancing cross-border , cross- 
+sector interoperability of data as well as data shar ing services between differ ent sectors and domains, building on 
+existing European, internatio nal or national standards, inter alia with the aim of encouraging the creation of common 
+European data spaces;
+(h) to propose guidelines for common European data spaces, namely purpose- or sector -specifi c or cross-sectoral 
+interoperable framew orks of common standards and practices to share or jointly process data for, inter alia, the 
+development of new products and services, scientifi c research or civil society initiatives, such common standards and 
+practices taking into account existing standards, compl ying with the competition rules and ensur ing non- 
+discr iminator y access to all participants, for the purpose of facilitating data shar ing in the Union and reaping the 
+potential of existing and future data spaces, addressing, inter alia:
+(i) cross-sect oral standards to be used and developed for data use and cross-sect or data shar ing, cross-sect oral 
+compari son and exchange of best practices with regar d to sectoral requirements for secur ity and access 
+procedures, taking into account sector -specifi c standardisation activities, in particular clarifying and 
+distinguishing which standards and practices are cross-sect oral and which are sectoral;
+(ii) requirements to counter barriers to mark et entr y and to avoid lock -in effects, for the purpose of ensur ing fair 
+competition and interoperability ;EN Offi cial Jour nal of the European Union 3.6.2022 L 152/39  
+(iii) adequate prote ction for lawful data transfers to third countr ies, including safeg uards against any transfers 
+prohibit ed by Union law;
+(iv) adequate and non-discr iminato ry representation of relevant stakeholders in the govern ance of common European 
+data spaces;
+(v) adherence to cybersecur ity requirements in accordance with Union law;
+(i) to facilitat e cooperation between Member State s with regard to setting harmonised conditions allowing for the re-use 
+of the catego ries of data referred to in Article 3(1) held by public sector bodies across the internal mark et;
+(j) to facilitate cooperation between compet ent author ities for data interm ediation services and compet ent author ities for 
+the registration of data altruism orga nisations through capacity-building and the exchange of information, in 
+particular by establishing methods for the efficient exchange of information relating to the notification procedure for 
+data interm ediation services provid ers and the registration and monitor ing of recognised data altruism organisations, 
+including coordination with regar d to the setting of fees or penalties, as well as facilitate cooperation between 
+compet ent author ities for data interm ediation services and compet ent author ities for the registration of data altruism 
+orga nisations with regard to international access and transfer of data;
+(k) to advise and assist the Commission with regar d to evaluating whether the implementing acts refer red to in Article 
+5(11) and (12) are to be adopt ed;
+(l) to advise and assist the Commission with regar d to developing the European data altruism consent form in accordance 
+with Article 25(1);
+(m) to advise the Commission on impro ving the internati onal regulatory envi ronment for non-personal data, including 
+standardisation.
+CHAPTE R VII
+Inter national access and transf er
+Article 31
+Inter national access and transfer
+1. The public sector body , the natural or legal person to whic h the right to re-use data was grant ed under Chapt er II, the 
+data interm ediation services provider or the recognised data altruism orga nisation shall take all reasonable technical, legal 
+and organisational measures, including contractual arrang ements, in order to prevent international transfer or 
+governmental access to non-personal data held in the Union where such transfe r or access would create a conf lict with 
+Union law or the national law of the relevant Member State, without prejudice to paragraph 2 or 3.
+2. Any decision or judgment of a third-countr y cour t or tribunal and any decision of a third-countr y administrative 
+author ity requir ing a public sector body , a natural or legal person to which the right to re-use data was grant ed under 
+Chapt er II, a data interm ediation services provid er or recognised data altruism organisation to transfer or give access to 
+non-personal data within the scope of this Regulation held in the Union shall be recognised or enforceable in any manner 
+only if based on an internati onal agreement, such as a mutual legal assistance treaty , in force between the requesting third 
+countr y and the Union or any such agreement between the requesting third countr y and a Member State.
+3. In the absence of an intern ational agreement as refer red to in paragraph 2 of this Article, where a public sector body , 
+a natural or legal person to whic h the right to re-use data was grant ed under Chapt er II, a data intermediati on services 
+provid er or recognised data altruism organisation is the addressee of a decision or judgment of a third-countr y cour t or 
+tribunal or a decision of a third-countr y administrative author ity to transfer or give access to non-personal data within the 
+scope of this Regulation held in the Union and compl iance with such a decision would risk putting the addressee in conf lict 
+with Union law or with the national law of the relevant Member State, transfer to or access to such data by that third- 
+countr y author ity shall take place only where:
+(a) the third-countr y system requires the reasons and propor tionality of such a decision or judgment to be set out and 
+requires such a decision or judgment to be specific in charact er, for instance by establishing a sufficient link to certain 
+suspected persons or infringe ments;EN Offi cial Jour nal of the European Union L 152/40 3.6.2022  
+(b) the reasoned objection of the addressee is subject to a review by a compet ent third-countr y cour t or tribunal; and
+(c) the compet ent third-countr y cour t or tribunal issuing the decision or judgment or reviewing the decision of an 
+administrative author ity is empo wered under the law of that third countr y to take duly into account the relevant legal 
+interests of the provid er of the data prot ected under Union law or the national law of the relevant Member State .
+4. If the conditions laid down in paragraph 2 or 3 are met, the public sector body , the natural or legal person to which 
+the right to re-use data was granted under Chapt er II, the data interm ediation services provider or the recognised data 
+altruism organisation shall provid e the minimum amount of data permissible in response to a request, based on a 
+reasonable interpretat ion of the request.
+5. The public sector body , the natural or legal person to whic h the right to re-use data was grant ed under Chapt er II, the 
+data interm ediation services provid er and the recognised data altruism organisation shall inform the data holder about the 
+existen ce of a request of a third-countr y administrative author ity to access its data before compl ying with that request, 
+excep t where the request serves law enforcement purposes and for as long as this is necessar y to preser ve the effectiveness 
+of the law enforcement activity .
+CHAPTER VIII
+Deleg ation and committee procedur e
+Article 32
+Exercise of the delegation
+1. The power to adopt delegat ed acts is conferr ed on the Commission subject to the conditions laid down in this Article.
+2. The power to adopt delegat ed acts refer red to in Article 5(13) and Article 22(1) shall be confe rred on the Commission 
+for an indet erminate period of time from 23 June 2022 .
+3. The delegatio n of power referred to in Article 5(13) and Article 22(1) may be revok ed at any time by the 
+European Parliament or by the Council. A decision to revok e shall put an end to the delegatio n of the power specif ied in 
+that decision. It shall take effect the day following the publication of the decision in the Official Journal of the 
+European Union or at a later date specified therein. It shall not affect the validity of any delega ted acts already in force.
+4. Before adop ting a delegat ed act, the Commission shall consult exper ts designate d by each Member State in accordance 
+with the principles laid down in the Interin stitutional Agreement of 13 Apr il 2016 on Better Law-Making.
+5. As soon as it adopts a deleg ated act, the Commission shall notify it simultaneously to the European Parliament and to 
+the Council.
+6. A delegat ed act adop ted pursuant to Article 5(13) or Article 22(1) shall enter into force only if no objection has been 
+expressed either by the European Parliament or by the Council within a period of three months of notific ation of that act to 
+the European Parliament and to the Council or if, before the expir y of that period, the European Parliament and the Council 
+have both informed the Commission that they will not object. That period shall be extended by three months at the 
+initiative of the European Parliament or of the Council.
+Article 33
+Committee procedure
+1. The Commission shall be assisted by a committee . That committee shall be a committee within the meaning of 
+Regulation (EU) No 182/2011.EN Offi cial Jour nal of the European Union 3.6.2022 L 152/41  
+2. Where reference is made to this paragraph, Article 4 of Regulation (EU) No 182/2011 shall apply .
+3. Where reference is made to this paragraph, Article 5 of Regulation (EU) No 182/2011 shall apply .
+CHAPTER IX
+Final and transitional provisions
+Article 34
+Penalties
+1. Member State s shall lay down the rules on penalties applicable to infringements of the oblig ations regar ding transfer s 
+of non-personal data to third countr ies pursuant to Article 5(14) and Article 31, the notification oblig ation of data 
+interm ediation services providers pursuant to Article 11, the conditions for provi ding data intermediation services 
+pursuant to Article 12 and the conditions for the registration as a recognised data altruism organisation pursuant to 
+Articles 18, 20, 21 and 22, and shall take all measures necessar y to ensure that they are implemented . The penalties 
+provid ed for shall be effective, propor tionate and dissuasive. In their rules on penalties, Member States shall take into 
+account the recommendations of the European Data Inno vation Board. Member States shall, by 24 Sept ember 2023 , 
+notify the Commission of those rules and of those measures and shall notify it, without dela y, of any subsequent 
+amendment affecting them.
+2. Member States shall take into account the followi ng non-exhaustive and indicative criteria for the imposition of 
+penalties on data interm ediation services providers and recognised data altruism organisations for infringe ments of this 
+Regulation, where appropr iate:
+(a) the nature, gravity , scale and duration of the infringement ;
+(b) any action taken by the data interm ediation services provid er or recognised data altruism organisation to mitig ate or 
+remedy the damage caused by the infringement ;
+(c) any previous infringements by the data interm ediation services provid er or recognised data altruism organisation;
+(d) the financial benefi ts gained or losses avoided by the data intermediation services provi der or recognised data altruism 
+organisation due to the infringement, insofar as such benefits or losses can be reliably established;
+(e) any other aggravating or mitigating factors applicable to the circumstances of the case.
+Article 35
+Evaluation and review
+By 24 Sept ember 2025 , the Commission shall carry out an evaluation of this Regulation and submit a repor t on its main 
+findings to the European Parliament and to the Council as well as to the European Economic and Social Committee. The 
+repor t shall be accompanied, where necessar y, by legislative proposals.
+The repor t shall assess, in particular:
+(a) the application and functioning of the rules on penalties laid down by the Member States pursuant to Article 34;
+(b) the level of compliance of the legal representatives of data interm ediation services providers and recognised data 
+altruism organisations that are not established in the Union with this Regulation and the level of enforceability of 
+penalties imp osed on those providers and orga nisations;
+(c) the type of data altruism organisations registered under Chapt er IV and an overview of the objectives of general 
+interests for whic h data are shared in view of establishing clear criteria in that respect.EN Offi cial Jour nal of the European Union L 152/42 3.6.2022  
+Member States shall provide the Commission with the information necessar y for the preparation of that repor t.
+Article 36
+Amendment to Regulation (EU) 2018/1724
+In the table in Annex II to Regulation (EU) 2018/1724, the entr y ‘Star ting, running and closing a business’ is replaced by the 
+follo wing:
+Life events ProceduresExpected output subject to an assessment of the 
+application by the compet ent author ity in accordance 
+with national law, where relevant
+Star ting, running and 
+closing a businessNotif ication of business activity , permission for 
+exer cising a business activity , changes of 
+business activity and the term ination of a 
+business activity not involving insolvency or 
+liquidation procedures, excl uding the initial 
+registration of a business activity with the 
+business register and excluding procedures 
+concer ning the constitution of or any 
+subsequent filing by compan ies or firms within 
+the meaning of the second paragraph of 
+Article 54 TFEUConfir mation of the receipt of notification or 
+change, or of the request for permission for 
+business activity
+Registration of an employer (a natural person) 
+with compul sory pension and insurance 
+schem esConfir mation of registration or social secur ity 
+registration number
+Registration of employees with compulsor y 
+pension and insurance schemesConfir mation of registration or social secur ity 
+registration number
+Submitting a corporat e tax declaration Confir mation of the receipt of the declaration
+Notif ication to the social secur ity schemes of 
+the end of contract with an employee, 
+excl uding procedures for the collective 
+term ination of emplo yee contractsConfir mation of the receipt of the notifi cation
+Payment of social contr ibutions for emplo yees Receip t or other form of conf irmation of 
+payment of social contr ibutions for emplo yees
+Notif ication of a data interm ediation services 
+provid erConfir mation of the receipt of notification
+Registration as a data altruism organisation 
+recognised in the UnionConfir mation of the registration
+Article 37
+Transitional arrangements
+Entities provi ding the data interm ediation services referred to in Article 10 on 23 June 2022 shall compl y with the 
+oblig ations set out in Chapt er III by 24 Sept ember 2025 .EN Offi cial Jour nal of the European Union 3.6.2022 L 152/43  
+Article 38
+Entr y into force and application
+This Regulation shall enter into force on the twentieth day followi ng that of its publication in the Official Journal of the 
+European Union.
+It shall apply from 24 September 2023 .
+This Regulation shall be binding in its entirety and directly applicable in all Member States.
+Done at Brussels, 30 May 2022 .
+For the Europ ean Parliament
+The President
+R. METSOL AFor the Council
+The President
+B. LE MAIREEN Offi cial Jour nal of the European Union L 152/44 3.6.2022  

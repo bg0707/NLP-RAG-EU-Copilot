@@ -1,0 +1,916 @@
+*
+EN
+ReportsofCases
+*
+ECLI:EU:C:2014 :317 1JUDGMENT O F THE COURT (G rand Ch amber)
+13 May 2014  
+Language of the case: Spanish.(Personal data — Protection o f individuals with regard t o the processing of such da ta — Directive 
+95/46/EC — Articles 2, 4, 12 a nd 14 — Material and territorial scope — Internet search engines — 
+Processing of data contained on w ebsites — Searching for, indexing and storage of such da ta — 
+Responsibility of the operator of the search engine — Establishment on th e territory of a M ember 
+State — Extent of that operator’s obligations and of the data subject’s rights — Charter of Fundamental 
+Rights of the European Union — Articles 7 and 8)
+In Case C-131/12,
+REQUEST for a p reliminary ruling under Article 267 T FEU from th e Au diencia N acional (Spain), 
+made by decision o f 27 February 2012 , received at the Court on 9 March 2012 , in the proceedings
+Goo gle Spain SL,
+Goo gle Inc.
+v
+Agencia E spañola de P rotec ción de D atos (AEPD),
+Mario Costeja Go nzález,
+THE COURT (G rand Ch amber),
+composed of V. Skouris, President, K. Lenaerts, Vice-President, M . Ilešič (Rapporteur), L. Bay Larsen, 
+T. von D anwitz, M . Safjan, Presidents of Ch ambers, J. Malenovský, E. Levits, A. Ó C aoimh, 
+A. Arabadjiev, M. Berger, A. Prechal and E. Jarašiūnas Judges,
+Advocate General: N. Jääskinen,
+Registrar: M. Ferreira, Principal Administrator,
+having regard t o the written procedure and further to the hearing on 26 February 2013 ,
+after considering the observations submitted on b ehalf of:
+— Google Spain SL and Google Inc., by F. González Díaz, J. Baño F os and B. Holles, abogados,
+— Mr Costeja González, by J. Muñoz Rodríguez, abogado,
+— the Spanish Government, by A. Rubio González, acting as Agent,
+2 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+— the Greek Government, by E.-M. Mamouna and K. Boskovits, acting as Agents,
+— the Italian Government, by G. Palmieri, acting as Agent, and P. Gentili, avvocato dello Stato,
+— the Au strian Government, by G. Kunnert and C. Pesendorfer, acting as Agents,
+— the Polish Government, by B. Majczyna and M . Szpunar, acting as Agents,
+— the European Commission, by I. Martínez del Peral and B. Martenczuk, acting as Agents,
+after hearing the Opinion o f the Advocate General at the sitting on 25 June 2013 ,
+gives the following
+Judgment
+1 This request for a p reliminary ruling concerns the interpretation o f Article 2(b) and (d), Article 4(1)(a) 
+and (c), Article 12(b) and subparagraph (a) of the first paragraph of Article 14 o f Directive 95 /46/EC of 
+the European Parliament and of the Council of 24 October 1995 on th e protection o f individuals with 
+regard t o th e processing of personal data and on th e free m oveme nt of such da ta (OJ 1995 L 281, 
+p. 31) and of Article 8 of the Ch arter of Fundamental Rights of the European Union (‘the Ch arter’).
+2 The request has been m ade in proceedings between, on th e on e hand, Google Spain SL (‘Google 
+Spain’) and Google Inc. and, on th e other, the Agencia Es pañola de Protección d e Datos (Spanish 
+Data Protection A gency; ‘the AEPD’) and M r Costeja González concerning a d ecision b y the AEPD 
+upholding th e complaint lodged by M r Costeja González against those two companies and ordering 
+Google Inc. to ad opt th e me asures necessary to w ithdraw pe rsonal da ta relating to M r Costeja 
+González from its index and to prevent access to the data in the future.
+Legal context
+European Union law
+3 Directive 95 /46 w hich, according to Article 1, has the object of protecting the fundamental rights and 
+freedoms of natural persons, and in particular th eir right to privacy with respect to th e processing of 
+personal data, and of removing obstacles to the free flow of such da ta, states in recitals 2, 10, 18 t o 20 
+and 25 in its preamble:
+‘(2)… da ta-processing systems are designed to serve m an; … th ey must, whatever the nationality or 
+residence of natural persons, respect their fundamental rights and freedoms, notably the right to 
+privacy, and contribute to … th e well-being of individuals;
+...
+(10) … th e object of the national laws on th e processing of personal data is to protect fundamental 
+rights and freedoms, notably the right to privacy, which is recognised both in Article 8 of the 
+European Convention for the Protection o f Human Rights and Fundamental Freedoms [, signed 
+in Rome on 4 November 1950 ,] and in th e general principles of Community law; … f or that 
+reason, the approximation o f those laws must no t result in any lessening of the protection th ey 
+afford but must, on th e contrary, seek to ensure a h igh level of protection in the Community;
+...
+ECLI:EU:C:2014 :317 3JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+(18) … in order to ensure that individuals are no t deprived of the protection to which they are entitled 
+under this Directive, any processing of personal data in th e Community must be carried out in 
+accordance with th e law of one of the Member States; … i n th is connection, processing carried 
+out under the responsibility of a c ontroller who is established in a M ember State should be 
+governed by the law of that State;
+(19) … establishment on th e territory of a M ember State implies the effective a nd real exercise of 
+activity through stable arra ngements; … th e legal form of such an establishment, whether simply 
+[a] branch or a s ubsidiar y with a l egal personality, is no t the determining factor in this respect; … 
+when a s ingle controller is established on th e territory of several Member States, particularly by 
+means of subsidiari es, he must ensure, in order to avoid any circumvention o f national rules, 
+that each of the establishments fulfils the obligations imposed by the national law applicable to 
+its activities;
+(20) … th e fact that the processing of data is carried out by a pe rson e stablished in a th ird c ountry 
+must no t stand in th e way of the protection o f individuals provided for in th is Directive; … i n 
+these cases, the processing should be governed by the law of the M ember State in which th e 
+means used are located, and there should be guarantees to ensure that the rights and obligations 
+provided for in this Directive ar e respected in practice;
+...
+(25) … th e principles of protection m ust be reflected, on th e on e hand, in the obligations imposed on 
+persons … r esponsible for processing, in particular regarding da ta quality, technical security, 
+notification t o th e supervisory authority, and th e circumstances under which processing can be 
+carried out, and, on th e other hand, in the right conferred on i ndividuals, the da ta on w hom ar e 
+the subject of processing, to be informed th at processing is taking place, to consult the da ta, to 
+request corrections and eve n to object to processing in certain circumstances’.
+4 Article 2 of Directive 95 /46 states that ‘[f]or the purposes of this Directive:
+(a) “personal data” shall me an any information r elating to an identified or identifiable natural person 
+(“data subject”); an id entifiable pe rson i s on e who can be identified, dir ectly or indirectly, in 
+particular b y reference to an id entification n umber or to on e or more factors specific to his 
+physical, physiological, me ntal, economic, cultural or social identity;
+(b) “processing of personal data” (“processing”) shall me an any operation o r set of operations which is 
+performed upon pe rsonal data, whether or no t by automatic me ans, such as collection, recording, 
+organisation, storage, ada ptation o r alteration, retrieval, consultation, use, di sclosure b y 
+transmission, dissemination o r otherwise making available, alignment or combination, blocking, 
+erasure or destruction;
+...
+(d) “controller” shall me an th e natural or legal person, public authority, agency or any other body 
+which alone or jointly with o thers determines th e purposes and me ans of the processing of 
+personal da ta; where th e purposes and me ans of processing ar e determined by national or 
+Community laws or regulations, the controller or the specific criteria for his no mination m ay be 
+designated by national or Community law;
+...’
+4 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+5 Article 3 of Directive 95 /46, entitled ‘Scope’, states in paragraph 1:
+‘This Directive shall apply to the processing of personal data wholly or partly by automatic me ans, and 
+to th e processing otherwise th an by automatic me ans of personal data which form p art of a f iling 
+system o r are intended to form part of a filing system.’
+6 Article 4 of Directive 95 /46, entitled ‘National law applicable’, provides:
+‘1.Each M ember State shall apply the national provisions it adopts pursuant to th is Directive to th e 
+processing of personal data where:
+(a) the processing is carried out in th e context of the activities of an establishment of the controller 
+on th e territory of the Member State; when th e same c ontroller is established on th e territory of 
+several M ember States, he m ust take th e necessary me asures to ensure th at each of these 
+establishments complies with th e obligations laid d own by the national law applicable;
+(b) the controller is no t established on th e Member State’s territory, but in a p lace where its national 
+law applies by virtue of international public law;
+(c) the controller is no t established on C ommunity territory and, for purposes of processing pe rsonal 
+data m akes use of equipme nt, automated or otherwise, situated on th e territory of the said 
+Member State, unless such equipme nt is used on ly for purposes of transit through th e territory 
+of the Community.
+2. In th e circumstances referred to in paragraph 1(c), the controller must designate a r epresentative 
+established in th e territory of that Member State, without prejudice to legal actions which could be 
+initiated against the controller himself.’
+7 In Section I (entitled ‘Principles relating to da ta quality’) of Ch apter II o f Directive 95 /46, Article 6 is 
+worded as follows:
+‘1.Member States shall provide that personal data must be:
+(a) processed fairly and lawfully;
+(b) collected for specified, explicit and legitimate purposes and no t further processed in a w ay 
+incompatible with th ose purposes. Further processing of data for historical, statistical or scientific 
+purposes shall no t be considered as incompatible provided th at M ember States provide 
+appropriate safeguards;
+(c) adequate, relevant and no t excessive in relation t o th e purposes for which th ey ar e collected 
+and/or further processed;
+(d) accurate and, where necessary, kep t up to da te; eve ry reasonable step m ust be taken to ensure that 
+data which ar e inaccurate or incomplete, having regard t o th e purposes for which th ey were 
+collected or for which they are further processed, are erased or rectified;
+(e) kept in a f orm w hich pe rmits identification o f data subjects for no l onger than is necessary for the 
+purposes for which th e da ta were collected or for which th ey are further processed. Member 
+States shall lay down appropriate safeguards for pe rsonal da ta stored for longer pe riods for 
+historical, statistical or scientific use.
+2. It shall be for the controller to ensure that paragraph 1 is complied with.’
+ECLI:EU:C:2014 :317 5JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+8 In Section II (entitled ‘Criteria for making da ta processing legitimate’) of Ch apter II o f Directive 95 /46, 
+Article 7 provides:
+‘Member States shall provide that personal data may be processed on ly if:
+...
+(f) processing is necessary for the purposes of the legitimate interests pursued by the controller or by 
+the th ird p arty or parties to w hom th e da ta ar e di sclosed, except where such interests ar e 
+overridd en by th e interests [or] fundamental rights and freedoms of the da ta subject which 
+require protection u nder Article 1(1).’
+9 Article 9 of Directive 95 /46, entitled ‘Processing of personal data and freedom of expression’, provides:
+‘Member States shall provide for exemp tions or derogations from th e provisions of this Ch apter, 
+Chapter IV and Ch apter VI for the processing of pe rsonal data carried out solely for journalistic 
+purposes or the purpose of artistic or literary expression on ly if they are necessary to reconcile the 
+right to privacy with th e rules governing freedom of expression.’
+10 Article 12 o f Directive 95 /46, entitled ‘Rights of access’, provides:
+‘Member States shall guarantee eve ry data subject the right to obtain from th e controller:
+...
+(b) as appropriate th e rectification, erasure or blocking of da ta th e processing of which does no t 
+comply w ith th e provisions of th is D irective, in p articular b ecause of th e incomplete or 
+inaccurate nature of the data;
+...’
+11 Article 14 o f Directive 95 /46, entitled ‘The data subject’s right to object’, provides:
+‘Member States shall grant the data subject the right:
+(a) at least in th e cases referred to in A rticle 7(e) and (f), to object at any time on c ompe lling 
+legitimate grounds relating to his particular situation t o th e processing of data relating to him, 
+save w here otherwise provided by national legislation. Wh ere th ere is a j ustified objection, the 
+processing instigated by the controller may no l onger involve th ose data;
+...’
+12 Article 28 o f Directive 95 /46, entitled ‘Supervisory authority’, is worded as follows:
+‘1.Each M ember State shall provide that one or more public authorities are responsible for monitoring 
+the application w ithin its territory of the provisions ad opted by the M ember States pursuant to th is 
+Directive.
+...
+3. Each authority shall in particular be endowed with:
+6 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+— investigative p owers, such as powers of access to da ta forming th e subject-matter of processing 
+operations and powers to collect all th e information n ecessary for th e pe rformance of its 
+supervisory duties,
+— effective p owers of intervention, such as, for example, that … o f ordering the blocking, erasure or 
+destruction o f data, of imposing a t emp orary or definitive ban on p rocessing …
+— ...
+Decisions by the supervisory authority which give ri se to complaints may be appealed against through 
+the courts.
+4. Each supervisory authority shall hear claims lodged by any person, or by an association r epresenting 
+that pe rson, concerning th e protection o f his rights and freedoms in regard t o th e processing of 
+personal data. The person c oncerned shall be informed of the outcome o f the claim.
+...
+6. Each supervisory authority is compe tent, whatever the national law applicable to th e processing in 
+question, to exercise, on th e territory of its own M ember State, the powers conferred on i t in 
+accordance with p aragraph 3. Each authority may be requested to exercise its powers by an authority 
+of another Member State.
+The supervisory authorities shall cooperate w ith on e another to th e extent necessary for th e 
+performance of their duties, in particular by exchanging all useful information.
+...’
+Spanish law
+13 Directive 95 /46 w as transposed into Spanish Law by Organic Law N o 15/1999 o f 13 December 1999 
+on th e protection o f personal data (BOE No 298 o f 14 December 1999 , p. 43088 ).
+T he dispute in the main proceedings and the questions refer red f or a p reliminary ruling
+14 On 5 March 2010 , Mr Costeja González, a S panish national resident in Spain, lodged with th e AEPD a 
+complaint against La Vanguardia E diciones SL, which publishes a dai ly newspaper with a l arge 
+circulation, in particular in Catalonia (Spain) (‘La Vanguardia ’), and against Google Spain and Google 
+Inc. The complaint was based on th e fact that, when an internet user entered M r Costeja González’s 
+name i n th e search engine of the Google group (‘Google Search’), he would obtain links to two pages 
+of La V anguardia ’s newspaper, of 19 January and 9 March 1998 r espectively, on w hich an 
+announcement me ntioning M r Costeja González’s name a ppeared for a r eal-estate auction c onnected 
+with attachment proceedings for the recovery of social security debts.
+15 By th at complaint, M r Costeja González requested, first, th at La Vanguardia b e required either to 
+remove o r alter those pages so th at the pe rsonal data relating to him no l onger appeared or to use 
+certain tools made available by search engines in order to protect the da ta. Second, he requested that 
+Google Spain or Google Inc. be required to remove o r conceal the pe rsonal data relating to him so 
+that they ceased to be included in th e search results and no l onger appeared in th e links to La 
+Vanguardia . Mr Costeja González stated in th is context that the attachment proceedings concerning 
+him h ad b een fully resolved for a n umber of years and th at reference to th em w as no w entirely 
+irrelevant.
+—
+ECLI:EU:C:2014 :317 7JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+16 By decision o f 30 July 2010 , the AEPD r ejected the complaint in so far as it related to La Vanguardia , 
+taking the view th at the publication b y it of the information in question w as legally justified as it took 
+place upon o rder of the M inistry of Labour and Social Affairs and was intended to give m aximum 
+publicity to the auction in order to secure as many bidders as possible.
+17 On th e other hand, the complaint was upheld in so far as it was dir ected against Google Spain and 
+Google Inc. The AEPD c onsidered in th is regard th at operators of search engines are subject to da ta 
+protection legislation g iven th at they carry out data processing for which th ey are responsible and act 
+as intermediari es in the information s ociety. The AEPD t ook the view th at it has the power to require 
+the withdrawal of data and the prohibition o f access to certain da ta by the operators of search engines 
+when it considers th at the locating and di ssemination o f the da ta ar e liable to compromise th e 
+fundamental right to da ta protection a nd th e dignity of persons in th e broad s ense, and th is would 
+also encompass th e me re wish of the pe rson c oncerned th at such da ta no t be kno wn to third p arties. 
+The AEPD c onsidered th at that obligation m ay be owed dir ectly by operators of search engines, 
+without it being necessary to erase th e da ta or information f rom th e website where th ey appear, 
+including when retention o f the information on th at site is justified by a s tatutory provision.
+18 Google Spain and Google Inc. brought separate actions against that decision b efore th e Au diencia 
+Nacional (National High Court). The Au diencia N acional joined the actions.
+19 That court states in th e order for reference that the actions rai se the question o f what obligations are 
+owed by operators of search engines to protect personal data of persons concerned who do no t wish 
+that certain information, which is published on th ird p arties’ websites and contains pe rsonal data 
+relating to th em th at enable th at information t o be linked to th em, be located, indexed and m ade 
+available to internet users indefinitely. The answer to th at question d epends on th e way in which 
+Directive 95 /46 m ust be interpreted in th e context of these technologies, which appeared after the 
+directive’s publication.
+20 In th ose circumstances, the Au diencia N acional decided to stay th e proceedings and to refer the 
+following questions to the Court for a p reliminary ruling:
+‘1.With regard t o th e territorial application o f Directive [95/46] and, consequently, of the Spanish 
+data protection legislation:
+(a) must it be considered th at an “establishment”, within th e me aning of Article 4(1)(a) of 
+Directive 95 /46, exists when any on e or more of the following circumstances ari se:
+when the undertaking providing the search engine sets up in a M ember State an office or 
+subsidiar y for th e purpose of promoting and selling ad vertising space on th e search 
+engine, which orientates its activity towards the inhabitants of that State,
+or
+— when th e parent company designates a s ubsidiar y located in th at Member State as its 
+representative a nd controller for two specific filing systems which relate to th e da ta of 
+customers who have contracted for advertising with th at undertaking,
+or
+— when th e office or subsidiar y established in a M ember State forwards to th e parent 
+company, located outside the European Union, requests and requirements addr essed to it 
+both by data subjects and by the authorities with responsibility for ensuring observation o f 
+the right to da ta protection, eve n where such collaboration is engaged in voluntarily?
+8 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+(b) Must Article 4(1)(c) of Directive 95 /46 b e interpreted as me aning th at there is “use of 
+equipme nt … s ituated on th e territory of the said M ember State”:
+— when a s earch engine uses crawlers or robots to locate and index information c ontained 
+in web pages located on s ervers in that Member State,
+or
+— when it uses a d omain name pe rtaining to a M ember State and arra nges for searches and 
+the results thereof to be based on th e language of that Member State?
+(c) Is it possible to regard a s a u se of equipme nt, in th e terms of Article 4(1)(c) of Directive 
+95/46, the temp orary storage of the information indexed by internet search engines? If the 
+answer to th at question i s affirmative, can it be considered th at that connecting factor is 
+present when th e undertaking refuses to di sclose th e place where it stores those indexes, 
+invoking reasons of compe tition?
+(d) Regardless of the answers to th e foregoing questions and particularly in th e eve nt that the 
+Court … c onsiders that the connecting factors referred to in Article 4 of [Directive 95 /46] 
+are no t present:
+must Directive 95 /46 … b e applied, in th e light of Article 8 of the [Charter], in th e Member 
+State where the centre of gravity of the conflict is located and more effective protection o f the 
+rights of … U nion c itizens is possible?
+2. As regards the activity of search engines as providers of content in relation to Directive 95 /46 … :
+(a) in relation t o the activity of [Google Search], as a p rovider of content, consisting in locating 
+information p ublished or included on th e net by th ird p arties, indexing it automatically, 
+storing it temp orarily and finally m aking it available to internet users according to a 
+particular order of preference, when th at information c ontains personal data of third p arties: 
+must an activity like th e on e described be interpreted as falling within th e concept of 
+“processing of … da ta” used in Article 2(b) of Directive 95 /46?
+(b) If the answer to the foregoing question is affirmative, and on ce again in relation to an activity 
+like th e on e described:
+must Article 2(d) of Directive 95 /46 b e interpreted as me aning th at th e undertaking 
+managing [G oogle Search] is to be regarded as th e “controller” of th e pe rsonal da ta 
+contained in the web pages that it indexes?
+(c) In the eve nt that the answer to the foregoing question is affirmative:
+may the [AEPD], protecting the rights em bodied in [Article] 12(b) and [subparagraph (a) of 
+the first paragraph of Article 14] of Directive 95 /46, dir ectly impose on [G oogle Search] a 
+requirement that it withdraw from its indexes an item o f information p ublished by th ird 
+parties, without addr essing itself in ad vance or simultaneously to the owner of the web page 
+on w hich that information is located?
+(d) In the eve nt that the answer to the foregoing question is affirmative:
+would th e obligation o f search engines to protect th ose rights be excluded w hen th e 
+information th at contains the pe rsonal data has been lawfully published by third p arties and 
+is kep t on th e web page from w hich it originates?
+ECLI:EU:C:2014 :317 9JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+3. Regarding the scope o f the right of erasure and/or the right to object, in relation to the “derecho 
+al olvido” (the “right to be forgotten”), the following question is asked:
+must it be considered that the rights to erasure and blocking of data, provided for in Article 12(b), 
+and th e right to object, provided for by [subparagraph (a) of the first paragraph of Article 14] of 
+Directive 95 /46, extend to enabling the da ta subject to addr ess himself to search engines in order 
+to prevent indexing of the information r elating to him pe rsonally, published on th ird p arties’ web 
+pages, invoking his wish th at such information s hould no t be kno wn to internet users when he 
+considers that it might b e prejudicial to him o r he wishes it to be consigned to oblivion, eve n 
+though the information in question h as been lawfully published by third p arties?’
+Consideration of the questions refer red
+Question 2(a) and (b), concerning the material scope of Directive 95/46
+21 By Question 2 (a) and (b), which it is appropriate to examine first, th e referring court asks, in essence, 
+whether Article 2(b) of Directive 95 /46 is to be interpreted as me aning th at the activity of a s earch 
+engine as a p rovider of content which consists in finding information p ublished or placed on th e 
+internet by th ird p arties, indexing it automatically, storing it temp orarily and, finally, making it 
+available to internet users according to a p articular o rder of preference m ust be classified as 
+‘processing of personal data’ within th e me aning of that provision w hen th at information c ontains 
+personal data. If the answer is in th e affirmative, the referring court seeks to ascertain furthermore 
+whether Article 2(d) of Directive 95 /46 is to be interpreted as me aning that the operator of a s earch 
+engine must be regarded as the ‘controller’ in respect of that processing of the pe rsonal data, within 
+the me aning of that provision.
+22 According to Google Spain and G oogle Inc., th e activity of search engines cannot be regarded as 
+processing of the da ta which appear on th ird p arties’ web pages displayed in th e list of search results, 
+given th at search engines process all th e information a vailable on th e internet without effecting a 
+selection b etween pe rsonal data and other information. Furthermore, eve n if that activity m ust be 
+classified as ‘data processing’, the operator of a s earch engine cannot be regarded as a ‘controller’ in 
+respect of that processing since it has no kno wledge of those da ta and does no t exercise control over 
+the data.
+23 On th e other hand, Mr Costeja González, th e Spanish, Italian, Au strian and Polish Governments and 
+the European Commission c onsider that that activity quite clearly involves ‘data processing’ within the 
+meaning of Directive 95 /46, which is distinct from th e da ta processing by the publishers of websites 
+and pursues di fferent objectives from s uch processing. The operator of a s earch engine is th e 
+‘controller’ in respect of the da ta processing carried out by it since it is the operator that determines 
+the purposes and me ans of that processing.
+24 In th e Greek G overnment’s submission, the activity in question c onstitutes such ‘processing’, but 
+inasmuch as search engines serve me rely as intermediari es, the undertakings which operate th em 
+cannot be regarded as ‘controllers’, except where th ey store da ta in an ‘intermediate mem ory’ or 
+‘cache mem ory’ for a pe riod which exceeds that which is technically necessary.
+25 Article 2(b) of Directive 95 /46 d efines ‘processing of pe rsonal da ta’ as ‘any operation o r set of 
+operations which is pe rformed upon pe rsonal da ta, whether or no t by automatic me ans, such as 
+collection, recording, organisation, storage, ada ptation o r alteration, retrieval, consultation, use, 
+disclosure by transmission, dissemination o r otherwise making available, alignment or combination, 
+blocking, erasure or destruction’.
+10 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+26 As regards in particular th e internet, the Court has already had o ccasion to state that the operation o f 
+loading pe rsonal data on a n internet page m ust be considered to be such ‘processing’ within th e 
+meaning o f A rticle 2(b) of D irective 95 /46 ( see C ase C -101/01 L indqvist E U:C:2003 :596, 
+paragraph 25).
+27 So far as concerns the activity at issue in the main proceedings, it is no t contested that the data found, 
+indexed and stored by search engines and made available to their users include information r elating to 
+identified or identifiable natural persons and thus ‘personal data’ within th e me aning of Article 2(a) of 
+that dir ective.
+28 Therefore, it must be found that, in exploring the internet automatically, constantly and systematically 
+in search of the information w hich is published th ere, the operator of a s earch engine ‘collects’ such 
+data which it subsequently ‘retrieves’, ‘records’ and ‘organises’ within th e framework of its indexing 
+programme s, ‘stores’ on i ts servers and, as the case may be, ‘discloses’ and ‘makes available’ to its 
+users in th e form o f lists of search results. As th ose operations ar e referred to expressly and 
+unconditionally in Article 2(b) of Directive 95 /46, they must be classified as ‘processing’ within th e 
+meaning of that provision, regardless of the fact that the operator of the search engine also carries out 
+the same o perations in respect of other types of information a nd does no t distinguish between th e 
+latter and the personal data.
+29 Nor is the foregoing finding affected by the fact that those da ta have a lready been published on th e 
+internet and are no t altered by the search engine.
+30 The Court has already held that the operations referred to in Article 2(b) of Directive 95 /46 m ust also 
+be classified as such processing w here th ey exclusively concern m aterial that has already been 
+published in unaltered form in th e me dia. It has indeed observed in th at regard th at a g eneral 
+derogation from th e application o f Directive 95 /46 in such a c ase would largely deprive th e dir ective 
+of its effect (see, to th is effect, C ase C -73/07 S atakunnan M arkkinapörssi and S atamedia 
+EU:C:2008 :727, paragraphs 48 a nd 49).
+31 Furthermore, it follows from th e definition c ontained in Article 2(b) of Directive 95 /46 th at, whilst the 
+alteration o f personal data indeed constitutes processing within the me aning of the dir ective, the other 
+operations which are me ntioned there do no t, on th e other hand, in any way require that the pe rsonal 
+data be altered.
+32 As to th e question w hether the operator of a s earch engine must be regarded as the ‘controller’ in 
+respect of the processing of personal data th at is carried out by th at engine in th e context of an 
+activity such as that at issue in the main proceedings, it should be recalled that Article 2(d) of Directive 
+95/46 d efines ‘controller’ as ‘the natural or legal person, public authority, agency or any other body 
+which alone or jointly with o thers determines the purposes and me ans of the processing of personal 
+data’.
+33 It is the search engine operator which determines the purposes and me ans of that activity and thus of 
+the processing of personal data that it itself carries out within the framework of that activity and which 
+must, consequently, be regarded as th e ‘controller’ in respect of th at processing pursuant to 
+Article 2(d).
+34 Furthermore, it would be contrary no t on ly to th e clear w ording of that provision b ut also to its 
+objective — w hich is to ensure, through a b road d efinition o f the concept of ‘controller’, effective and 
+complete protection o f data subjects — to exclude the operator of a s earch engine from th at definition 
+on th e ground that it does no t exercise control over the pe rsonal data published on th e web pages of 
+third p arties.
+ECLI:EU:C:2014 :317 11JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+35 In th is connection, it should be pointed out that the processing of personal data carried out in th e 
+context of the activity of a s earch engine can be distinguished from and is addi tional to th at carried 
+out by publishers of websites, consisting in loading those data on a n internet page.
+36 Moreover, it is undisputed th at that activity of search engines plays a d ecisive r ole in th e overall 
+dissemination o f those da ta in th at it renders th e latter accessible to any internet user making a 
+search on th e basis of the da ta subject’s name, including to internet users who otherwise would no t 
+have found the web page on w hich those data are published.
+37 Also, the organisation a nd aggregation o f information p ublished on th e internet that are effected by 
+search engines with th e aim o f facilitating th eir users’ access to th at information m ay, when users 
+carry out their search on th e basis of an individual’s name, result in them o btaining through the list of 
+results a s tructured overview of the information r elating to th at individual that can be found on th e 
+internet enabling them t o establish a m ore or less detailed profile of the data subject.
+38 Inasmuch as the activity of a s earch engine is therefore liable to affect significantly, and addi tionally 
+compared w ith th at of the publishers of websites, the fundamental rights to privacy and to th e 
+protection o f personal data, the operator of the search engine as the pe rson d etermining the purposes 
+and me ans of that activity m ust ensure, within th e framework of its responsibilities, powers and 
+capabilities, that the activity mee ts the requirements of Directive 95 /46 in order that the guarantees 
+laid d own by th e dir ective m ay have full effect and th at effective a nd complete protection o f data 
+subjects, in particular of their right to privacy, may actually be achieved.
+39 Finally, the fact that publishers of websites have th e option o f indicating to operators of search engines, 
+by me ans in particular o f exclusion p rotocols such as ‘robot.txt’ or codes such as ‘noindex’ or 
+‘noarchive’, that th ey wish specific information p ublished on th eir site to be wholly or partially 
+excluded from th e search engines’ automatic indexes does no t me an th at, if publishers of websites do 
+not so indicate, the operator of a s earch engine is released from its responsibility for the processing of 
+personal data that it carries out in the context of the engine’s activity.
+40 That fact does no t alter the position th at the purposes and me ans of that processing are determined by 
+the operator of the search engine. Furthermore, eve n if that option for publishers of websites were to 
+mean th at they determine the me ans of that processing jointly with th at operator, this finding would 
+not remove any of the latter’s responsibility as Article 2(d) of Directive 95 /46 e xpressly provides that 
+that determination m ay be made ‘alone or jointly with others’.
+41 It follows from a ll th e foregoing considerations th at the answer to Q uestion 2 (a) and (b) is th at 
+Article 2(b) and (d) of Directive 95 /46 ar e to be interpreted as me aning th at, first, th e activity of a 
+search engine consisting in finding information p ublished or placed on th e internet by third p arties, 
+indexing it automatically, storing it temp orarily and, finally, making it available to internet users 
+according to a p articular order of preference must be classified as ‘processing of personal data’ within 
+the me aning of Article 2(b) when that information c ontains personal data and, second, the operator of 
+the search engine must be regarded as the ‘controller’ in respect of that processing, within the me aning 
+of Article 2(d).
+Question 1(a) to (d), concerning the territorial scope of Directive 95/46
+42 By Question 1 (a) to (d), the referring court seeks to establish whether it is possible to apply th e 
+national legislation t ransposing Directive 95 /46 in circumstances such as those at issue in th e main 
+proceedings.
+12 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+43 In this respect, the referring court has established the following facts:
+— Google Search is offered worldwide through th e website ‘w w w .google.com’. In numerous States, a 
+local version ada pted to th e national language exists. The version o f Google Search in Spanish is 
+offered th rough th e website ‘w w w .google.es’, which has been registered since 16 September 2003 . 
+Google Search is on e of the most used search engines in Spain.
+— Google Search is operated by Google Inc., which is the parent company of the Google Group and 
+has its seat in the United States.
+— Google Search indexes websites throughout the world, including websites located in Spain. The 
+information indexed by its ‘web crawlers’ or robots, that is to say, computer programme s used to 
+locate and sweep u p th e content of web pages me thodically and automatically, is stored 
+temp orarily on s ervers whose State of location is unknown, that being kep t secret for reasons of 
+compe tition.
+— Google Search does no t me rely give a ccess to content hosted on th e indexed websites, but takes 
+advantage of that activity and includes, in return for payment, ad vertising associated with th e 
+internet users’ search terms, for undertakings which wish to use that tool in order to offer their 
+goods or services to the internet users.
+— The Google group has recourse to its subsidiar y Google Spain for promoting the sale of advertising 
+space generated on th e w ebsite ‘w w w .google.com’. Google Spain, which w as established on 
+3 September 2003 a nd possesses separate legal pe rsonality, has its seat in M adrid ( Spain). Its 
+activities are targeted essentially at undertakings based in Spain, acting as a c omme rcial agent for 
+the Google group in th at Member State. Its objects are to promote, facilitate and effect the sale of 
+on-line advertising products and services to third p arties and the marketing of that advertising.
+— Google Inc. designated Google Spain as the controller, in Spain, in respect of two filing systems 
+registered by Google Inc. with th e AEPD; those filing systems were intended to contain th e 
+personal data of the customers who had c oncluded contracts for advertising services with G oogle 
+Inc.
+44 Specifically, the main issues rai sed by the referring court concern th e no tion o f ‘establishment’, within 
+the me aning of Article 4(1)(a) of Directive 95 /46, and of ‘use of equipme nt situated on th e territory of 
+the said M ember State’, within the me aning of Article 4(1)(c).
+Question 1 (a)
+45 By Question 1 (a), the referring court asks, in essence, whether Article 4(1)(a) of Directive 95 /46 is to be 
+interpreted as me aning that processing of personal data is carried out in the context of the activities of 
+an establishment of the controller on th e territory of a M ember State, within th e me aning of that 
+provision, when on e or more of the following three conditions are me t:
+— the operator of a search engine sets up in a M ember State a b ranch or subsidiar y which is intended 
+to promote and sell ad vertising space offered by th at engine and which orientates its activity 
+towards the inhabitants of that Member State, or
+— the parent company designates a s ubsidiar y located in th at Member State as its representative and 
+controller for two specific filing systems which relate to the data of customers who have contracted 
+for advertising with th at undertaking, or
+ECLI:EU:C:2014 :317 13JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+— the branch or subsidiar y established in a M ember State forwards to th e parent company, located 
+outside the European Union, requests and requirements addr essed to it both by da ta subjects and 
+by the authorities with responsibility for ensuring observation o f the right to protection o f personal 
+data, eve n where such collaboration is engaged in voluntarily.
+46 So far as concerns the first of those three conditions, the referring court states that Google Search is 
+operated and managed by Google Inc. and th at it has no t been established th at Google Spain carries 
+out in Spain an activity dir ectly linked to the indexing or storage of information o r data contained on 
+third p arties’ websites. Nevertheless, according to th e referring court, th e promotion a nd sale of 
+advertising space, which G oogle Spain attends to in respect of Spain, constitutes th e bulk of the 
+Google group’s comme rcial activity and may be regarded as closely linked to Google Search.
+47 Mr Costeja González, th e Spanish, Italian, Au strian and Polish G overnments and th e Commission 
+submit that, in th e light of the inextricable link between th e activity of the search engine operated by 
+Google Inc. and th e activity of Google Spain, the latter must be regarded as an establishment of the 
+former and th e processing of pe rsonal da ta is carried out in context of th e activities of th at 
+establishment. O n th e other hand, according to G oogle Spain, Google Inc. and th e G reek 
+Government, Article 4(1)(a) of Directive 95 /46 is no t applicable in th e case of the first of the three 
+conditions listed by the referring court.
+48 In this regard, it is to be no ted first of all that recital 19 i n the preamble to Directive 95 /46 states that 
+‘establishment on th e territory of a M ember State implies the effective a nd real exercise of activity 
+through stable arra ngements’ and th at ‘the legal form o f such an establishment, whether simply [a] 
+branch or a s ubsidiar y with a l egal personality, is no t the determining factor’.
+49 It is no t disputed that Google Spain engages in the effective and real exercise of activity through stable 
+arrangements in Spain. As it moreover has separate legal personality, it constitutes a s ubsidiar y of 
+Google Inc. on S panish territory and, therefore, an ‘establishment’ within th e me aning o f 
+Article 4(1)(a) of Directive 95/46.
+50 In order to satisfy the criterion laid d own in th at provision, it is also necessary that the processing of 
+personal data by the controller be ‘carried out in th e context of the activities’ of an establishment of 
+the controller on th e territory of a M ember State.
+51 Google Spain and Google Inc. dispute that this is the case since the processing of personal data at issue 
+in th e m ain proceedings is carried out exclusively by Google Inc., which operates Google Search 
+without any intervention on th e part of Google Spain; the latter’s activity is limited to providing 
+support to the Google group’s advertising activity which is separate from its search engine service.
+52 Nevertheless, as th e Spanish G overnment and th e Commission i n particular h ave p ointed out, 
+Article 4(1)(a) of Directive 95 /46 d oes no t require the processing of personal data in question t o be 
+carried out ‘by’ the establishment concerned itself, but only that it be carried out ‘in the context of the 
+activities’ of the establishment.
+53 Furthermore, in th e light o f the objective o f Directive 95 /46 o f ensuring effective a nd complete 
+protection o f the fundamental rights and freedoms of natural persons, and in particular th eir right to 
+privacy, with respect to the processing of personal data, those words cannot be interpreted restrictively 
+(see, by analogy, Case C-324/09 L ’Oréal and Others EU:C:2011 :474, paragraphs 62 a nd 63).
+54 It is to be no ted in th is context that it is clear in particular from recitals 18 t o 20 in th e preamble to 
+Directive 95 /46 a nd A rticle 4 th ereof th at th e European U nion l egislature sought t o prevent 
+individuals from b eing deprived of the protection g uaranteed by th e dir ective a nd th at protection 
+from being circumvented, by prescribing a p articularly broad territorial scope.
+14 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+55 In th e light of that objective o f Directive 95 /46 a nd of the wording of Article 4(1)(a), it must be held 
+that the processing of personal data for the purposes of the service of a s earch engine such as Google 
+Search, w hich is operated by an undertaking that has its seat in a th ird S tate but has an establishment 
+in a M ember State, is carried out ‘in th e context of the activities’ of that establishment if the latter is 
+intended to promote and sell, in th at Member State, advertising space offered by the search engine 
+which serves to make th e service offered by that engine profitable.
+56 In such circumstances, the activities of the operator of the search engine and those of its establishment 
+situated in th e M ember State concerned ar e inextricably linked since th e activities relating to th e 
+advertising space constitute the me ans of rendering the search engine at issue economically profitable 
+and that engine is, at the same t ime, the me ans enabling those activities to be performed.
+57 As has been stated in paragraphs 26 to 28 o f the present judgment, the very display of personal data on 
+a search results page constitutes processing of such da ta. Since that display of results is accompanied, 
+on th e same p age, by the display of advertising linked to the search terms, it is clear th at the processing 
+of personal data in question is carried out in the context of the comme rcial and ad vertising activity of 
+the controller’s establishment on th e territory of a M ember State, in this instance Spanish territory.
+58 That being so, it cannot be accepted that the processing of personal data carried out for the purposes 
+of the operation o f the search engine should escape th e obligations and guarantees laid d own by 
+Directive 95 /46, which would compromise the dir ective’s effectiveness and th e effective and complete 
+protection o f the fundamental rights and freedoms of natural persons which th e dir ective s eeks to 
+ensure (see, by analogy, L’Oréal and Others EU:C:2011 :474, paragraphs 62 a nd 63), in particular th eir 
+right to privacy, with respect to the processing of personal data, a ri ght to which the dir ective accords 
+special importance as is confirmed in particular b y Article 1(1) thereof and recitals 2 a nd 10 in its 
+preamble (see, to th is effect, Jo ined C ases C -465/00, C-138/01 a nd C-139/01 Ö sterreichischer 
+Rundfunk a nd O thers EU:C:2003 :294, paragraph 70; Case C -553/07 Ri jkeboer EU:C:2009 :293, 
+paragraph 47; and Case C-473/12 IPI EU:C:2013 :715, paragraph 28 a nd the case-law cited).
+59 Since th e first of the th ree c onditions listed by th e referring court suffices by itself for it to be 
+concluded th at an e stablishment such as G oogle Spain satisfies th e criterion l aid d own in 
+Article 4(1)(a) of Directive 95 /46, it is unnecessary to examine the other two conditions.
+60 It follows from th e foregoing that the answer to Question 1 (a) is that Article 4(1)(a) of Directive 95 /46 
+is to be interpreted as me aning that processing of personal data is carried out in th e context of the 
+activities of an establishment of the controller on th e territory of a M ember State, within the me aning 
+of that provision, when th e operator of a s earch engine sets up in a M ember State a b ranch or 
+subsidiar y which is intended to promote and sell ad vertising space offered by that engine and which 
+orientates its activity towards the inhabitants of that Member State.
+Question 1 (b) to (d)
+61 In view of the answer given to Question 1 (a), there is no n eed to answer Question 1(b) to (d).
+Question 2(c) and (d), concerning the extent of the responsibility of the operator of a se arch engine under 
+Directive 95/46
+62 By Q uestion 2 (c) and (d), th e referring court asks, in e ssence, whether A rticle 12(b) and 
+subparagraph (a) of the first paragraph of Article 14 o f Directive 95 /46 ar e to be interpreted as 
+meaning th at, in order to comply with th e rights laid d own in th ose provisions, the operator of a 
+search engine is obliged to remove from th e list of results displayed following a s earch m ade on th e 
+basis of a pe rson’s name l inks to web pages, published by third p arties and containing information
+ECLI:EU:C:2014 :317 15JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+ relating to th at person, also in a c ase where that name o r information i s no t erased beforehand or 
+simultaneously from th ose web pages, and eve n, as the case may be, when its publication in itself on 
+those pages is lawful.
+63 Google Spain and Google Inc. submit that, by virtue of the principle of proportionality, any request 
+seeking th e removal of information m ust be addr essed to th e publisher of the website concerned 
+because it is he who takes the responsibility for making the information p ublic, who is in a p osition to 
+appraise the lawfulness of that publication a nd who has available to him th e most effective and least 
+restrictive me ans of making th e information i naccessible. Furthermore, to require th e operator of a 
+search engine to w ithdraw information p ublished on th e internet from its indexes would take 
+insufficient account of the fundamental rights of publishers of websites, of other internet users and of 
+that operator itself.
+64 According to th e Au strian Government, a n ational supervisory authority may order such an operator 
+to erase information p ublished by third p arties from its filing systems on ly if the da ta in question h ave 
+been found previously to be unlawful or incorrect or if the data subject has made a s uccessful objection 
+to the publisher of the website on w hich that information w as published.
+65 Mr Costeja González, th e Spanish, Italian and Polish Governments and th e Commission s ubmit that 
+the national authority may dir ectly order the operator of a s earch engine to withdraw from its indexes 
+and intermediate mem ory information c ontaining pe rsonal da ta th at has been published by th ird 
+parties, without having to approach beforehand or simultaneously the publisher of the web page on 
+which th at information a ppears. Furthermore, according to M r Costeja González, th e Spanish and 
+Italian Governments and th e Commission, the fact that the information h as been published lawfully 
+and th at it still appears on th e original web page has no e ffect on th e obligations of that operator 
+under Directive 95 /46. On th e other hand, according to the Polish Government that fact is such as to 
+release the operator from its obligations.
+66 First of all, it should be remem bered that, as is apparent from A rticle 1 and recital 10 in the preamble, 
+Directive 95 /46 s eeks to ensure a h igh level of protection o f the fundamental rights and freedoms of 
+natural persons, in particular th eir right to privacy, with respect to th e processing of personal data 
+(see, to this effect, IPI EU:C:2013 :715, paragraph 28).
+67 According to recital 25 i n th e preamble to Directive 95 /46, the principles of protection laid d own by 
+the dir ective ar e reflected, on th e on e hand, in th e obligations imposed on pe rsons responsible for 
+processing, in particular r egarding da ta quality, technical security, no tification t o th e supervisory 
+authority and th e circumstances under which processing can be carried out, and, on th e other hand, 
+in th e rights conferred on i ndividuals whose da ta are the subject of processing to be informed th at 
+processing is taking place, to consult the da ta, to request corrections and eve n to object to processing 
+in certain circumstances.
+68 The Court has already held th at the provisions of Directive 95 /46, in so far a s th ey govern th e 
+processing of personal data liable to infringe fundamental freedoms, in particular th e right to privacy, 
+must necessarily be interpreted in th e light o f fundamental rights, which, a ccording to settled 
+case-law, form an integral part of the general principles of law w hose observance the Court ensures 
+and which are no w set out in the Ch arter (see, in particular, Case C-274/99 P Connolly v C omm ission 
+EU:C:2001 :127, paragraph 37, and Österreichischer Ru ndfunk and Others EU:C:2003 :294, paragraph 68).
+69 Article 7 of the Ch arter guarantees the right to respect for private life, whilst Article 8 of the Ch arter 
+expressly proclaims the right to the protection o f personal data. Article 8(2) and (3) specify that such 
+data must be processed fairly for specified purposes and on th e basis of the consent of the pe rson 
+concerned or some o ther legitimate basis laid d own by law, that eve ryone has the right o f access to
+16 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+ data which have been collected concerning him or her and the right to have th e data rectified, and that 
+compliance w ith th ese rules is to be subject to control by an independent authority. Those 
+requirements are implemented inter alia by Articles 6, 7, 12, 14 a nd 28 o f Directive 95 /46.
+70 Article 12(b) of Directive 95 /46 p rovides that Member States are to guarantee eve ry da ta subject the 
+right to obtain from th e controller, as appropriate, the rectification, erasure or blocking of data the 
+processing of which does no t comply with th e provisions of Directive 95 /46, in particular because of 
+the incomplete or inaccurate nature of the da ta. As this final point relating to the case where certain 
+requirements referred to in Article 6(1)(d) of Directive 95 /46 ar e no t observed is stated by way of 
+example and is no t exhaustive, it follows th at non -compliant nature of the processing, which is 
+capable of conferring upon th e da ta subject the right guaranteed in Article 12(b) of the dir ective, may 
+also ari se from non -observance of the other conditions of lawfulness th at are imposed by the dir ective 
+upon th e processing of personal data.
+71 In th is connection, it should be no ted th at, subject to th e exceptions pe rmitted under Article 13 o f 
+Directive 95 /46, all processing of personal data must comply, first, with th e principles relating to da ta 
+quality set out in Article 6 of the dir ective a nd, secondly, with on e of the criteria f or making da ta 
+processing legitimate listed in Article 7 of the dir ective (see Ö sterreichischer Ru ndfunk and Others 
+EU:C:2003 :294, paragraph 65; Jo ined C ases C -468/10 a nd C-469/10 A SNEF a nd F ECEMD 
+EU:C:2011 :777, paragraph 26; and Case C-342/12 W orten EU:C:2013 :355, paragraph 33).
+72 Under Article 6 of Directive 95 /46 a nd without prejudice to specific provisions that the Member States 
+may lay down in respect of processing for historical, statistical or scientific purposes, the controller has 
+the task of ensuring that personal data are processed ‘fairly and lawfully’, that they are ‘collected for 
+specified, explicit and legitimate purposes and no t further processed in a w ay incompatible with th ose 
+purposes’, that they are ‘adequate, relevant and no t excessive in relation to the purposes for which they 
+are collected and/or further processed’, that they are ‘accurate and, where necessary, kep t up to da te’ 
+and, finally, that they are ‘kept in a f orm w hich pe rmits identification o f data subjects for no l onger 
+than is necessary for the purposes for which th e da ta were collected or for which th ey are further 
+processed’. In th is context, th e controller must take eve ry reasonable step to ensure that data which 
+do no t mee t the requirements of that provision ar e erased or rectified.
+73 As regards legitimation, under Article 7 of Directive 95 /46, of processing such as that at issue in th e 
+main proceedings carried out by the operator of a s earch engine, that processing is capable of being 
+covered by the ground in Article 7(f).
+74 This provision pe rmits the processing of personal data where it is necessary for the purposes of the 
+legitimate interests pursued by the controller or by the third p arty or parties to whom th e da ta are 
+disclosed, except where such interests are overridd en by th e interests or fundamental rights and 
+freedoms of the da ta subject — in particular h is right to privacy with respect to th e processing of 
+personal da ta — w hich require protection u nder A rticle 1(1) of th e dir ective. Application o f 
+Article 7(f) thus necessitates a b alancing of the opposing rights and interests concerned, in th e 
+context of which account must be taken of the significance of the da ta subject’s rights ari sing from 
+Articles 7 and 8 of the Ch arter (see A SNEF and FECEMD, EU:C:2011 :777, paragraphs 38 a nd 40).
+75 Whilst the question w hether the processing complies with A rticles 6 and 7(f) of Directive 95 /46 m ay 
+be determined in th e context of a r equest as provided for in Article 12(b) of the dir ective, the da ta 
+subject m ay, in addi tion, rely in c ertain c onditions on th e ri ght t o o bject laid d own in 
+subparagraph (a) of the first paragraph of Article 14 o f the dir ective.
+76 Under subparagraph (a) of the first paragraph of Article 14 o f Directive 95 /46, Member States are to 
+grant the da ta subject the right, a t least in th e cases referred to in Article 7(e) and (f) of the dir ective, 
+to object at any time on c ompe lling legitimate grounds relating to his particular situation t o th e 
+processing of da ta relating to him, save w here otherwise provided by national legislation. The
+ECLI:EU:C:2014 :317 17JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+ balancing to be carried out under subparagraph (a) of the first paragraph of Article 14 th us enables 
+account to be taken in a m ore specific manner of all the circumstances surrounding the da ta subject’s 
+particular situation. Wh ere there is a justified objection, the processing instigated by the controller may 
+no longer involve th ose data.
+77 Requests under Article 12(b) and subparagraph (a) of the first paragraph of Article 14 o f Directive 
+95/46 m ay be addr essed by the da ta subject dir ectly to th e controller who m ust then duly examine 
+their me rits and, as the case may be, end processing of the da ta in question. Wh ere the controller 
+does no t grant the request, th e da ta subject may bring the matter before the supervisory authority or 
+the judicial authority so th at it carries out the necessary checks a nd orders the controller to take 
+specific me asures accordingly.
+78 In th is connection, it is to be no ted th at it is clear from A rticle 28(3) and (4) of Directive 95 /46 th at 
+each supervisory authority is to hear claims lodged by any pe rson c oncerning th e protection o f his 
+rights and freedoms in regard t o th e processing of personal data and th at it has investigative p owers 
+and effective p owers of intervention e nabling it to order in particular th e blocking, erasure or 
+destruction o f data or to impose a t emp orary or definitive b an on s uch processing.
+79 It is in th e light o f those considerations that it is necessary to interpret and apply the provisions of 
+Directive 95 /46 g overning the da ta subject’s rights when he lodges with th e supervisory authority or 
+judicial authority a r equest such as that at issue in the main proceedings.
+80 It must be pointed out at the outset that, as has been found in paragraphs 36 to 38 o f the present 
+judgment, processing of personal data, such as that at issue in th e main proceedings, carried out by 
+the operator of a s earch engine is liable to affect significantly the fundamental rights to privacy and to 
+the protection o f personal data when the search by me ans of that engine is carried out on th e basis of 
+an individual’s name, since th at processing enables any internet user to obtain th rough th e list of 
+results a s tructured overview of the information r elating to th at individual that can be found on th e 
+internet — information w hich potentially concerns a v ast number of aspects of his private life and 
+which, w ithout the search engine, could no t have b een interconnected or could have b een on ly with 
+great difficulty — a nd th ereby to establish a m ore or less detailed profile of him. Furthermore, the 
+effect of the interference with th ose rights of the da ta subject is heightened on a ccount of the 
+important role played by th e internet and search engines in m odern society, which render th e 
+information c ontained in such a l ist of results ubiquitous (see, to th is effect, Jo ined Cases C-509/09 
+and C-161/10 eDate Advertising and Others EU:C:2011 :685, paragraph 45).
+81 In th e light o f the potential seriousness of that interference, it is clear th at it cannot be justified by 
+merely the economic interest which th e operator of such an engine has in th at processing. However, 
+inasmuch as the removal of links from th e list of results could, depending on th e information a t issue, 
+have effects upon th e legitimate interest of internet users potentially interested in having access to that 
+information, in situations such as that at issue in the main proceedings a f air b alance should be sought 
+in particular between th at interest and the da ta subject’s fundamental rights under Articles 7 and 8 of 
+the Ch arter. Wh ilst it is true that the data subject’s rights protected by those articles also override, as a 
+general rule, that interest of internet users, that balance may however depend, in specific cases, on th e 
+nature of the information in question a nd its sensitivity for the da ta subject’s private life and on th e 
+interest of the public in having that information, an interest which m ay vary, in particular, according 
+to the role played by the data subject in public life.
+82 Following the appraisal of the conditions for the application o f Article 12(b) and subparagraph (a) of 
+the first paragraph of Article 14 o f Directive 95 /46 w hich is to be carried out when a r equest such as 
+that at issue in th e main proceedings is lodged with it, th e supervisory authority or judicial authority 
+may order the operator of the search engine to remove from th e list of results displayed following a 
+search made on th e basis of a pe rson’s name l inks to web pages published by third p arties containing
+18 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+ information r elating to th at pe rson, without an order to th at effect presupposing th e previous or 
+simultaneous removal of that name a nd information — o f the publisher’s own accord o r following an 
+order of one of those authorities — from th e web page on w hich they were published.
+83 As has been established in paragraphs 35 t o 38 o f the present judgment, inasmuch as th e da ta 
+processing carried out in th e context of the activity of a s earch engine can be distinguished from and 
+is addi tional to th at carried out by publishers of websites and affects the da ta subject’s fundamental 
+rights addi tionally, the operator of the search engine as the controller in respect of that processing 
+must ensure, within th e framework of its responsibilities, powers and capabilities, that that processing 
+meets the requirements of Directive 95 /46, in order that the guarantees laid d own by the dir ective m ay 
+have full effect.
+84 Given the ease with w hich information p ublished on a w ebsite can be replicated on o ther sites and the 
+fact th at th e pe rsons responsible for its publication ar e no t always subject to European U nion 
+legislation, effective and complete protection o f data users could no t be achieved if the latter had to 
+obtain first or in parallel the erasure of the information r elating to th em f rom th e publishers of 
+websites.
+85 Furthermore, the processing by th e publisher of a w eb page consisting in th e publication o f 
+information r elating to an individual may, in some c ircumstances, be carried out ‘solely for journalistic 
+purposes’ and th us benefit, by virtue of Article 9 of Directive 95 /46, from d erogations from th e 
+requirements laid d own by th e dir ective, whereas that does no t appear to be so in th e case of the 
+processing carried out by th e operator of a s earch engine. It cannot therefore be ruled out that in 
+certain circumstances the da ta subject is capable of exercising th e rights referred to in Article 12(b) 
+and subparagraph (a) of the first paragraph of Article 14 o f Directive 95 /46 a gainst that operator but 
+not against the publisher of the web page.
+86 Finally, it must be stated th at no t on ly does the ground, under Article 7 of Directive 95 /46, justifying 
+the publication o f a p iece of personal data on a w ebsite no t necessarily coincide with th at which is 
+applicable to th e activity of search engines, but also, eve n where that is the case, the outcome o f the 
+weighing of the interests at issue to be carried out under Article 7(f) and subparagraph (a) of the first 
+paragraph of Article 14 o f the dir ective m ay differ according to whether the processing carried out by 
+the operator of a s earch engine or that carried out by the publisher of the web page is at issue, given 
+that, first, th e legitimate interests justifying th e processing m ay be di fferent and, second, the 
+consequences of the processing for the da ta subject, and in particular for his private life, are no t 
+necessarily the same.
+87 Indeed, since the inclusion in th e list of results, displayed following a s earch m ade on th e basis of a 
+person’s name, of a w eb page and of the information c ontained on i t relating to th at person m akes 
+access to th at information a ppreciably easier for any internet user making a s earch in respect of the 
+person c oncerned and may play a d ecisive role in th e dissemination o f that information, it is liable to 
+constitute a m ore significant interference with th e da ta subject’s fundamental right to privacy than the 
+publication on th e web page.
+88 In the light of all the foregoing considerations, the answer to Question 2 (c) and (d) is that Article 12(b) 
+and subparagraph (a) of the first paragraph of Article 14 o f Directive 95 /46 ar e to be interpreted as 
+meaning that, in order to comply with th e rights laid d own in th ose provisions and in so far as the 
+conditions laid d own by th ose provisions are in fact satisfied, the operator of a s earch engine is 
+obliged to remove from th e list of results displayed following a s earch made on th e basis of a pe rson’s 
+name l inks to web pages, published by third p arties and containing information r elating to that person, 
+also in a c ase where that name o r information is no t erased beforehand or simultaneously from th ose 
+web pages, and eve n, as the case may be, when its publication in itself on th ose pages is lawful.
+ECLI:EU:C:2014 :317 19JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+Question 3, concerning the scope of the data subject’s rights guaranteed b y Directive 95/46
+89 By Question 3 , the referring court asks, in essence, whether Article 12(b) and subparagraph (a) of the 
+first paragraph of Article 14 o f Directive 95 /46 ar e to be interpreted as enabling the da ta subject to 
+require the operator of a s earch engine to remove from th e list of results displayed following a s earch 
+made on th e basis of his name l inks to web pages published lawfully by third p arties and containing 
+true information r elating to him, on th e ground th at that information m ay be prejudicial to him o r 
+that he wishes it to be ‘forgotten’ after a c ertain time.
+90 Google Spain, Google Inc., the Greek, Au strian and Polish Governments and the Commission c onsider 
+that th is question s hould be answered in th e negative. Google Spain, Google Inc., th e Polish 
+Government and the Commission s ubmit in this regard th at Article 12(b) and subparagraph (a) of the 
+first paragraph of Article 14 o f Directive 95 /46 c onfer rights upon da ta subjects on ly if the processing 
+in question i s incompatible with th e dir ective o r on c ompe lling legitimate grounds relating to th eir 
+particular situation, and no t me rely because they consider that that processing may be prejudicial to 
+them o r th ey w ish th at th e da ta being processed sink into oblivion. The G reek and Au strian 
+Governments submit that the data subject must approach the publisher of the website concerned.
+91 According to M r Costeja González and th e Spanish and Italian Governments, the da ta subject may 
+oppose the indexing by a s earch engine of personal data relating to him w here their di ssemination 
+through th e search engine is prejudicial to him and his fundamental rights to the protection o f those 
+data and to privacy — w hich encompass th e ‘right to be forgotten’ — o verride the legitimate interests 
+of the operator of the search engine and the general interest in freedom of information.
+92 As regards Article 12(b) of Directive 95 /46, the application o f which is subject to the condition th at the 
+processing of personal data be incompatible with th e dir ective, it should be recalled th at, as has been 
+noted in paragraph 72 o f the present judgment, such incompatibility may result not only from th e fact 
+that such da ta are inaccurate but, in particular, also from th e fact that they are inadequate, irrelevant 
+or excessive in relation t o th e purposes of the processing, that they are no t kep t up to da te, or that 
+they are kep t for longer than is necessary unless th ey are required to be kep t for historical, statistical 
+or scientific purposes.
+93 It follows from th ose requirements, laid d own in Article 6(1)(c) to (e) of Directive 95 /46, that eve n 
+initially lawful processing of accurate da ta may, in th e course of time, become i ncompatible with th e 
+directive w here those da ta are no l onger necessary in th e light o f the purposes for which th ey were 
+collected or processed. That is so in particular w here they appear to be inadequate, irrelevant or no 
+longer relevant, or excessive in relation t o th ose purposes and in th e light o f the time th at has 
+elapsed.
+94 Therefore, if it is found, following a r equest by the da ta subject pursuant to Article 12(b) of Directive 
+95/46, that the inclusion in th e list of results displayed following a s earch m ade on th e basis of his 
+name o f the links to web pages published lawfully by third p arties and containing true information 
+relating to him pe rsonally is, at this point in time, incompatible with A rticle 6(1)(c) to (e) of the 
+directive b ecause that information a ppears, having regard t o all th e circumstances of the case, to be 
+inadequate, irrelevant or no l onger relevant, or excessive in relation to the purposes of the processing 
+at issue carried out by the operator of the search engine, the information a nd links concerned in th e 
+list of results must be erased.
+95 So far as concerns requests as provided for by Article 12(b) of Directive 95 /46 founded on a lleged 
+non-compliance with th e conditions laid d own in A rticle 7(f) of the dir ective a nd requests under 
+subparagraph (a) of the first paragraph of Article 14 o f the dir ective, it must be pointed out that in 
+each case the processing of personal data must be authorised under Article 7 for the entire pe riod 
+during which it is carried out.
+20 ECLI:EU:C:2014 :317JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+96 In th e light of the foregoing, when appraising such requests made in order to oppose processing such 
+as that at issue in th e main proceedings, it should in particular be examined whether the da ta subject 
+has a ri ght th at the information r elating to him pe rsonally should, at this point in time, no l onger be 
+linked to his name b y a l ist of results displayed following a s earch made on th e basis of his name. In 
+this connection, it must be pointed out that it is no t necessary in order to find such a ri ght th at the 
+inclusion o f the information in question in the list of results causes prejudice to the data subject.
+97 As the da ta subject may, in th e light of his fundamental rights under Articles 7 and 8 of the Ch arter, 
+request that the information i n question no l onger be m ade available to th e general public by its 
+inclusion in such a l ist of results, it should be held, as follows in particular from paragraph 81 o f the 
+present judgment, th at those rights override, as a r ule, not only the economic interest of the operator 
+of the search engine but also th e interest of the general public in finding th at information u pon a 
+search relating to th e da ta subject’s name. However, that would no t be th e case if it appeared, for 
+particular reasons, such as the role played by the da ta subject in public life, that the interference with 
+his fundamental rights is justified by th e preponderant interest of the general public in having, on 
+account of inclusion in the list of results, access to the information in question.
+98 As regards a s ituation s uch as that at issue in the main proceedings, which concerns the display, in the 
+list of results that the internet user obtains by making a s earch by me ans of Google Search on th e basis 
+of the da ta subject’s name, of links to pages of the on -line archives of a dai ly newspaper that contain 
+announcements me ntioning th e da ta subject’s name a nd relating to a r eal-estate auction c onnected 
+with attachment proceedings for the recovery of social security debts, it should be held th at, having 
+regard t o th e sensitivity for th e da ta subject’s private life of the information c ontained in th ose 
+announcements and to th e fact that its initial publication h ad taken place 16 y ears earlier, the da ta 
+subject establishes a ri ght th at that information s hould no l onger be linked to his name b y me ans of 
+such a l ist. A ccordingly, since in th e case in point there do no t appear to be particular reasons 
+substantiating a p reponderant interest of the public in having, in th e context of such a s earch, access 
+to th at information, a m atter which is, however, for the referring court to establish, th e da ta subject 
+may, by virtue of Article 12(b) and subparagraph (a) of the first paragraph of Article 14 o f Directive 
+95/46, require those links to be removed from th e list of results.
+99 It follows from th e foregoing considerations that the answer to Question 3 i s that Article 12(b) and 
+subparagraph (a) of the first paragraph of Article 14 o f Directive 95 /46 ar e to be interpreted as 
+meaning that, when appraising the conditions for the application o f those provisions, it should inter 
+alia be examined whether the da ta subject has a ri ght th at the information in question r elating to him 
+personally should, at this point in time, no l onger be linked to his name b y a l ist of results displayed 
+following a s earch m ade on th e basis of his name, without it being necessary in order to find such a 
+right th at the inclusion o f the information in question in th at list causes prejudice to the da ta subject. 
+As the da ta subject may, in th e light of his fundamental rights under Articles 7 and 8 of the Ch arter, 
+request that the information in question no l onger be made available to the general public on a ccount 
+of its inclusion in such a l ist of results, those rights override, as a r ule, not only the economic interest 
+of the operator of the search engine but also the interest of the general public in having access to that 
+information u pon a s earch relating to the data subject’s name. However, that would no t be the case if it 
+appeared, for particular reasons, such as the role played by th e da ta subject in public life, that the 
+interference with h is fundamental rights is justified by the preponderant interest of the general public 
+in having, on a ccount of its inclusion in the list of results, access to the information in question.
+Costs
+100 Since th ese proceedings are, for the parties to th e main proceedings, a s tep in th e action pe nding 
+before th e referring court, th e decision on c osts is a m atter for th at court. C osts incurred in 
+submitting observations to the Court, other than the costs of those parties, are no t recoverable.
+ECLI:EU:C:2014 :317 21JUDGMENT O F13.5.2014 —CASEC-131/12
+GOOG LESPAINAND GOOG LE
+On those grounds, the Court (Grand Ch amber) hereby rules:
+1. Article 2(b) and (d) of Directive 9 5 / 4 6 / E C of the European Parliament and of the Council of 
+2 4 October 1 9 9 5 o n the protection of individuals with regard to the processing of personal 
+data and on the free m ovement of suc h d ata are to be interpreted a s meaning that, first, the 
+activity of a s ear c h e ngine consisting in fi nding information published o r placed o n the 
+internet b y third p arties, indexing it automatically, storing it te mporarily and, finally, 
+making it available to internet u sers ac cording to a p articular order of preference m ust be 
+classified a s ‘processing of personal data’ within the m eaning of Article 2(b) when that 
+information contains personal data and, second, the operator of the sear c h e ngine m ust be 
+regarded a s the ‘controller’ in respect of that processing, within the meaning of Article 2(d).
+2. Article 4(1)(a) of Directive 9 5 / 4 6 i s to be interpreted a s meaning that processing of personal 
+data is car ried o ut in the context o f the activities of an establishment of the controller on the 
+ter ritory of a M ember St ate, within the m eaning of that provision, when the operator of a 
+sear c h e ngine sets up in a M ember St ate a b ranc h o r subsidiary w hic h i s intended t o 
+promote a nd sell advertising space offered b y that engine and w hic h o rientates its activity 
+towards the inhabitants of that Member State.
+3. Article 1 2(b) and subparagraph (a) of the first paragraph of Article 1 4 o f Directive 9 5 / 4 6 a re 
+to be interpreted a s m eaning that, in order to comply with the rights laid down in those 
+provisions and in so far as the conditions laid down by those provisions are in fa ct satisfied, 
+the operator of a s ear c h e ngine is obliged t o remove from t he list of results displayed 
+following a s ear c h m ade o n the basis of a p erson’s name links to web pages, published b y 
+third parties and containing information relating to that person, also in a c ase where that 
+name or information is not erased b eforehand or simultaneously from those web pages, and 
+even, as the case may be, when its publication in itself on those pages is lawful.
+4. Article 1 2(b) and subparagraph (a) of the first paragraph of Article 1 4 o f Directive 9 5 / 4 6 a re 
+to be interpreted a s m eaning that, when appraising the conditions for the application of 
+those provisions, it should inter alia b e ex amined w hether the data subject has a r ight that 
+the information in question relating to him p ersonally should, at this point in time, no 
+longer be linked t o his name by a l ist of results displayed f ollowing a s ear c h m ade o n the 
+basis of his name, without it being necessary in order to find suc h a r ight that the inclusion 
+of the information in question in that list causes prejudice to the data subject. As the data 
+subject may, in the light of his fundamental rights under Articles 7 and 8 of the Charter, 
+request that the information in question no longer be m ade a vailable to the general public 
+on ac count of its inclusion in suc h a l ist of results, those rights over ride, as a r ule, not only 
+the economic interest of the operator of the sear c h e ngine but also the interest of the 
+general public in having ac cess t o that information u pon a s ear c h r elating to the data 
+subject’s name. Ho wever, that would not be the case if i t appeared, for particular reasons, 
+suc h a s the role played b y the data subject in public life, that the interference with his 
+fundamental rights is justified b y the preponderant interest of the general public in having, 
+on ac count of its inclusion in the list of results, ac cess to the information in question.
+[Signatures]

@@ -1,0 +1,785 @@
+[
+  {
+    "article_text": "Article 2(d) —Notion of ‘controller’—Operator of a website  \nwho has embedded on that website a social plugin that allows the personal data of a visitor to that  \nwebsite to be transferred to the provider of that plugin —",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 7(f) —Lawfulness of data  \nprocessing —Taking into account of the interest of the operator of the website or of that of the  \nprovider of the social plugin —",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 —Informing the data subject —National legislation allowing consumer-protection  \nassociations to bring or defend legal proceedings)  \nIn Case C-40/17, \nREQUEST for a preliminary ruling under",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 267 TFEU from the Oberlandesgericht Düsseldorf \n(Higher Regional Court, Düsseldorf, Germany), made by decision of 19 January 2017 , received at the \nCourt on 26 January 2017 , in the proceedings \nFashion ID GmbH & Co. KG \nv \nVerbrauc her zentrale NRW eV, \ninterveners: \nFacebook Ireland Ltd,  \nLandesbeauftragte für Datensc hutz und Informationsfreiheit Nordr hein-Westfalen,  \nTHE COURT (Second Chamber), \ncomposed of K. Lenaerts, President of the Court, acting as President of the Second Chamber, \nA. Prechal, C. Toader, A. Rosas (Rapporteur) and M. Ilešič, Judges,  \nAdvocate General: M. Bobek,  \nRegistrar: D. Dittert, Head of Unit,  \nhaving regard to the written procedure and further to the hearing on 6 September 2018 ,  \nafter considering the observations submitted on behalf of:  \n– Fashion ID GmbH & Co. KG, by C.-M. Althaus and J. Nebel, Rechtsanwälte,  \n* Language of the case: German. \nEN \nECLI:EU:C:2019 :629 1 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n– Verbraucherzentrale NRW eV, by K. Kruse, C. Rempe and S. Meyer, Rechtsanwälte, \n– Facebook Ireland Ltd, by H.-G. Kamann, C. Schwedler and M. Braun, Rechtsanwälte, and by \nI. Perego, avvocatessa, \n– Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, by U. Merger, \nacting as Agent, \n– the German Government, initially by T. Henze and J. Möller, and subsequently by J. Möller, acting \nas Agents, \n– the Belgian Government, by P. Cottin and L. Van den Broeck, acting as Agents, \n– the Italian Government, by G. Palmieri, acting as Agent, and P. Gentili, avvocato dello Stato, \n– the Austrian Government, initially by C. Pesendorfer, and subsequently by G. Kunnert, acting as \nAgents, \n– the Polish Government, by B. Majczyna, acting as Agent, \n– the European Commission, by H. Krämer and H. Kranenborg, acting as Agents, \nafter hearing the Opinion of the Advocate General at the sitting on 19 December 2018 , \ngives the following \nJudgment \n1 This request for a preliminary ruling concerns the interpretation of Articles 2, 7, 10 and 22 to 24 of \nDirective 95/46/EC of the European Parliament and of the Council of 24 October 1995 on the \nprotection of individuals with regard to the processing of personal data and on the free moveme nt of \nsuch data (OJ 1995 L 281, p. 31). \n2 The request has been made in proceedings between Fashion ID GmbH & Co. KG and \nVerbraucherzentrale NRW eV concerning Fashion ID’s embedding of a social plugin provided by \nFacebook Ireland Ltd on the website of Fashion ID. \nLegal context \nEuropean Union law \n3 With effect from 25 May 2018 , Directive 95/46 was repealed and replaced by Regulation (EU) \n2016 /679 of the European Parliament and of the Council of 27 April 2016 on the protection of \nnatural persons with regard to the processing of personal data and on the free moveme nt of such \ndata, and repealing Directive 95/46/EC (OJ 2016 L 119, p. 1). However, in the light of the date of the \nfacts in the dispute in the main proceedings, it is Directive 95/46 that is applicable to that dispute. \n4 Recital 10 of Directive 95/46 states: \n‘Whereas the object of the national laws on the processing of personal data is to protect fundamental \nrights and freedoms, notably the right to privacy, which is recognised both in",
+    "article_number": "267",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_267"
+  },
+  {
+    "article_text": "Article 8 of the \nEuropean Convention for the Protection of Human Rights and Fundamental Freedoms[, signed in \nECLI:EU:C:2019 :629 2 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \nRome on 4 November 1950 ,] and in the general principles of [EU] law; whereas, for that reason, the \napproximation of those laws must not result in any lessening of the protection they afford but must, \non the contrary, seek to ensure a high level of protection in the [European Union]’. \n5",
+    "article_number": "8",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_8"
+  },
+  {
+    "article_text": "Article 1 of Directive 95/46 provides: \n‘1. In accordance with this Directive, Member States shall protect the fundamental rights and freedoms \nof natural persons, and in particular their right to privacy with respect to the processing of personal \ndata. \n2. Member States shall neither restrict nor prohibit the free flow of personal data between Member \nStates for reasons connected with the protection afforded under paragraph 1.’ \n6",
+    "article_number": "1",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_1"
+  },
+  {
+    "article_text": "Article 2 of that directive provides: \n‘For the purposes of this Directive: \n(a) “personal data” shall mean any information relating to an identified or identifiable natural person \n(“data subject”); an identifiable person is one who can be identified, directly or indirectly, in \nparticular by reference to an identification number or to one or more factors specific to his \nphysical, physiological, mental, economic, cultural or social identity; \n(b) “processing of personal data” (“processing”) shall mean any operation or set of operations which is \nperformed upon personal data, whether or not by automatic means, such as collection, recording, \norganisation, storage, adaptation or alteration, retrieval, consultation, use, disclosure by \ntransmission, dissemination or otherwise making available, alignment or combination, blocking, \nerasure or destruction; \n… \n(d) “controller” shall mean the natural or legal person, public authority, agency or any other body \nwhich alone or jointly with others determines the purposes and means of the processing of \npersonal data; where the purposes and means of processing are determined by national or [EU] \nlaws or regulations, the controller or the specific criteria for his nomination may be designated by \nnational or [EU] law; \n… \n(f) “third party” shall mean any natural or legal person, public authority, agency or any other body \nother than the data subject, the controller, the processor and the persons who, under the direct \nauthority of the controller or the processor, are authorised to process the data; \n(g) “recipient” shall mean a natural or legal person, public authority, agency or any other body to \nwhom data are disclosed, whether a third party or not; however, authorities which may receive \ndata in the framework of a particular inquiry shall not be regarded as recipients; \n(h) “the data subject’s consent” shall mean any freely given specific and informed indication of his \nwishes by which the data subject signifies his agreeme nt to personal data relating to him being \nprocessed.’ \nECLI:EU:C:2019 :629 3 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n7",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 7 of that directive states: \n‘Member States shall provide that personal data may be processed only if: \n(a) the data subject has unambiguously given his consent; or \n… \n(f) processing is necessary for the purposes of the legitimate interests pursued by the controller or by \nthe third party or parties to whom the data are disclosed, except where such interests are \noverridd en by the interests or fundamental rights and freedoms of the data subject which require \nprotection under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of Directive 95/46, headed ‘Information in cases of collection of data from the data subject’, \nprovides: \n‘Member States shall provide that the controller or his representative must provide a data subject from \nwhom data relating to himself are collected with at least the following information, except where he \nalready has it: \n(a) the identity of the controller and of his representative, if any; \n(b) the purposes of the processing for which the data are intended; \n(c) any further information such as \n– the recipients or categories of recipients of the data, \n– whether replies to the questions are obligatory or voluntary, as well as the possible \nconsequences of failure to reply, \n– the existence of the right of access to and the right to rectify the data concerning him \nin so far as such further information is necessary, having regard to the specific circumstances in \nwhich the data are collected, to guarantee fair processing in respect of the data subject.’ \n9",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 22 of Directive 95/46 is worded as follows: \n‘Without prejudice to any administrative remedy for which provision may be made, inter alia before \nthe supervisory authority referred to in",
+    "article_number": "22",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_22"
+  },
+  {
+    "article_text": "Article 28, prior to referral to the judicial authority, Member \nStates shall provide for the right of every person to a judicial remedy for any breach of the rights \nguaranteed him by the national law applicable to the processing in question.’ \n10",
+    "article_number": "28",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_28"
+  },
+  {
+    "article_text": "Article 23 of that directive states: \n‘1. Member States shall provide that any person who has suffered damage as a result of an unlawful \nprocessing operation or of any act incompatible with the national provisions adopted pursuant to this \nDirective is entitled to receive compe nsation from the controller for the damage suffered. \n2. The controller may be exemp ted from this liability, in whole or in part, if he proves that he is not \nresponsible for the event giving rise to the damage.’ \nECLI:EU:C:2019 :629 4 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n11",
+    "article_number": "23",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_23"
+  },
+  {
+    "article_text": "Article 24 of that directive provides: \n‘The Member States shall adopt suitable measures to ensure the full implementation of the provisions \nof this Directive and shall in particular lay down the sanctions to be imposed in case of infringement of \nthe provisions adopted pursuant to this Directive.’ \n12",
+    "article_number": "24",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_24"
+  },
+  {
+    "article_text": "Article 28 of Directive 95/46 states: \n‘1. Each Member State shall provide that one or more public authorities are responsible for monitoring \nthe application within its territory of the provisions adopted by the Member States pursuant to this \nDirective. \nThese authorities shall act with complete independence in exercising the functions entrusted to them. \n… \n3. Each authority shall in particular be endowed with: \n… \n– the power to engage in legal proceedings where the national provisions adopted pursuant to this \nDirective have been violated or to bring these violations to the attention of the judicial authorities. \n… \n4. Each supervisory authority shall hear claims lodged by any person, or by an association representing \nthat person, concerning the protection of his rights and freedoms in regard to the processing of \npersonal data. The person concerned shall be informed of the outcome of the claim. \n…’ \n13",
+    "article_number": "28",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_28"
+  },
+  {
+    "article_text": "Article 5(3) of Directive 2002 /58/EC of the European Parliament and of the Council of 12 July 2002 \nconcerning the processing of personal data and the protection of privacy in the electronic \ncommunications sector (Directive on privacy and electronic communications) (OJ 2002 L 201, p. 37), \nas amended by Directive 2009 /136/EC of the European Parliament and of the Council of \n25 November 2009 (OJ 2009 L 337, p. 11), (‘Directive 2002 /58’) provides: \n‘Member States shall ensure that the storing of information, or the gaining of access to information \nalready stored, in the terminal equipme nt of a subscriber or user is only allowed on condition that the \nsubscriber or user concerned has given his or her consent, having been provided with clear and \ncomprehensive information, in accordance with Directive [95/46], inter alia, about the purposes of the \nprocessing. This shall not prevent any technical storage or access for the sole purpose of carrying out \nthe transmission of a communication over an electronic communications network, or as strictly \nnecessary in order for the provider of an information society service explicitly requested by the \nsubscriber or user to provide the service.’ \nECLI:EU:C:2019 :629 5 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n14",
+    "article_number": "5",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_5"
+  },
+  {
+    "article_text": "Article 1(1) of Directive 2009 /22/EC of the European Parliament and of the Council of 23 April 2009 \non injunctions for the protection of consumers’ interests (OJ 2009 L 110, p. 30), as amended by \nRegulation (EU) No 524/2013 of the European Parliament and of the Council of 21 May 2013 (OJ 2013 \nL 165, p. 1), (‘Directive 2009 /22’) provides: \n‘The purpose of this Directive is to approximate the laws, regulations and administrative provisions of \nthe Member States relating to actions for an injunction referred to in",
+    "article_number": "1",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_1"
+  },
+  {
+    "article_text": "Article 2 aimed at the protection \nof the collective interests of consumers included in the Union acts listed in Annex I, with a view to \nensuring the smooth functioning of the internal market.’ \n15",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2 of that directive provides: \n‘1. Member States shall designate the courts or administrative authorities compe tent to rule on \nproceedings comme nced by qualified entities within the meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 3 seeking: \n(a) an order with all due expediency, where appropriate by way of summary procedure, requiring the \ncessation or prohibition of any infringement; \n…’ \n16",
+    "article_number": "3",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_3"
+  },
+  {
+    "article_text": "Article 7 of that directive states: \n‘This Directive shall not prevent Member States from adopting or maintaining in force provisions \ndesigned to grant qualified entities and any other person concerned more extensive rights to bring \naction at national level.’ \n17",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 80 of Regulation 2016 /679 reads as follows: \n‘1. The data subject shall have the right to mandate a not-for-profit body, organisation or association \nwhich has been properly constituted in accordance with the law of a Member State, has statutory \nobjectives which are in the public interest, and is active in the field of the protection of data subjects’ \nrights and freedoms with regard to the protection of their personal data to lodge the complaint on his \nor her behalf, to exercise the rights referred to in Articles 77, 78 and 79 on his or her behalf, and to \nexercise the right to receive compe nsation referred to in",
+    "article_number": "80",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_80"
+  },
+  {
+    "article_text": "Article 82 on his or her behalf where \nprovided for by Member State law. \n2. Member States may provide that any body, organisation or association referred to in paragraph 1 of \nthis Article, independently of a data subject’s mandate, has the right to lodge, in that Member State, a \ncomplaint with the supervisory authority which is compe tent pursuant to",
+    "article_number": "82",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_82"
+  },
+  {
+    "article_text": "Article 77 and to exercise the \nrights referred to in Articles 78 and 79 if it considers that the rights of a data subject under this \nRegulation have been infringed as a result of the processing.’ \nGerman law \n18 Paragraph 3(1) of the version of the Gesetz gegen den unlauteren Wettbewerb (Law against unfair \ncompe tition) applicable to the dispute in the main proceedings (‘the UWG’) provides: \n‘Unfair comme rcial practices shall be prohibited.’ \nECLI:EU:C:2019 :629 6 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n19 Paragraph 3a of the UWG is worded as follows: \n‘A person shall be regarded as acting unfairly where he infringes a statutory provision that is also \nintended to regulate market behaviour in the interests of market participants and the infringement is \nliable to have a significantly adverse effect on the interests of consumers, other market participants or \ncompe titors.’ \n20 Paragraph 8 of the UWG provides: \n‘(1) Any comme rcial practice which is unlawful under Paragraph 3 or Paragraph 7 may give rise to an \norder to cease and desist and, where there is a risk of recurrence, to a prohibition order. An application \nfor a prohibition order may be made as from the time at which there is a risk of such unlawful practice \nwithin the meaning of Paragraph 3 or Paragraph 7 occurring. \n… \n(3) Applications for the orders referred to in subparagraph (1) may be lodged by: \n… \n3. qualified entities which prove that they are registered on the list of qualified entities pursuant to \nParagraph 4 of the Unterlassungsklagegesetz [(Law on injunctions)] or on the list of the European \nCommission pursuant to",
+    "article_number": "77",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_77"
+  },
+  {
+    "article_text": "Article 4(3) of Directive [2009 /22]; \n…’ \n21 Paragraph 2 of the Law on injunctions provides: \n‘(1) Any person who infringes the provisions in place to protect consumers (consumer-protection \nlaws), other than in the application or recomme ndation of general conditions of sale, may have an \norder to cease and desist and a prohibition order imposed on him in the interests of consumer \nprotection. … \n(2) For the purposes of this provision, “consumer-protection laws” shall mean, in particular:  \n…  \n11. the provisions that regulate the lawfulness \n(a) of the collection of a consumer’s personal data by a trader, or \n(b) of the processing or use of personal data collected about a consumer by a trader \nif the data are collected, processed or used for the purposes of publicity, market and opinion research, \noperation of a credit agency, preparation of personality and usage profiles, addr ess trading, other data \ntrading or comparable comme rcial purposes.’ \n22 Paragraph 12(1) of the Telemediengesetz (Law on telemedia) (‘the TMG’) is worded as follows: \n‘A service provider may collect and use personal data to make telemedia available only in so far as this \nLaw or another legislative provision expressly relating to telemedia so permits or the user has \nconsented to it.’ \nECLI:EU:C:2019 :629 7 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n23 Paragraph 13(1) of the TMG states: \n‘At the beginning of the use operation the service provider shall inform the user, in a generally \nunderstandable way, regarding the nature, extent and purpose of the collection and use of personal \ndata and the processing of his data in States outside the scope of application of Directive [95/46] \nunless the user has already been informed thereof. In the case of an automated process allowing \nsubsequent identification of the user and which prepares the collection or use of personal data, the \nuser shall be informed at the beginning of this process. The content of the information conveyed to \nthe user must be retrievable for the user at any time.’ \n24 Paragraph 15(1) of the TMG provides: \n‘A service provider may collect and use the personal data of a user only to the extent necessary in \norder to facilitate, and charge for, the use of telemedia (data concerning use). Data concerning use \ninclude, in particular: \n1. features allowing identification of the user, \n2. information about the beginning, end and extent of the particular use, and \n3. information about the telemedia used by the user.’ \nT he dispute in the main proceedings and the questions refer red for a preliminary ruling \n25 Fashion ID, an online clothing retailer, embedded on its website the ‘Like’ social plugin from the social \nnetwork Facebook (‘the Facebook “Like” button’). \n26 It is apparent from the order for reference that one feature of the internet is that, when a website is \nvisited, the browser allows content from different sources to be displayed. Thus, for example, photos, \nvideos, news and the Facebook ‘Like’ button at issue in the present case can be linked to a website \nand appear there. If a website operator intends to embed such third-party content, he places a link to \nthe external content on that website. When the browser of a visitor to that website encounters such a \nlink, it requests the content from the third-party provider and adds it to the appearance of the website \nat the desired place. For this to occur, the browser transmits to the server of the third-party provider \nthe IP addr ess of that visitor’s computer, as well as the browser’s technical data, so that the server can \nestablish the format in which the content is to be delivered to that addr ess. In addi tion, the browser \ntransmits information relating to the desired content. The operator of a website embedding \nthird-party content onto that website cannot control what data the browser transmits or what the \nthird-party provider does with those data, in particular whether it decides to save and use them. \n27 With regard, in particular, to the Facebook ‘Like’ button, it seems to be apparent from the order for \nreference that, when a visitor consults the website of Fashion ID, that visitor’s personal data are \ntransmitted to Facebook Ireland as a result of that website including that button. It seems that that \ntransmission occurs without that visitor being aware of it regardless of whether or not he or she is a \nmem ber of the social network Facebook or has clicked on the Facebook ‘Like’ button. \n28 Verbraucherzentrale NRW, a public-service association tasked with safeguarding the interests of \nconsumers, criticises Fashion ID for transmitting to Facebook Ireland personal data belonging to \nvisitors to its website, first, without their consent and, second, in breach of the duties to inform set \nout in the provisions relating to the protection of personal data. \n29 Verbraucherzentrale NRW brought legal proceedings for an injunction before the Landgericht \nDüsseldorf (Regional Court, Düsseldorf, Germany) against Fashion ID to force it to stop that practice. \nECLI:EU:C:2019 :629 8 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n30 By decision of 9 March 2016 , the Landgericht Düsseldorf (Regional Court, Düsseldorf) upheld in part \nthe requests made by Verbraucherzentrale NRW, after having found that it has standing to bring \nproceedings under Paragraph 8(3)(3) of the UWG. \n31 Fashion ID brought an appeal against that decision before the referring court, the Oberlandesgericht \nDüsseldorf (Higher Regional Court, Düsseldorf, Germany). Facebook Ireland intervened in that appeal \nin support of Fashion ID. Verbraucherzentrale NRW brought a cross-appeal seeking an extension of \nthe ruling made against Fashion ID at first instance. \n32 Fashion ID argues before the referring court that the decision of the Landgericht Düsseldorf (Regional \nCourt, Düsseldorf) is incompatible with Directive 95/46. \n33 First, Fashion ID claims that Articles 22 to 24 of that directive envisage granting legal remedies only to \ndata subjects whose personal data are processed and the compe tent supervising authorities. \nConsequently, it argues, the action brought by Verbraucherzentrale NRW is inadmissible due to the \nfact that that association does not have standing to bring or defend legal proceedings under Directive \n95/46. \n34 Second, Fashion ID asserts that the Landgericht Düsseldorf (Regional Court, Düsseldorf) erred in \nfinding that it was a controller, within the meaning of",
+    "article_number": "4",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_4"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46, since it has no \ninfluence either over the data transmitted by the visitor’s browser from its website or over whether \nand, where applicable, how Facebook Ireland uses those data. \n35 In the first place, the referring court has doubts whether Directive 95/46 gives public-service \nassociations the right to bring or defend legal proceedings in order to defend the interests of persons \nwho have suffered harm. It takes the view that",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 24 of that directive does not preclude \nassociations from being a party to legal proceedings, since, pursuant to that article, Member States are \nrequired to adopt ‘suitable measures’ to ensure the full implementation of that directive. Thus, the \nreferring court concludes that national legislation allowing associations to bring legal proceedings in \nthe interest of consumers may constitute such a ‘suitable measure’. \n36 That court notes, in this regard, that",
+    "article_number": "24",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_24"
+  },
+  {
+    "article_text": "Article 80(2) of Regulation 2016 /679, which repealed and replaced \nDirective 95/46, expressly authorises the bringing of legal proceedings by such an association, which \nwould tend to confirm that the latter directive did not preclude such an action. \n37 Further, that court is uncertain whether the operator of a website, such as Fashion ID, that embeds on \nthat website a social plugin allowing personal data to be collected can be considered to be a controller \nwithin the meaning of",
+    "article_number": "80",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_80"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46 despite the latter having no control over the \nprocessing of the data transmitted to the provider of that plugin. In this context, the referring court \nrefers to the case that gave rise to the judgment of 5 June 2018 , Wirtschaftsakademie \nSchleswig-Holstein (C-210/16, EU:C:2018 :388), which dealt with a similar question. \n38 In the alternative, in the event that Fashion ID is not to be considered to be a controller, the referring \ncourt is uncertain whether that directive exhaustively regulates that notion, such that it precludes \nnational legislation that establishes civil liability for a third party who infringes data protection rights. \nThe referring court asserts that it would be possible to envisage Fashion ID being liable on this basis \nunder national law as a ‘disrupter’ (‘Störer’). \n39 If Fashion ID had to be considered to be a controller or was at least liable as a ‘disrupter’ for any data \nprotection infringements by Facebook Ireland, the referring court is uncertain whether the processing \nof the personal data at issue in the main proceedings is lawful and whether the duty to inform the \ndata subject under",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 10 of Directive 95/46 rests with Fashion ID or with Facebook Ireland. \nECLI:EU:C:2019 :629 9 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n40 Thus, first, with regard to the conditions for the lawfulness of the processing of data as provided for in",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 7(f) of Directive 95/46, the referring court expresses uncertainty as to whether, in a situation \nsuch as that at issue in the main proceedings, it is appropriate to take into account the legitimate \ninterest of the operator of the website or that of the provider of the social plugin. \n41 Second, that court is unsure who is required to obtain the consent of and inform the data subjects \nwhose personal data are processed in a situation such as that at issue in the main proceedings. The \nreferring court takes the view that the matter of who is obliged to inform the persons concerned, as \nprovided for in",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of Directive 95/46, is particularly important given that any embedding of \nthird-party content on a website gives rise, in principle, to the processing of personal data, the scope \nand purpose of which are, however, unknown to the person embedding that content, namely the \noperator of the website concerned. That operator could not, therefore, provide the information \nrequired, to the extent that it is required to, meaning that the imposition of an obligation on the \noperator to inform the data subjects would, in practice, amount to a prohibition on the embedding of \nthird-party content. \n42 In those circumstances, the Oberlandesgericht Düsseldorf (Higher Regional Court, Düsseldorf) decided \nto stay the proceedings and to refer the following questions to the Court of Justice for a preliminary \nruling: \n‘(1) Do the rules in Articles 22, 23 and 24 of Directive [95/46] preclude national legislation which, in \naddi tion to the powers of intervention conferred on the data-protection authorities and the \nremedies available to the data subject, grants public-service associations the power to take action \nagainst the infringer in the event of an infringement in order to safeguard the interests of \nconsumers? \nIf Question 1 is answered in the negative: \n(2) In a case such as the present one, in which someone has embedded a programming code in his \nwebsite which causes the user’s browser to request content from a third party and, to this end, \ntransmits personal data to the third party, is the person embedding the content the “controller” \nwithin the meaning of",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 2(d) of Directive [95/46] if that person is himself unable to \ninfluence this data-processing operation? \n(3) If Question 2 is answered in the negative: Is",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive [95/46] to be interpreted as \nmeaning that it definitively regulates liability and responsibility in such a way that it precludes civil \nclaims against a third party who, although not a “controller”, nonetheless creates the cause for the \nprocessing operation, without influencing it? \n(4) Whose “legitimate interests”, in a situation such as the present one, are the decisive ones in the \nbalancing of interests to be undertaken pursuant to",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 7(f) of Directive [95/46]? Is it the \ninterests in embedding third-party content or the interests of the third party? \n(5) To whom must the consent to be declared under Articles 7(a) and 2(h) of Directive [95/46] be \ngiven in a situation such as that in the present case? \n(6) Does the duty to inform under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of Directive [95/46] also apply in a situation such as that \nin the present case to the operator of the website who has embedded the content of a third party \nand thus creates the cause for the processing of personal data by the third party?’ \nECLI:EU:C:2019 :629 10 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \nConsideration of the questions refer red \nThe first question \n43 By its first question the referring court asks, in essence, whether Articles 22 to 24 of Directive 95/46 \nmust be interpreted as precluding national legislation which allows consumer-protection associations \nto bring or defend legal proceedings against a person allegedly responsible for an infringement of the \nlaws protecting personal data. \n44 As a preliminary point, it should be noted that, under",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 22 of Directive 95/46, Member States are \nrequired to provide for the right of every person to a judicial remedy for any breach of the rights \nguaranteed him by the national law applicable to the processing in question. \n45 The third indent of",
+    "article_number": "22",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_22"
+  },
+  {
+    "article_text": "Article 28(3) of Directive 95/46 states that a supervisory authority that is \nresponsible under",
+    "article_number": "28",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_28"
+  },
+  {
+    "article_text": "Article 28(1) of that directive for monitoring the application within the territory of \na Member State of the provisions adopted by that Member State pursuant to that directive is endowed \nwith, inter alia, the power to engage in legal proceedings where the national provisions adopted \npursuant to that directive have been violated or to bring those violations to the attention of the judicial \nauthorities. \n46",
+    "article_number": "28",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_28"
+  },
+  {
+    "article_text": "Article 28(4) of Directive 95/46 provides that a supervisory authority is to hear claims lodged by an \nassociation representing a data subject, within the meaning of",
+    "article_number": "28",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_28"
+  },
+  {
+    "article_text": "Article 2(a) of that directive, concerning \nthe protection of his rights and freedoms in regard to the processing of personal data. \n47 However, no provision of that directive obliges Member States to provide, or expressly emp owers them \nto provide, in their national law that an association can represent a data subject in legal proceedings or \ncomme nce legal proceedings on its own initiative against the person allegedly responsible for an \ninfringement of the laws protecting personal data. \n48 Nevertheless, it does not follow from the above that Directive 95/46 precludes national legislation \nallowing consumer-protection associations to bring or defend legal proceedings against the person \nallegedly responsible for such an infringement. \n49 Under the third paragraph of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 288 TFEU, the Member States are required, when transposing a \ndirective, to ensure that it is fully effective, but they retain a broad discretion as to the choice of ways \nand means of ensuring that it is implemented. That freedom of choice does not affect the obligation \nimposed on all Member States to which the directive is addr essed to adopt all the measures necessary \nto ensure that the directive concerned is fully effective in accordance with the objective which it seeks \nto attain (judgments of 6 October 2010 , Base and Others, C-389/08, EU:C:2010 :584, paragraphs 24 \nand 25, and of 22 February 2018 , Porras Guisado, C-103/16, EU:C:2018 :99, paragraph 57). \n50 In this regard, it must be noted that one of the underlying objectives of Directive 95/46 is to ensure \neffective and complete protection of the fundamental rights and freedoms of natural persons, and in \nparticular their right to privacy, with respect to the processing of personal data (see, to that effect, \njudgments of 13 May 2014 , Google Spain and Google, C-131/12, EU:C:2014 :317, paragraph 53, and of \n27 September 2017 , Puškár, C-73/16, EU:C:2017 :725, paragraph 38). Recital 10 of Directive 95/46 \nadds that the approximation of the national laws applicable in this area must not result in any \nlessening of the protection which they afford but must, on the contrary, seek to ensure a high level of \nprotection in the European Union (judgments of 6 November 2003 , Lindqvist, C -101/01, \nEU:C:2003 :596, paragraph 95, of 16 December 2008 , Huber, C-524/06, EU:C:2008 :724, paragraph 50, \nand of 24 November 2011 , Asociación Nacional de Establecimientos Financieros de Crédito, C-468/10 \nand C-469/10, EU:C:2011 :777, paragraph 28). \nECLI:EU:C:2019 :629 11 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n51 The fact that a Member State provides in its national legislation that it is possible for a \nconsumer-protection association to comme nce legal proceedings against a person who is allegedly \nresponsible for an infringement of the laws protecting personal data in no way undermines the \nobjectives of that protection and, in fact, contributes to the realisation of those objectives. \n52 Nevertheless, Fashion ID and Facebook Ireland submit that, since Directive 95/46 fully harmonised \nnational provisions on data protection, any legal proceedings not expressly provided for by that \ndirective are precluded. They argue that Articles 22, 23 and 28 of Directive 95/46 provide for legal \nproceedings brought only by data subjects and data protection supervisory authorities. \n53 That argument, however, cannot be accepted. \n54 Directive 95/46 does indeed amount to a harmonisation of national legislation on the protection of \npersonal data that is generally complete (see, to that effect, judgments of 24 November 2011 , \nAsociación Nacional de Establecimientos Financieros de Crédito, C -468/10 and C-469/10, \nEU:C:2011 :777, paragraph 29, and of 7 November 2013 , IPI, C-473/12, EU:C:2013 :715, paragraph 31). \n55 The Court has thus held that",
+    "article_number": "288",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_288"
+  },
+  {
+    "article_text": "Article 7 of that directive sets out an exhaustive and restrictive list of \ncases in which the processing of personal data can be regarded as being lawful and that Member \nStates cannot add new principles relating to the lawfulness of the processing of personal data to that \narticle or impose addi tional requirements that have the effect of amending the scope of one of the six \nprinciples provided for in that article (judgments of 24 November 2011 , Asociación Nacional de \nEstablecimientos Financieros de Crédito, C-468/10 and C-469/10, EU:C:2011 :777, paragraphs 30 \nand 32, and of 19 October 2016 , Breyer, C-582/14, EU:C:2016 :779, paragraph 57). \n56 The Court has, however, also held that Directive 95/46 lays down rules that are relatively general since \nit has to be applied to a large number of very different situations. Those rules have a degree of \nflexibility and, in many instances, leave to the Member States the task of deciding the details or \nchoosing between options, meaning that, in many respects, Member States have a margin of \ndiscretion in implementing that directive (see, to that effect, judgments of 6 November 2003 , \nLindqvist, C-101/01, EU:C:2003 :596, paragraphs 83, 84 and 97, and of 24 November 2011 , Asociación \nNacional de Establecimientos Financieros de Crédito, C-468/10 and C-469/10, EU:C:2011 :777, \nparagraph 35). \n57 This is also the case for Articles 22 to 24 of Directive 95/46, which, as the Advocate General noted in \npoint 42 of his Opinion, are worded in general terms and do not amount to an exhaustive \nharmonisation of the national provisions stipulating the judicial remedies that can be brought against \na person allegedly responsible for an infringement of the laws protecting personal data (see, by \nanalogy, judgment of 26 October 2017 , I, C-195/16, EU:C:2017 :815, paragraphs 57 and 58). \n58 In particular, although",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 22 of that directive requires Member States to provide for the right of \nevery person to a judicial remedy for any breach of the rights guaranteed him by the national law \napplicable to the personal data processing in question, that directive does not, however, contain any \nprovisions specifically governing the conditions under which that remedy may be exercised (see, to that \neffect, judgment of 27 September 2017 , Puškár, C-73/16, EU:C:2017 :725, paragraphs 54 and 55). \n59 In addi tion,",
+    "article_number": "22",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_22"
+  },
+  {
+    "article_text": "Article 24 of Directive 95/46 provides that Member States are to adopt ‘suitable measures’ \nto ensure the full implementation of the provisions of that directive, without defining such measures. It \nseems that a provision making it possible for a consumer-protection association to comme nce legal \nproceedings against a person who is allegedly responsible for an infringement of the laws protecting \npersonal data may constitute a suitable measure, within the meaning of that provision, that \ncontributes, as observed in paragraph 51 above, to the realisation of the objectives of that directive, in \naccordance with the Court’s case-law (see, to that effect, judgment of 6 November 2003 , Lindqvist, \nC-101/01, EU:C:2003 :596, paragraph 97). \nECLI:EU:C:2019 :629 12 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n60 Moreover, contrary to what is claimed by Fashion ID, the fact that a Member State can provide for \nsuch a possibility in its national legislation does not appear to be such as to undermine the \nindependence with which the supervisory authorities must perform the functions entrusted to them \nunder",
+    "article_number": "24",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_24"
+  },
+  {
+    "article_text": "Article 28 of Directive 95/46, since that possibility affects neither those authorities’ freedom to \ntake decisions nor their freedom to act. \n61 In addi tion, although it is true that Directive 95/46 does not appear among the measures listed in \nAnnex I to Directive 2009 /22, the fact nonetheless remains that, under",
+    "article_number": "28",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_28"
+  },
+  {
+    "article_text": "Article 7 of the latter directive, \nthat directive did not provide for an exhaustive harmonisation in that respect. \n62 Last, the fact that Regulation 2016 /679, which repealed and replaced Directive 95/46 and has been \napplicable since 25 May 2018 , expressly authorises, in",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 80(2) thereof, Member States to allow \nconsumer-protection associations to bring or defend legal proceedings against a person who is \nallegedly responsible for an infringement of the laws protecting personal data does not mean that \nMember States could not grant them that right under Directive 95/46, but confirms, rather, that the \ninterpretation of that directive in the present judgment reflects the will of the EU legislature. \n63 In the light of all the findings above, the answer to the first question is that Articles 22 to 24 of \nDirective 95/46 must be interpreted as not precluding national legislation which allows \nconsumer-protection associations to bring or defend legal proceedings against a person allegedly \nresponsible for an infringement of the protection of personal data. \nThe second question \n64 By its second question, the referring court asks, in essence, whether the operator of a website, such as \nFashion ID, that embeds on that website a social plugin causing the browser of a visitor to that website \nto request content from the provider of that plugin and, to that end, to transmit to that provider the \npersonal data of the visitor can be considered to be a controller, within the meaning of",
+    "article_number": "80",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_80"
+  },
+  {
+    "article_text": "Article 2(d) of \nDirective 95/46, despite that operator being unable to influence the processing of the data transmitted \nto that provider as a result. \n65 In this regard, it should be noted that, in accordance with the aim pursued by Directive 95/46, namely \nto ensure a high level of protection of the fundamental rights and freedoms of natural persons, in \nparticular their right to privacy, with respect to the processing of personal data,",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of that \ndirective defines the concept of ‘controller’ broadly as the natural or legal person, public authority, \nagency or any other body which alone or jointly with others determines the purposes and means of \nthe processing of personal data (see, to that effect, judgment of 5 June 2018 , Wirtschaftsakademie \nSchleswig-Holstein, C-210/16, EU:C:2018 :388, paragraphs 26 and 27). \n66 As the Court has held previously, the objective of that provision is to ensure, through a broad \ndefinition of the concept of ‘controller’, effective and complete protection of data subjects (judgments \nof 13 May 2014 , Google Spain and Google, C-131/12, EU:C:2014 :317, paragraph 34, and of 5 June \n2018 , Wirtschaftsakademie Schleswig-Holstein, C-210/16, EU:C:2018 :388, paragraph 28). \n67 Furthermore, since, as",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46 expressly provides, the concept of ‘controller’ \nrelates to the entity which ‘alone or jointly with others’ determines the purposes and means of the \nprocessing of personal data, that concept does not necessarily refer to a single entity and may concern \nseveral actors taking part in that processing, with each of them then being subject to the applicable \ndata-protection provisions (see, to that effect, judgments of 5 June 2018 , Wirtschaftsakademie \nSchleswig-Holstein, C-210/16, EU:C:2018 :388, paragraph 29, and of 10 July 2018 , Jehovan todistajat, \nC-25/17, EU:C:2018 :551, paragraph 65). \nECLI:EU:C:2019 :629 13 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n68 The Court has also held that a natural or legal person who exerts influence over the processing of \npersonal data, for his own purposes, and who participates, as a result, in the determination of the \npurposes and means of that processing, may be regarded as a controller within the meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46 (judgment of 10 July 2018 , Jehovan todistajat, C-25/17, EU:C:2018 :551, \nparagraph 68). \n69 Furthermore, the joint responsibility of several actors for the same processing, under that provision, \ndoes not require each of them to have access to the personal data concerned (see, to that effect, \njudgments of 5 June 2018 , Wirtschaftsakademie Schleswig-Holstein, C-210/16, EU:C:2018 :388, \nparagraph 38, and of 10 July 2018 , Jehovan todistajat, C-25/17, EU:C:2018 :551, paragraph 69). \n70 That said, since the objective of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46 is to ensure, through a broad definition \nof the concept of ‘controller’, the effective and comprehensive protection of the persons concerned, the \nexistence of joint liability does not necessarily imply equal responsibility of the various operators \nengaged in the processing of personal data. On the contrary, those operators may be involved at \ndifferent stages of that processing of personal data and to different degrees, with the result that the \nlevel of liability of each of them must be assessed with regard to all the relevant circumstances of the \nparticular case (see, to that effect, judgment of 10 July 2018 , Jehovan todistajat, C-25/17, \nEU:C:2018 :551, paragraph 66). \n71 In this regard, it should be pointed out, first, that",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(b) of Directive 95/46 defines ‘processing of \npersonal data’ as ‘any operation or set of operations which is performed upon personal data, whether \nor not by automatic means, such as collection, recording, organisation, storage, adaptation or \nalteration, retrieval, consultation, use, disclosure by transmission, dissemination or otherwise making \navailable, alignment or combination, blocking, erasure or destruction’. \n72 It is apparent from that definition that the processing of personal data may consist in one or a number \nof operations, each of which relates to one of the different stages that the processing of personal data \nmay involve. \n73 Second, it follows from the definition of the concept of ‘controller’ in",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46 \nthat, as is noted in paragraph 65 above, where several operators determine jointly the purposes and \nmeans of the processing of personal data, they participate in that processing as controllers. \n74 Accordingly, as the Advocate General noted, in essence, in point 101 of his Opinion, it appears that a \nnatural or legal person may be a controller, within the meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46, \njointly with others only in respect of operations involving the processing of personal data for which it \ndetermines jointly the purposes and means. By contrast, and without prejudice to any civil liability \nprovided for in national law in this respect, that natural or legal person cannot be considered to be a \ncontroller, within the meaning of that provision, in the context of operations that precede or are \nsubsequent in the overall chain of processing for which that person does not determine either the \npurposes or the means. \n75 In this case, subject to the investigations that it is for the referring court to carry out, it is apparent \nfrom the documents before the Court that, by embedding on its website the Facebook ‘Like’ button, \nFashion ID appears to have made it possible for Facebook Ireland to obtain personal data of visitors \nto its website and that such a possibility is triggered as soon as the visitor consults that website, \nregardless of whether or not the visitor is a mem ber of the social network Facebook, has clicked on \nthe Facebook ‘Like’ button or is aware of such an operation. \n76 In view of that information, it should be pointed out that the operations involving the processing of \npersonal data in respect of which Fashion ID is capable of determining, jointly with Facebook Ireland, \nthe purposes and means are, for the purposes of the definition of the concept of ‘processing of personal \ndata’ in",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(b) of Directive 95/46, the collection and disclosure by transmission of the personal \nECLI:EU:C:2019 :629 14 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \ndata of visitors to its website. By contrast, in the light of that information, it seems, at the outset, \nimpossible that Fashion ID determines the purposes and means of subsequent operations involving \nthe processing of personal data carried out by Facebook Ireland after their transmission to the latter, \nmeaning that Fashion ID cannot be considered to be a controller in respect of those operations within \nthe meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d). \n77 With regard to the means used for the purposes of the collection and disclosure by transmission of \ncertain personal data of visitors to its website, it is apparent from paragraph 75 above that Fashion ID \nappears to have embedded on its website the Facebook ‘Like’ button made available to website \noperators by Facebook Ireland while fully aware of the fact that it serves as a tool for the collection \nand disclosure by transmission of the personal data of visitors to that website, regardless of whether \nor not the visitors are mem bers of the social network Facebook. \n78 Moreover, by embedding that social plugin on its website, Fashion ID exerts a decisive influence over \nthe collection and transmission of the personal data of visitors to that website to the provider of that \nplugin, Facebook Ireland, which would not have occurred without that plugin. \n79 In these circumstances, and subject to the investigations that it is for the referring court to carry out in \nthis respect, it must be concluded that Facebook Ireland and Fashion ID determine jointly the means \nat the origin of the operations involving the collection and disclosure by transmission of the personal \ndata of visitors to Fashion ID’s website. \n80 As to the purposes of those operations involving the processing of personal data, it appears that \nFashion ID’s embedding of the Facebook ‘Like’ button on its website allows it to optimise the \npublicity of its goods by making them more visible on the social network Facebook when a visitor to \nits website clicks on that button. The reason why Fashion ID seems to have consented, at least \nimplicitly, to the collection and disclosure by transmission of the personal data of visitors to its \nwebsite by embedding such a plugin on that website is in order to benefit from the comme rcial \nadvantage consisting in increased publicity for its goods; those processing operations are performed in \nthe economic interests of both Fashion ID and Facebook Ireland, for whom the fact that it can use \nthose data for its own comme rcial purposes is the consideration for the benefit to Fashion ID. \n81 In such circumstances, it can be concluded, subject to the investigations that it is for the referring \ncourt to perform, that Fashion ID and Facebook Ireland determine jointly the purposes of the \noperations involving the collection and disclosure by transmission of the personal data at issue in the \nmain proceedings. \n82 Further, as is apparent from the case-law referred to in paragraph 69 above, the fact that the operator \nof a website, such as Fashion ID, does not itself have access to the personal data collected and \ntransmitted to the provider of the social plugin with which it determines jointly the means and \npurposes of the processing of personal data does not preclude it from being a controller within the \nmeaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46. \n83 Moreover, it must be emp hasised that a website, such as that of Fashion ID, is visited both by those \nwho are mem bers of the social network Facebook, and who therefore have an account on that social \nnetwork, and by those who do not have one. In that latter case, the responsibility of the operator of a \nwebsite, such as Fashion ID, for the processing of the personal data of those persons appears to be \neven greater, as the mere consultation of such a website featuring the Facebook ‘Like’ button appears \nto trigger the processing of their personal data by Facebook Ireland (see, to that effect. judgment of \n5 June 2018 , Wirtschaftsakademie Schleswig-Holstein, C-210/16, EU:C:2018 :388, paragraph 41). \n84 Accordingly, it seems that Fashion ID can be considered to be a controller within the meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46, jointly with Facebook Ireland, in respect of the operations involving \nthe collection and disclosure by transmission of the personal data of visitors to its website. \nECLI:EU:C:2019 :629 15 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n85 In the light of the findings above, the answer to the second question is that the operator of a website, \nsuch as Fashion ID, that embeds on that website a social plugin causing the browser of a visitor to that \nwebsite to request content from the provider of that plugin and, to that end, to transmit to that \nprovider the personal data of the visitor can be considered to be a controller, within the meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46. That liability is, however, limited to the operation or set of operations \ninvolving the processing of personal data in respect of which it actually determines the purposes and \nmeans, that is to say, the collection and disclosure by transmission of the data at issue. \nThe third question \n86 In view of the answer given to the second question, there is no need to answer the third question. \nThe fourth question \n87 By its fourth question, the referring court asks, in essence, whether, in a situation such as that at issue \nin the main proceedings, in which the operator of a website embeds on that website a social plugin \ncausing the browser of a visitor to that website to request content from the provider of that plugin \nand, to that end, to transmit to that provider personal data of the visitor, it is appropriate, for the \npurposes of the application of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 7(f) of Directive 95/46, to take into consideration a legitimate \ninterest pursued by that operator or a legitimate interest pursued by that provider. \n88 As a preliminary point, it should be noted that, according to the Commission, this question is \nirrelevant for the resolution of the dispute in the main proceedings, since consent was not obtained \nfrom the data subjects as is required by",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 5(3) of Directive 2002 /58. \n89 In that regard, it should be pointed out that",
+    "article_number": "5",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_5"
+  },
+  {
+    "article_text": "Article 5(3) of Directive 2002 /58 provides that Member \nStates are to ensure that the storing of information, or the gaining of access to information already \nstored, in the terminal equipme nt of a subscriber or user is allowed only on condition that the \nsubscriber or user concerned has given his or her consent, having been provided with clear and \ncomprehensive information, in accordance with Directive 95/46, inter alia, about the purposes of the \nprocessing. \n90 It is for the referring court to investigate whether, in a situation such as that at issue in the main \nproceedings, the provider of a social plugin, such as Facebook Ireland, gains access, as is maintained \nby the Commission, from the operator of the website to information stored in the terminal \nequipme nt, within the meaning of",
+    "article_number": "5",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_5"
+  },
+  {
+    "article_text": "Article 5(3) of Directive 2002 /58, of a visitor to that website. \n91 In such circumstances, and since the referring court seems to have concluded that, in the present case, \nthe data transmitted to Facebook Ireland are personal data, within the meaning of Directive 95/46, \nwhich, moreover, are not necessarily limited to information stored in the terminal equipme nt, which \nit is for that court to confirm, the Commission’s views are insufficient to call into question the \nrelevance of the fourth question referred for the resolution of the dispute in the main proceedings, \nwhich concerns the potentially lawful processing of the data at issue in the main proceedings, as was \npointed out by the Advocate General in point 115 of his Opinion. \n92 Consequently, it is necessary to examine what legitimate interest must be taken into account for the \npurposes of the application of",
+    "article_number": "5",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_5"
+  },
+  {
+    "article_text": "Article 7(f) of that directive to the processing of those data. \n93 In this regard, it should be noted at the outset that, according to the provisions of Chapter II of \nDirective 95/46, headed ‘General rules on the lawfulness of the processing of personal data’, subject to \nthe derogations permitted under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 13 of that directive, all processing of personal data must \ncomply, inter alia, with one of the criteria for making data processing legitimate listed in",
+    "article_number": "13",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_13"
+  },
+  {
+    "article_text": "Article 7 of \nECLI:EU:C:2019 :629 16 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \nthat directive (see, to that effect, judgments of 13 May 2014 , Google Spain and Google, C-131/12, \nEU:C:2014 :317, paragraph 71, and of 1 October 2015 , Bara and Others, C-201/14, EU:C:2015 :638, \nparagraph 30). \n94 Under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 7(f) of Directive 95/46, the interpretation of which is sought by the referring court, \npersonal data may be processed if processing is necessary for the purposes of the legitimate interests \npursued by the controller or by the third party or parties to whom the data are disclosed, except \nwhere such interests are overridd en by the interests or fundamental rights and freedoms of the data \nsubject which require protection under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 7(f) of that directive thus lays down three cumulative conditions for the processing of personal \ndata to be lawful, namely, first, the pursuit of a legitimate interest by the data controller or by the third \nparty or parties to whom the data are disclosed; second, the need to process personal data for the \npurposes of the legitimate interests pursued; and third, the condition that the fundamental rights and \nfreedoms of the data subject whose data require protection do not take precedence (judgment of \n4 May 2017 , Rīgas satiksme, C-13/16, EU:C:2017 :336, paragraph 28). \n96 Given that, in the light of the answer to the second question, it seems that, in a situation such as that \nat issue in the main proceedings, the operator of a website that embeds on that website a social plugin \ncausing the browser of a visitor to that website to request content from the provider of that plugin and, \nto that end, to transmit to that provider the personal data of the visitor can be considered to be a \ncontroller responsible, jointly with that provider, for operations involving the processing of the \npersonal data of visitors to its website in the form of collection and disclosure by transmission, it is \nnecessary that each of those controllers should pursue a legitimate interest, within the meaning of",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 7(f) of Directive 95/46, through those processing operations in order for those operations to be \njustified in respect of each of them. \n97 In the light of the findings above, the answer to the fourth question is that, in a situation such as that \nat issue in the main proceedings, in which the operator of a website embeds on that website a social \nplugin causing the browser of a visitor to that website to request content from the provider of that \nplugin and, to that end, to transmit to that provider personal data of the visitor, it is necessary that \nthat operator and that provider each pursue a legitimate interest, within the meaning of",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 7(f) of \nDirective 95/46, through those processing operations in order for those operations to be justified in \nrespect of each of them. \nThe fifth and sixth questions \n98 By its fifth and sixth questions, which it is appropriate to examine together, the referring court wishes \nto know, in essence, first, whether",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 7(a) of Directive 95/46 must be interpreted \nas meaning that, in a situation such as that at issue in the main proceedings, in which the operator of a \nwebsite embeds on that website a social plugin causing the browser of a visitor to that website to \nrequest content from the provider of that plugin and, to that end, to transmit to that provider \npersonal data of the visitor, the consent referred to in those provisions must be obtained by that \noperator or by that provider and, second, whether",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of that directive must be interpreted as \nmeaning that, in such a situation, the duty to inform provided for in that provision is incumbent on \nthat operator. \n99 As is apparent from the answer to the second question, the operator of a website that embeds on that \nwebsite a social plugin causing the browser of a visitor to that website to request content from the \nprovider of that plugin and, to that end, to transmit to that provider personal data of the visitor can \nbe considered to be a controller, within the meaning of",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 2(d) of Directive 95/46, despite that \nliability being limited to the operation or set of operations involving the processing of personal data in \nrespect of which it actually determines the purposes and means. \nECLI:EU:C:2019 :629 17 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \n100 It thus appears that the duties that may be incumbent on that controller under Directive 95/46, such as \nthe duty to obtain the consent of the data subject under",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 7(a) of that directive \nand the duty to inform under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 thereof, must relate to the operation or set of operations \ninvolving the processing of personal data in respect of which it actually determines the purposes and \nmeans. \n101 In the present case, while the operator of a website that embeds on that website a social plugin causing \nthe browser of a visitor to that website to request content from the provider of that plugin and, to that \nend, to transmit to that provider the personal data of the visitor can be considered to be a controller, \njointly with that provider, in respect of operations involving the collection and disclosure by \ntransmission of the personal data of that visitor, its duty to obtain the consent from the data subject \nunder",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 7(a) of Directive 95/46 and its duty to inform under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of that \ndirective relate only to those operations. By contrast, those duties do not cover operations involving \nthe processing of personal data at other stages occurring before or after those operations which \ninvolve, as the case may be, the processing of personal data at issue. \n102 With regard to the consent referred to in",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 7(a) of Directive 95/46, it appears \nthat such consent must be given prior to the collection and disclosure by transmission of the data \nsubject’s data. In such circumstances, it is for the operator of the website, rather than for the provider \nof the social plugin, to obtain that consent, since it is the fact that the visitor consults that website that \ntriggers the processing of the personal data. As the Advocate General noted in point 132 of his \nOpinion, it would not be in line with efficient and timely protection of the data subject’s rights if the \nconsent were given only to the joint controller that is involved later, namely the provider of that \nplugin. However, the consent that must be given to the operator relates only to the operation or set \nof operations involving the processing of personal data in respect of which the operator actually \ndetermines the purposes and means. \n103 The same applies in regard to the duty to inform under",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of Directive 95/46. \n104 In that regard, it follows from the wording of that provision that the controller or his representative \nmust provide, as a minimum, the information referred to in that provision to the subject whose data \nare being collected. It thus appears that that information must be given by the controller imme diately, \nthat is to say, when the data are collected (see, to that effect, judgments of 7 May 2009 , Rijkeboer, \nC-553/07, EU:C:2009 :293, paragraph 68, and of 7 November 2013 , IPI, C-473/12, EU:C:2013 :715, \nparagraph 23). \n105 It follows that, in a situation such as that at issue in the main proceedings, the duty to inform under",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 10 of Directive 95/46 is incumbent also on the operator of the website, but the information \nthat the latter must provide to the data subject need relate only to the operation or set of operations \ninvolving the processing of personal data in respect of which that operator actually determines the \npurposes and means. \n106 In the light of the findings above, the answer to the fifth and sixth questions is that",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 7(a) of Directive 95/46 must be interpreted as meaning that, in a situation such as that at issue \nin the main proceedings, in which the operator of a website embeds on that website a social plugin \ncausing the browser of a visitor to that website to request content from the provider of that plugin \nand, to that end, to transmit to that provider personal data of the visitor, the consent referred to in \nthose provisions must be obtained by that operator only with regard to the operation or set of \noperations involving the processing of personal data in respect of which that operator determines the \npurposes and means. In addi tion,",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 10 of that directive must be interpreted as meaning that, in \nsuch a situation, the duty to inform laid down in that provision is incumbent also on that operator, \nbut the information that the latter must provide to the data subject need relate only to the operation \nor set of operations involving the processing of personal data in respect of which that operator \nactually determines the purposes and means. \nECLI:EU:C:2019 :629 18 \nJUDGMENT OF 29. 7. 2019 — CASE C-40/17  \nFASHION ID  \nCosts \n107 Since these proceedings are, for the parties to the main proceedings, a step in the action pending \nbefore the national court, the decision on costs is a matter for that court. Costs incurred in \nsubmitting observations to the Court, other than the costs of those parties, are not recoverable. \nOn those grounds, the Court (Second Chamber) hereby rules: \n1. Articles 2 2 to 2 4 of Directive 9 5 / 4 6 / E C of the European Parliament and of the Council of \n2 4 October 1 9 9 5 on the protection of individuals with regard to the processing of personal \ndata and on the free movement of suc h data must be interpreted as not precluding national \nlegislation whic h allows consumer-protection associations to bring or defend legal \nproceedings agai nst a person allegedly responsible for an infringement of the protection of \npersonal data. \n2. T he operator of a website, suc h as Fashion ID GmbH & Co. KG, that embeds on that website \na social plugin causing the browser of a visitor to that website to request content from the \nprovider of that plugin and, to that end, to transmit to that provider personal data of the \nvisitor can be considered to be a controller, within the meaning of",
+    "article_number": "10",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_10"
+  },
+  {
+    "article_text": "Article 2(d) of Directive \n9 5 / 4 6 . T hat liability is, however, limited to the operation or set of operations involving the \nprocessing of personal data in respect of whic h it actually dete rmines the purposes and \nmeans, that is to say, the collection and disclosure by transmission of the data at issue. \n3. In a situation suc h as that at issue in the main proceedings, in whic h the operator of a \nwebsite embeds on that website a social plugin causing the browser of a visitor to that \nwebsite to request content from the provider of that plugin and, to that end, to transmit to \nthat provider personal data of the visitor, it is necessary that that operator and that provider \neac h pursue a legitimate interest, within the meaning of",
+    "article_number": "2",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_2"
+  },
+  {
+    "article_text": "Article 7(f) of Directive 9 5 / 4 6 , \nth rough those processing operations in order for those operations to be justified in respect \nof eac h of them. \n4.",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 7(a) of Directive 9 5 / 4 6 must be interpreted as meaning that, in a \nsituation suc h as that at issue in the main proceedings, in whic h the operator of a website \nembeds on that website a social plugin causing the browser of a visitor to that website to \nrequest content from the provider of that plugin and, to that end, to transmit to that \nprovider personal data of the visitor, the consent refer red to in those provisions must be \nobtained by that operator only with regard to the operation or set of operations involving \nthe processing of personal data in respect of whic h that operator dete rmines the purposes and \nmeans. In addition,",
+    "article_number": "7",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_7"
+  },
+  {
+    "article_text": "Article 1 0 of that directive must be interpreted as meaning that, in suc h a \nsituation, the duty to inform laid down in that provision is incumbent also on that operator, \nbut the information that the latter must provide to the data subject need relate only to the \noperation or set of operations involving the processing of personal data in respect of whic h \nthat operator actually dete rmines the purposes and means. \n[Signatures] \nECLI:EU:C:2019 :629 19",
+    "article_number": "1",
+    "document_type": "Directive",
+    "title": "JUDGMENT OF THE COURT (Second Chamber)",
+    "year": "Unknown",
+    "domain": "Data Protection",
+    "chunk_id": "JUDGMENT OF THE COURT (Second _art_1"
+  }
+]

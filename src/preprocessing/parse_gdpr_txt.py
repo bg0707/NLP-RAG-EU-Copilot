@@ -84,7 +84,7 @@ def parse_gdpr_text(txt_path: str):
                 "parent_article": f"Article {article_num} GDPR",
                 "article_title": "",
                 "text": clean_text(para_text),
-                "full_reference": f"GDPR – {article_ref}"
+                "full_reference": f"GDPR - {article_ref}"
             })
 
     print(f"Parsed {len(chunks)} GDPR chunks")

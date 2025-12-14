@@ -17,30 +17,33 @@ def get_embedding_model():
     return _model
 
 
-def load_chunks(path="data/processed/chunks.jsonl"):
+def load_chunks(path):
     texts = []
     metadatas = []
     ids = []
 
     with open(path, "r", encoding="utf-8") as f:
-        for line in f:
-            obj = json.loads(line)
+        data = json.load(f) 
 
-            # FORCE UNIQUE IDS
-            unique_id = f'{obj["chunk_id"]}_{uuid.uuid4().hex}'
+    if not isinstance(data, list):
+        raise ValueError("Expected a JSON array of chunk objects")
 
-            ids.append(unique_id)
-            texts.append(obj["text"])
+    for obj in data:
+        unique_id = f'{obj["chunk_id"]}_{uuid.uuid4().hex}'
 
-            metadata = {k: obj[k] for k in obj if k != "text"}
-            metadatas.append(metadata)
+        ids.append(unique_id)
+        texts.append(obj["article_text"])
+
+        metadata = {k: obj[k] for k in obj if k != "article_text"}
+        metadatas.append(metadata)
 
     return texts, metadatas, ids
 
 
+
 def embed_chunks(
     model_name=_MODEL_NAME,
-    chunk_path="data/processed/all_chunks.jsonl"
+    chunk_path="data/processed/all_chunks_combined.json"
 ):
     print("Loading embedding model:", model_name)
     model = SentenceTransformer(model_name)

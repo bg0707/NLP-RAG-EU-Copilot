@@ -10,3 +10,4 @@ litellm
 streamlit
 fastapi
 uvicorn
+PyPDF2

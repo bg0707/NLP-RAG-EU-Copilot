@@ -1,0 +1,814 @@
+*
+EN
+ReportsofCases
+*
+ECLI:EU:C:2014 :238 1JUDGMENT O F THE COURT (G rand Ch amber)
+8 April 2014  
+Languages of the case: English and German.(Electronic communications — Directive 2006 /24/EC — Publicly available electronic communications 
+services or public communications networks services — Retention o f data generated or processed in 
+connection w ith th e provision o f such services — Validity — Articles 7, 8 a nd 11 o f the Ch arter of 
+Fundamental Rights of the European Union)
+In Joined Cases C-293/12 a nd C-594/12,
+REQUESTS for a p reliminary ruling under Article 267 T FEU from th e High Court (Ireland) and th e 
+Verfassungsgerichtshof (Austria), m ade by d ecisions of 27 January and 28 November 2012 , 
+respectively, received at the Court on 11 June and 19 December 2012 , in the proceedings
+Digital Rights Ireland Ltd (C-293/12)
+v
+Minister for Comm unications, Marine and Na tural Resour ces,
+Minister for Justice, Equality and Law R eform,
+Comm issioner of the Garda Síoc hána,
+Ireland,
+T he Attorney General,
+intervener:
+Irish Human Rights Comm ission,
+and
+Kärntner Landesregierung (C-594/12),
+Mic hael Seitlinger,
+Ch ristof Tsc hohl and others,
+2 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+THE COURT (G rand Ch amber),
+composed of V. Skouris, President, K. Lenaerts, Vice-President, A . Tizzano, R. Silva de Lapuerta, 
+T. von D anwitz (Rapporteur), E. Juhász, A . Borg Barthet, C. G. Fernlund and J.L. da C ruz Vilaça, 
+Presidents of Ch ambers, A. Rosas, G. Arestis, J.-C. Bonichot, A. Arabadjiev, C. Toader and C. Vajda, 
+Judges,
+Advocate General: P. Cruz Villalón,
+Registrar: K. Malacek, Administrator,
+having regard t o the written procedure and further to the hearing on 9 July 2013 ,
+after considering the observations submitted on b ehalf of:
+— Digital Rights Ireland Ltd, by F. Callanan, Senior Counsel, and F. Crehan, Barrister-at-Law, 
+instructed by S. McGarr, Solicitor,
+— Mr Seitlinger, by G. Otto, Rechtsanwalt,
+— Mr Tschohl and Others, by E. Scheucher, Rechtsanwalt,
+— the Irish Human Rights Commission, by P. Dillon M alone, Barrister-at-Law, instructed by S. Lucey, 
+Solicitor,
+— Ireland, by E. Creedon a nd D. McGuinness, acting as Agents, assisted by E. Regan, Senior Counsel, 
+and D. Fennelly, Barrister-at-Law,
+— the Au strian Government, by G. Hesse and G. Kunnert, acting as Agents,
+— the Spanish Government, by N. Díaz Abad, acting as Agent,
+— the French Government, by G. de Bergues and D. Colas and by B. Beaupère-Manokha, acting as 
+Agents,
+— the Italian Government, by G. Palmieri, acting as Agent, assisted by A. De Stefano, avvocato dello 
+Stato,
+— the Polish Government, by B. Majczyna and M . Szpunar, acting as Agents,
+— the Portuguese Government, by L. Inez Fernandes and C. Vieira G uerra, acting as Agents,
+— the United Kingdom G overnment, by L. Christie, acting as Agent, assisted by S. Lee, Barrister,
+— the European Parliament, by U. Rösslein and A. Caiola and by K. Zejdová, acting as Agents,
+— the Council of the European Union, by J. Monteiro and E. Sitbon a nd by I. Šulce, acting as Agents,
+— the European Commission, by D. Maidani, B. Martenczuk and M . Wilderspin, acting as Agents,
+after hearing the Opinion o f the Advocate General at the sitting on 12 December 2013 ,
+gives the following
+ECLI:EU:C:2014 :238 3JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+Judgment
+1 These requests for a p reliminary ruling concern th e validity of Directive 2006 /24/EC of the European 
+Parliament and of the Council of 15 March 2006 on th e retention o f data generated or processed in 
+connection w ith th e provision o f publicly available electronic communications services or of public 
+communications networks and amending Directive 2002 /58/EC (OJ 2006 L 105, p. 54).
+2 The request made by the High Court (Case C-293/12) concerns proceedings between (i) Digital Rights 
+Ireland Ltd. (‘Digital Rights’) and (ii) the Minister for Communications, Marine and Natural Resources, 
+the M inister for Justice, Equality and Law Reform, the Commissioner of the Garda S íochána, Ireland 
+and th e Attorney General, regarding th e legality of national legislative a nd ad ministrative me asures 
+concerning the retention o f data relating to electronic communications.
+3 The request made by th e Ve rfassungsgerichtshof (Constitutional Court) (Case C-594/12) concerns 
+constitutional actions brought before that court by the Kärntner Landesregierung (G overnment of the 
+Province of Carinthia) and by M r Seitlinger, Mr Tschohl and 11 128 o ther applicants regarding th e 
+compatibility with th e Federal Constitutional Law (Bundes-Verfassungsgesetz) of the law transposing 
+Directive 2006 /24 into Au strian national law.
+Legal context
+Directive 95/46/EC
+4 The object of Directive 95 /46/EC of the European Parliament and of the Council of 24 October 1995 
+on th e protection o f individuals with r egard t o th e processing of pe rsonal da ta and on th e free 
+moveme nt of such da ta (OJ 1995 L 281, p. 31), according to Article 1(1) thereof, is to protect the 
+fundamental rights and freedoms of natural persons, and in particular th eir ri ght to privacy with 
+regard t o the processing of personal data.
+5 As regards the security of processing such da ta, Article 17(1) of that dir ective p rovides:
+‘Member States shall p rovide th at th e controller m ust implement appropriate technical and 
+organi[s]ational me asures to protect pe rsonal da ta against accidental or unlawful destruction o r 
+accidental loss, alteration, unauthorised di sclosure or access, in particular w here th e processing 
+involves the transmission o f data over a n etwork, and against all other unlawful forms of processing.
+Having regard t o the state of the art and the cost of their implementation, such me asures shall ensure 
+a level of security appropriate to the risks represented by the processing and the nature of the da ta to 
+be protected.’
+Directive 2002 /58/EC
+6 The aim o f Directive 2002 /58/EC of the European Parliament and of the Council of 12 July 2002 
+concerning th e processing of pe rsonal da ta and th e protection o f privacy in th e electronic 
+communications sector (Directive on p rivacy and electronic communications), as amended by Directive 
+2009 /136/EC of the European Parliament and of the Council of 25 November 2009 ( OJ 2009 L 337, 
+p. 11, ‘Directive 2002 /58), according to Article 1(1) thereof, is to harmonise th e provisions of the 
+Member States required to ensure an equivalent level of protection o f fundamental rights and 
+freedoms, and in particular th e right to privacy and to confidentiality, with respect to th e processing 
+of personal data in th e electronic communication s ector and to ensure th e free m oveme nt of such
+4 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+ data and of electronic communication e quipme nt and services in th e European Union. According to 
+Article 1(2), the provisions of that dir ective p articularise and complement Directive 95 /46 f or the 
+purposes me ntioned in Article 1(1).
+7 As regards the security of data processing, Article 4 of Directive 2002 /58 p rovides:
+‘1.The provider of a p ublicly available electronic communications service m ust take a ppropriate 
+technical and organisational me asures to safeguard s ecurity of its services, if necessary in conjunction 
+with th e provider of the public communications network with respect to network security. Having 
+regard t o the state of the art and the cost of their implementation, these me asures shall ensure a l evel 
+of security appropriate to the risk presented.
+1a. Without prejudice to Directive 95 /46/EC, th e me asures referred to in paragraph 1 shall at least:
+— ensure th at pe rsonal da ta can be accessed on ly by authorised pe rsonnel for legally authorised 
+purposes,
+— protect personal data stored or transmitted against accidental or unlawful destruction, accidental 
+loss or alteration, and unauthorised or unlawful storage, processing, access or disclosure, and,
+— ensure the implementation o f a s ecurity policy with respect to the processing of personal data,
+Relevant national authorities shall be able to audit the me asures taken by providers of publicly available 
+electronic communication s ervices and to issue recomme ndations about best practices concerning the 
+level of security which those me asures should achieve.
+2. In case of a p articular ri sk of a b reach of the security of the network, th e provider of a p ublicly 
+available electronic communications service must inform th e subscribers concerning such risk and, 
+where th e risk lies outside th e scope o f the me asures to be taken by th e service provider, of any 
+possible remedies, including an indication o f the likely costs involved.’
+8 As regards the confidentiality of the communications and of the traffic data, Article 5(1) and (3) of that 
+directive p rovide:
+‘1.Member States shall ensure the confidentiality of communications and th e related traffic da ta by 
+means of a p ublic communications network and publicly available electronic communications services, 
+through national legislation. In particular, they shall prohibit listening, tapping, storage or other kinds 
+of interception o r surveillance of communications and th e related traffic da ta by pe rsons other than 
+users, without th e consent of the users concerned, except when legally authorised to do so in 
+accordance with A rticle 15(1). This paragraph shall no t prevent technical storage which is necessary 
+for the conveyance of a c ommunication w ithout prejudice to the principle of confidentiality.
+…
+3. Member States shall ensure that the storing of information, or the gaining of access to information 
+already stored, in the terminal equipme nt of a s ubscriber or user is on ly allowed on c ondition th at the 
+subscriber or user concerned has given his or her consent, having been provided with c lear a nd 
+comprehensive information, in accordance with D irective 95 /46/EC, inter alia, about the purposes of 
+the processing. This shall no t prevent any technical storage or access for the sole purpose of carrying 
+out the transmission o f a c ommunication o ver an electronic communications network, or as strictly 
+necessary in order for th e provider of an information s ociety service explicitly requested by th e 
+subscriber or user to provide the service.’
+ECLI:EU:C:2014 :238 5JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+9 Article 6(1) of Directive 2002 /58 states:
+‘Traffic da ta relating to subscribers and users processed and stored by th e provider of a p ublic 
+communications network or publicly available electronic communications service must be erased or 
+made anonymous w hen it is no l onger needed for th e purpose of th e transmission o f a 
+communication w ithout prejudice to paragraphs 2, 3 a nd 5 of this Article and Article 15(1).’
+10 Article 15 o f Directive 2002 /58 states in paragraph 1:
+‘Member States may ad opt legislative me asures to restrict the scope o f the rights and obligations 
+provided for in Article 5, Article 6, Article 8(1), (2), (3) and (4), and Article 9 of this Directive w hen 
+such restriction c onstitutes a n ecessary, appropriate and proportionate me asure within a d emocratic 
+society to safeguard n ational security (i.e. State security), defence, public security, and th e prevention, 
+investigation, detection a nd prosecution o f criminal offences or of unauthorised use of the electronic 
+communication s ystem, as referred to in Article 13(1) of Directive 95 /46/EC. To th is end, Member 
+States may, inter alia, adopt legislative me asures providing for the retention o f da ta for a l imited 
+period justified on th e grounds laid d own in th is paragraph. A ll th e me asures referred to in th is 
+paragraph shall be in accordance with th e general principles of Community law, including th ose 
+referred to in Article 6(1) and (2) of the Treaty on E uropean Union.’
+Directive 2006 /24
+11 After having launched a c onsultation w ith r epresentatives of law e nforcement authorities, th e 
+electronic communications industry and da ta protection e xperts, on 21 September 2005 th e 
+Commission p resented an impact assessment of policy options in relation t o th e rules on th e 
+retention o f traffic da ta (‘the impact assessment’). That assessment served as the basis for the dra wing 
+up of the proposal for a dir ective o f the European Parliament and of the Council on th e retention o f 
+data processed in connection w ith th e provision o f public electronic communication s ervices and 
+amending Directive 2002 /58/EC (COM(2005 ) 438 f inal, ‘the proposal for a dir ective’), also presented 
+on 21 September 2005 , which led to the adoption o f Directive 2006 /24 on th e basis of Article 95 E C.
+12 Recital 4 in the preamble to Directive 2006 /24 states:
+‘Article 15(1) of Directive 2002 /58/EC sets out the conditions under which M ember States may restrict 
+the scope o f the rights and obligations provided for in Article 5, Article 6, Article 8(1), (2), (3) and (4), 
+and Article 9 of that Directive. Any such restrictions must be necessary, appropriate and proportionate 
+within a d emocratic society for specific public order purposes, i.e. to safeguard n ational security (i.e. 
+State security), defence, public security or the prevention, investigation, detection a nd prosecution o f 
+criminal offences or of unauthorised use of the electronic communications systems.’
+13 According to th e first sentence of recital 5 in th e preamble to Directive 2006 /24, ‘[s]everal Member 
+States have ad opted legislation p roviding for th e retention o f da ta by service providers for th e 
+prevention, investigation, detection, and prosecution o f criminal offences’.
+14 Recitals 7 to 11 in the preamble to Directive 2006 /24 read as follows:
+‘(7)The Conclusions of the Justice and Home A ffairs Council of 19 December 2002 u nderline that, 
+because of the significant growth in th e possibilities afforded by electronic communications, data 
+relating to th e use of electronic communications ar e particularly important and th erefore a 
+valuable tool in th e prevention, investigation, detection a nd prosecution o f criminal offences, in 
+particular organised crime.
+6 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+(8) The Declaration on C ombating Terrorism ad opted by the European Council on 25 March 2004 
+instructed th e C ouncil to examine me asures for establishing rules on th e retention o f 
+communications traffic data by service providers.
+(9) Under A rticle 8 of th e European C onvention f or th e Protection o f H uman R ights and 
+Fundamental Freedoms (ECHR) [signed in Rome on 4 November 1950 ], eve ryone has the right to 
+respect for his private life and his correspondence. Public authorities m ay interfere with th e 
+exercise of that right on ly in accordance with th e law and where necessary in a d emocratic 
+society, inter alia, in th e interests of national security or public safety, for th e prevention o f 
+disorder or crime, or for the protection o f the rights and freedoms of others. Because retention o f 
+data has proved to be such a n ecessary and effective investigative tool for law enforcement in 
+several Member States, and in particular concerning serious matters such as organised crime a nd 
+terrorism, it is necessary to ensure th at retained da ta ar e m ade available to law enforcement 
+authorities for a c ertain pe riod, subject to the conditions provided for in this Directive. …
+(10) On 13 July 2005 , the Council reaffirmed in its declaration c ondemning the terrorist attacks on 
+London th e need to ad opt common me asures on th e retention o f telecommunications da ta as 
+soon a s possible.
+(11) Given the importance of traffic and location da ta for the investigation, detection, and prosecution 
+of criminal offences, as demonstrated by research and the practical experience of several Member 
+States, there is a n eed to ensure at European level that data that are generated or processed, in 
+the course of the supply of communications services, by providers of publicly available electronic 
+communications services or of a p ublic communications network ar e retained for a c ertain 
+period, subject to the conditions provided for in this Directive.’
+15 Recitals 16, 21 a nd 22 in the preamble to Directive 2006 /24 state:
+‘(16)The obligations incumbent on s ervice providers concerning me asures to ensure da ta quality, 
+which derive from A rticle 6 of Directive 95 /46/EC, a nd th eir obligations concerning me asures 
+to ensure confidentiality and security of processing of da ta, which derive from A rticles 16 
+and 17 o f that Directive, apply in full to da ta being retained w ithin th e me aning of this 
+Directive.
+(21) Since the objectives of this Directive, namely to harmonise the obligations on p roviders to retain 
+certain da ta and to ensure th at those da ta are available for the purpose of the investigation, 
+detection a nd prosecution o f serious crime, as defined by each M ember State in its national law, 
+cannot be sufficiently achieved by the M ember States and can th erefore, by reason o f the scale 
+and effects of this Directive, be better achieved at Community level, the Community may ad opt 
+measures, in accordance with th e principle of subsidiari ty as set out in Article 5 of the Treaty. 
+In accordance with th e principle of proportionality, as set out in th at Article, this Directive d oes 
+not go beyond what is necessary in order to achieve th ose objectives.
+(22) This Directive r espects th e fundamental rights and observes th e principles recognised, in 
+particular, by th e Ch arter of Fundamental Rights of the European U nion. In particular, this 
+Directive, together with D irective 2002 /58/EC, s eeks to ensure full compliance with c itizens’ 
+fundamental rights to respect for private life and communications and to the protection o f their 
+personal data, as enshrined in Articles 7 and 8 of the Ch arter.’
+ECLI:EU:C:2014 :238 7JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+16 Directive 2006 /24 l ays down th e obligation on th e providers of publicly available electronic 
+communications services or of public communications networks to retain certain da ta which ar e 
+generated or processed by them. In that context, Articles 1 to 9, 11 a nd 13 o f the dir ective state:
+‘Article 1
+Subject matter and scope
+1. This Directive ai ms to harmonise M ember States’ provisions concerning th e obligations of the 
+providers of publicly available electronic communications services or of public communications 
+networks w ith respect to th e retention o f certain da ta which ar e generated or processed by them, in 
+order to ensure th at th e da ta ar e available for th e purpose of th e investigation, detection a nd 
+prosecution o f serious crime, as defined by each M ember State in its national law.
+2. This Directive shall apply to traffic and location da ta on b oth legal entities and natural persons and 
+to th e related da ta necessary to id entify th e subscriber or registered user. It shall no t apply to th e 
+content of electronic c ommunications, including information c onsulted u sing a n e lectronic 
+communications network.
+Article 2
+Definitions
+1. For the purpose of this Directive, the definitions in Directive 95 /46/EC, in Directive 2002 /21/EC of 
+the European Parliament and of the Council of 7 March 2002 on a c ommon r egulatory framework for 
+electronic communications networks a nd services (Framework D irective) … , and in D irective 
+2002 /58/EC shall apply.
+2. For the purpose of this Directive:
+(a) “data” me ans traffic da ta and location da ta and th e related da ta necessary to id entify th e 
+subscriber or user;
+(b) “user” me ans any legal entity o r n atural pe rson u sing a p ublicly available electronic 
+communications service, for private or business purposes, without necessarily having subscribed 
+to that service;
+(c) “telephone service” me ans calls (including voice, voicemail and conference and da ta calls), 
+supplementary services (including call forwarding and c all transfer) and me ssaging and 
+multi-media s ervices (including short me ssage services, enhanced me dia s ervices and multi-media 
+services);
+(d) “user ID” me ans a u nique identifier allocated to pe rsons when th ey subscribe to or register with 
+an Internet access service or Internet communications service;
+(e) “cell ID” me ans the identity of the cell from w hich a m obile telephony call originated or in which 
+it terminated;
+(f) “unsuccessful call attemp t” me ans a c ommunication w here a t elephone call has been successfully 
+connected but not answered or there has been a n etwork management intervention.
+8 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+Article 3
+Obligation to retain da ta
+1. By way of derogation from A rticles 5, 6 a nd 9 of Directive 2002 /58/EC, M ember States shall ad opt 
+measures to ensure that the data specified in Article 5 of this Directive ar e retained in accordance with 
+the provisions thereof, to the extent that those data are generated or processed by providers of publicly 
+available electronic communications services or of a p ublic communications network within th eir 
+jurisdiction in the process of supplying the communications services concerned.
+2. The obligation t o retain da ta provided for in paragraph 1 shall include the retention o f the da ta 
+specified in A rticle 5 relating to unsuccessful call attemp ts where th ose da ta ar e generated or 
+processed, and stored (as regards telephony da ta) or logged (as regards Internet data), by providers of 
+publicly available electronic communications services or of a p ublic communications network within 
+the jurisdiction o f the M ember State concerned in th e process o f supplying th e communication 
+services concerned. This Directive shall no t require data relating to unconnected calls to be retained.
+Article 4
+Access to da ta
+Member States shall ad opt me asures to ensure that data retained in accordance with th is Directive ar e 
+provided on ly to th e compe tent national authorities in specific cases and in accordance with n ational 
+law. The procedures to be followed and th e conditions to be fulfilled in order to gain access to 
+retained da ta in accordance with n ecessity and proportionality requirements shall be defined by each 
+Member State in its national law, subject to th e relevant provisions of EU law or public international 
+law, and in particular th e ECHR as interpreted by the European Court of Human Rights.
+Article 5
+Categories of data to be retained
+1. Member States shall ensure that the following categories of data are retained under this Directive:
+(a) data necessary to trace and identify the source of a c ommunication:
+(1) concerning fixed network telephony and mobile telephony:
+(i) the calling telephone number;
+(ii) the name a nd addr ess of the subscriber or registered user;
+(2) concerning Internet access, Internet e-mail and Internet telephony:
+(i) the user ID(s) allocated;
+(ii) the user ID and telephone number allocated to any communication e ntering the public 
+telephone network;
+(iii) the name a nd addr ess of the subscriber or registered user to whom an Internet Protocol 
+(IP) addr ess, user ID o r telephone n umber w as allocated a t th e time o f th e 
+communication;
+ECLI:EU:C:2014 :238 9JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+(b) data necessary to identify the destination o f a c ommunication:
+(1) concerning fixed network telephony and mobile telephony:
+(i) the number(s) dia lled (the telephone number(s) called), and, in cases involving 
+supplementary services such as call forwarding or call transfer, the number or numbers 
+to which the call is routed;
+(ii) the name(s) and addr ess(es) of the subscriber(s) or registered user(s);
+(2) concerning Internet e-mail and Internet telephony:
+(i) the user ID or telephone number of the intended recipient(s) of an Internet telephony 
+call;
+(ii) the name(s) and addr ess(es) of the subscriber(s) or registered user(s) and user ID of the 
+intended recipient of the communication;
+(c) data necessary to identify the date, time a nd duration o f a c ommunication:
+(1) concerning fixed network telephony and mobile telephony, the date and time o f the start and 
+end of the communication;
+(2) concerning Internet access, Internet e-mail and Internet telephony:
+(i) the da te and time o f the log-in and log-off of the Internet access service, based on a 
+certain time z one, together with th e IP addr ess, whether dynamic or static, allocated by 
+the Internet access s ervice provider to a c ommunication, and th e user ID o f th e 
+subscriber or registered user;
+(ii) the da te and time o f the log-in and log-off of the Internet e-mail service or Internet 
+telephony service, based on a c ertain time z one;
+(d) data necessary to identify the type o f communication:
+(1) concerning fixed network telephony and mobile telephony: the telephone service used;
+(2) concerning Internet e-mail and Internet telephony: the Internet service used;
+(e) data necessary to id entify users’ communication e quipme nt or what purports to be th eir 
+equipme nt:
+(1) concerning fixed network telephony, the calling and called telephone numbers;
+(2) concerning mobile telephony:
+(i) the calling and called telephone numbers;
+(ii) the International Mobile Su bscriber Identity (IMSI) of the calling party;
+(iii) the International Mobile Equipme nt Identity (IMEI) of the calling party;
+(iv) the IMSI of the called party;
+10 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+(v) the IMEI of the called party;
+(vi) in the case of pre-paid a nonymous services, the da te and time o f the initial activation o f 
+the service and the location label (Cell ID) from w hich the service was activated;
+3) concerning Internet access, Internet e-mail and Internet telephony:
+(i) the calling telephone number for dia l-up access;
+(ii) the di gital subscriber line (DSL) or other end p oint of th e originator of th e 
+communication;
+(f) data necessary to identify the location o f mobile communication e quipme nt:
+(1) the location label (Cell ID) at the start of the communication;
+(2) data identifying the geographic location o f cells by reference to their location labels (Cell ID) 
+during the period for which communications data are retained.
+2. No da ta revealing the content of the communication m ay be retained pursuant to this Directive.
+Article 6
+Periods of retention
+Member States shall ensure that the categories of data specified in Article 5 are retained for periods of 
+not less th an six months and no t more than two years from th e date of the communication.
+Article 7
+Data protection a nd da ta security
+Without prejudice to th e p rovisions ad opted p ursuant to D irective 95 /46/EC a nd D irective 
+2002 /58/EC, e ach M ember State shall ensure th at providers of publicly available electronic 
+communications services or of a p ublic communications network respect, as a m inimum, the 
+following da ta security principles with respect to da ta retained in accordance with th is Directive:
+(a) the retained da ta shall be of the same q uality and subject to the same s ecurity and protection a s 
+those data on th e network;
+(b) the da ta shall be subject to appropriate technical and organisational me asures to protect the da ta 
+against accidental or unlawful destruction, accidental loss o r alteration, or unauthorised or 
+unlawful storage, processing, access or disclosure;
+(c) the da ta shall be subject to appropriate technical and organisational me asures to ensure that they 
+can be accessed by specially authorised pe rsonnel only;
+and
+(d) the da ta, except those that have b een accessed and preserved, shall be destroyed at the end of the 
+period of retention.
+ECLI:EU:C:2014 :238 11JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+Article 8
+Storage requirements for retained da ta
+Member States shall ensure that the da ta specified in Article 5 are retained in accordance with th is 
+Directive in such a w ay that the da ta retained and any other necessary information r elating to such 
+data can be transmitted upon r equest to the compe tent authorities without undue delay.
+Article 9
+Supervisory authority
+1. Each M ember State shall designate on e or more public authorities to be responsible for monitoring 
+the application w ithin its territory of the provisions ad opted by th e M ember States pursuant to 
+Article 7 regarding the security of the stored da ta. Those authorities may be the same a uthorities as 
+those referred to in Article 28 o f Directive 95 /46/EC.
+2. The authorities referred to in paragraph 1 shall act with complete independence in carrying out the 
+monitoring referred to in that paragraph.
+…
+Article 11
+Amendment of Directive 2002 /58/EC
+The following paragraph shall be inserted in Article 15 o f Directive 2002 /58/EC:
+“1a.Paragraph 1 shall no t apply to da ta specifically required by [Directive 2006 /24/EC] to be retained 
+for the purposes referred to in Article 1(1) of that Directive.”
+…
+Article 13
+Remedies, liability and pe nalties
+1. Each M ember State shall take th e necessary me asures to ensure th at th e national me asures 
+implementing Ch apter III o f Directive 95 /46/EC providing for judicial remedies, liability and sanctions 
+are fully implemented with respect to the processing of data under this Directive.
+2. Each M ember State shall, in particular, take th e necessary me asures to ensure that any intentional 
+access to, or transfer of, data retained in accordance with th is Directive th at is no t permitted under 
+national law ad opted pursuant to this Directive is punishable by pe nalties, including ad ministrative o r 
+criminal penalties, that are effective, proportionate and dissuasive.’
+12 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+T he actions in the main proceedings and the questions refer red f or a p reliminary ruling
+Case C -293/12
+17 On 11 August 2006 , Digital Rights brought an action b efore the High Court in which it claimed that it 
+owned a m obile phone which had b een registered on 3 June 2006 a nd th at it had u sed th at mobile 
+phone since th at da te. It challenged th e legality of national legislative a nd ad ministrative me asures 
+concerning the retention o f data relating to electronic communications and asked the national court, in 
+particular, to declare the invalidity of Directive 2006 /24 a nd of Part 7 of the Criminal Justice (Terrorist 
+Offences) Act 2005 , which requires telephone communications service providers to retain traffic and 
+location da ta relating to th ose providers for a pe riod specified by law in order to prevent, detect, 
+investigate and prosecute crime a nd safeguard th e security of the State.
+18 The High Court, considering that it was not able to resolve th e questions rai sed relating to national law 
+unless th e validity of Directive 2006 /24 h ad first been examined, decided to stay proceedings and to 
+refer the following questions to the Court for a p reliminary ruling:
+‘1.Is th e restriction on th e rights of the [p]laintiff in respect of its use of mobile telephony ari sing 
+from th e requirements of Articles 3, 4 … a nd 6 of Directive 2006 /24/EC incompatible with 
+[Article 5(4)] TEU in th at it is disproportionate and unnecessary or inappropriate to achieve th e 
+legitimate aims of:
+(a) Ensuring th at certain da ta ar e available for th e purposes of investigation, detection a nd 
+prosecution o f serious crime?
+and/or
+(b) Ensuring the proper functioning of the internal market of the European Union?
+2. Specifically,
+(i) Is Directive 2006 /24 compatible with th e right of citizens to move and reside freely within the 
+territory of the Member States laid d own in Article 21 T FEU?
+(ii) Is D irective 2006 /24 c ompatible with th e right to privacy laid d own in A rticle 7 of the 
+[Charter of Fundamental Rights of the European U nion ( “the Ch arter”)] and A rticle 8 
+ECHR?
+(iii) Is Directive 2006 /24 compatible with th e right to the protection o f personal data laid d own in 
+Article 8 of the Ch arter?
+(iv) Is D irective 2006 /24 c ompatible with th e right t o freedom o f expression l aid d own in 
+Article 11 o f the Ch arter and Article 10 E CHR?
+(v) Is D irective 2006 /24 c ompatible with th e right t o [g]ood [a]dministration l aid d own in 
+Article 41 o f the Ch arter?
+3. To what extent do the Treaties — and specifically the principle of loyal cooperation laid d own in 
+[Article 4(3) TEU] — require a n ational court to inquire into, and assess, the compatibility of the 
+national implementing me asures for [Directive 2006 /24] with th e protections afforded by th e 
+[Charter], including Article 7 thereof (as informed by Article 8 of the ECHR)?’
+ECLI:EU:C:2014 :238 13JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+Case C –594/12
+19 The origin of the request for a p reliminary ruling in Case C-594/12 lies in several actions brought 
+before the Ve rfassungsgerichtshof by the Kärntner Landesregierung and by Mr Seitlinger, Mr Tschohl 
+and 11 128 o ther applicants, respectively, seeking the annulment of Paragraph 102a of the 2003 L aw on 
+telecommunications (Telekommunikationsgesetz 2003 ), which was inserted into that 2003 L aw by the 
+federal law amending it (Bundesgesetz, m it dem da s Telekommunikationsgesetz 2003 — T KG 2003 
+geändert wird, BGBl I, 27 /2011 ) for th e purpose of transposing D irective 2006 /24 i nto Au strian 
+national law. They take th e view, inter alia, that Article 102a of the Telekommunikationsgesetz 2003 
+infringes the fundamental right of individuals to the protection o f their da ta.
+20 The Ve rfassungsgerichtshof wonders, in particular, whether Directive 2006 /24 is compatible with th e 
+Charter in so far as it allows the storing of many types of data in relation t o an unlimited number of 
+persons for a l ong time. The Ve rfassungsgerichtshof takes the view th at the retention o f data affects 
+almost exclusively pe rsons whose conduct in no w ay justifies the retention o f data relating to th em. 
+Those pe rsons are exposed to a g reater risk that authorities will investigate the da ta relating to them, 
+become a cquainted with th e content of those da ta, find out about their private lives and use those 
+data for m ultiple purposes, having regard i n particular to th e unquantifiable number of pe rsons 
+having access to the da ta for a m inimum pe riod of six months. According to the referring court, there 
+are doubts as to whether that dir ective is able to achieve th e objectives which it pursues and as to the 
+proportionality of the interference with th e fundamental rights concerned.
+21 In th ose circumstances th e Ve rfassungsgerichtshof decided to stay proceedings and to refer th e 
+following questions to the Court for a p reliminary ruling:
+‘1.Concerning the validity of acts of institutions of the European Union:
+Are Articles 3 to 9 of [Directive 2006 /24] compatible with A rticles 7, 8 a nd 11 o f the [Charter]?
+2. Concerning the interpretation o f the Treaties:
+(a) In th e light o f the explanations relating to Article 8 of the Ch arter, which, according to 
+Article 52(7) of th e Ch arter, were dra wn up as a w ay of providing guidance in th e 
+interpretation o f th e Ch arter a nd t o w hich r egard m ust b e g iven b y th e 
+Verfassungsgerichtshof, must [Directive 95 /46] and Regulation ( EC) No 45/2001 o f th e 
+European Parliament and of the Council [of 18 December 2000 ] on th e protection o f 
+individuals with regard t o th e processing of personal data by th e Community institutions 
+and bodies and on th e free m oveme nt of such da ta [OJ 2001 L 8, p. 1] be taken into 
+account, for the purposes of assessing th e pe rmissibility of interference, as being of equal 
+standing to the conditions under Article 8(2) and Article 52(1) of the Ch arter?
+(b) What is th e relationship between “Union l aw”, as referred to in th e final sentence of 
+Article 52(3) of the Ch arter, and the dir ectives in the field of the law on da ta protection?
+(c) In view of the fact that [Directive 95 /26] and Regulation … N o 45/2001 c ontain conditions 
+and restrictions with a v iew to safeguarding the fundamental right to da ta protection u nder 
+the Ch arter, must amendments resulting from s ubsequent secondary law b e taken into 
+account for the purpose of interpreting Article 8 of the Ch arter?
+(d) Having regard t o A rticle 52(4) of the Ch arter, does it follow from th e principle of the 
+preservation o f higher levels of protection i n A rticle 53 o f the Ch arter th at th e limits 
+applicable under the Ch arter in relation t o pe rmissible restrictions must be more narrowly 
+circumscribed by secondary law?
+14 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+(e) Having regard t o Article 52(3) of the Ch arter, the fifth paragraph in the preamble thereto and 
+the explanations in relation t o A rticle 7 of the Ch arter, according to w hich th e rights 
+guaranteed in th at article correspond to th ose guaranteed by Article 8 of the [ECHR], can 
+assistance be derived from th e case-law of the European Court of Human Rights for the 
+purpose of interpreting Article 8 of the Ch arter such as to influence th e interpretation o f 
+that latter article?’
+22 By decision o f the President of the Court of 11 June 2013 , Cases C-293/12 a nd C-594/12 w ere joined 
+for the purposes of the oral procedure and the judgment.
+Consideration of the questions refer red
+The second question, parts (b) to (d), in Ca se C -293/12 a nd the first question in Ca se C -594/12
+23 By the second question, parts (b) to (d), in Case C-293/12 a nd th e first question in Case C-594/12, 
+which should be examined together, the referring courts are essentially asking the Court to examine 
+the validity of Directive 2006 /24 in the light of Articles 7, 8 a nd 11 o f the Ch arter.
+The relevance of Articles 7, 8 a nd 11 o f the Ch arter with regard t o th e question o f the validity of 
+Directive 2006 /24
+24 It follows from A rticle 1 and recitals 4, 5, 7 t o 11, 21 a nd 22 o f Directive 2006 /24 th at the main 
+objective o f that dir ective is to harmonise M ember States’ provisions concerning th e retention, by 
+providers of publicly available electronic communications services or of public communications 
+networks, of certain da ta which are generated or processed by them, in order to ensure that the da ta 
+are available for the purpose of the prevention, investigation, detection a nd prosecution o f serious 
+crime, such as organised crime a nd terrorism, in compliance with th e rights laid d own in Articles 7 
+and 8 of the Ch arter.
+25 The obligation, under Article 3 of Directive 2006 /24, on p roviders of publicly available electronic 
+communications services or of public communications networks to retain th e da ta listed in Article 5 
+of the dir ective for the purpose of making th em a ccessible, if necessary, to th e compe tent national 
+authorities rai ses questions relating to respect for private life and communications under Article 7 of 
+the Ch arter, the protection o f personal data under Article 8 of the Ch arter and respect for freedom of 
+expression u nder Article 11 o f the Ch arter.
+26 In th at regard, it should be observed th at the da ta which providers of publicly available electronic 
+communications services or of public communications networks m ust retain, pursuant to Articles 3 
+and 5 o f D irective 2006 /24, include da ta n ecessary to trace and id entify th e source of a 
+communication a nd its destination, to identify the da te, time, duration a nd type o f a c ommunication, 
+to id entify users’ communication e quipme nt, and to id entify th e location o f mobile communication 
+equipme nt, da ta which consist, inter alia, of the name a nd addr ess of the subscriber or registered user, 
+the calling telephone number, the number called and an IP addr ess for Internet services. Those da ta 
+make i t possible, in particular, to kno w th e id entity of the pe rson w ith w hom a s ubscriber or 
+registered user has communicated and by what me ans, and to identify the time o f the communication 
+as well as the place from w hich th at communication t ook place. They also make it possible to kno w 
+the frequency of the communications of the subscriber or registered user with certain pe rsons during 
+a given pe riod.
+ECLI:EU:C:2014 :238 15JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+27 Those da ta, taken as a w hole, may allow ve ry precise conclusions to be dra wn concerning the private 
+lives of the pe rsons whose da ta has been retained, such as the habits of eve ryday life, permanent or 
+temp orary places of residence, dai ly or other m oveme nts, the activities carried out, th e social 
+relationships of those persons and the social environments frequented by them.
+28 In such circumstances, eve n th ough, as is apparent from A rticle 1(2) and Article 5(2) of Directive 
+2006 /24, the dir ective d oes no t pe rmit the retention o f the content of the communication o r of 
+information c onsulted using an electronic communications network, it is no t inconceivable that the 
+retention o f the da ta in question m ight h ave an effect on th e use, by subscribers or registered users, 
+of the me ans of communication c overed by that dir ective and, consequently, on th eir exercise of the 
+freedom of expression g uaranteed by Article 11 o f the Ch arter.
+29 The retention o f data for the purpose of possible access to them b y the compe tent national authorities, 
+as provided for by Directive 2006 /24, directly and specifically affects private life and, consequently, the 
+rights guaranteed by Article 7 of the Ch arter. Furthermore, such a r etention o f data also falls under 
+Article 8 of the Ch arter because it constitutes the processing of personal data within th e me aning of 
+that article and, therefore, necessarily has to satisfy the da ta protection r equirements ari sing from th at 
+article (Cases C -92/09 a nd C-93/09 V olker und M arkus Schecke a nd Ei fert EU:C:2010 :662, 
+paragraph 47).
+30 Whereas the references for a p reliminary ruling in the present cases rai se, in particular, the question o f 
+principle as to whether or no t, in th e light o f Article 7 of the Ch arter, the da ta of subscribers and 
+registered users may be retained, they also concern th e question o f principle as to whether Directive 
+2006 /24 mee ts the requirements for the protection o f pe rsonal data ari sing from A rticle 8 of the 
+Charter.
+31 In the light of the foregoing considerations, it is appropriate, for the purposes of answering the second 
+question, parts (b) to (d), in Case C-293/12 a nd th e first question in Case C-594/12, to examine the 
+validity of the dir ective in the light of Articles 7 and 8 of the Ch arter.
+Interference with th e rights laid d own in Articles 7 and 8 of the Ch arter
+32 By requiring the retention o f the da ta listed in Article 5(1) of Directive 2006 /24 a nd by allowing the 
+compe tent national authorities to access th ose da ta, Directive 2006 /24, as the Advocate General has 
+pointed out, in particular, in paragraphs 39 a nd 40 o f his Opinion, derogates from th e system o f 
+protection o f the right to privacy established by Directives 95 /46 a nd 2002 /58 w ith regard t o th e 
+processing of personal data in the electronic communications sector, directives which provided for the 
+confidentiality of communications and of traffic da ta as well as the obligation t o erase or make th ose 
+data anonymous where th ey ar e no l onger needed for th e purpose of th e transmission o f a 
+communication, unless th ey are necessary for billing purposes and on ly for as long as so necessary.
+33 To establish th e existence of an interference with th e fundamental right to privacy, it does no t matter 
+whether the information on th e private lives concerned is sensitive o r whether the pe rsons concerned 
+have b een inconvenienced in any way (see, to th at effect, Cases C-465/00, C-138/01 a nd C-139/01 
+Österreichischer Ru ndfunk and Others EU:C:2003 :294, paragraph 75).
+34 As a r esult, th e obligation imposed by Articles 3 and 6 of Directive 2006 /24 on p roviders of publicly 
+available electronic communications services or of public communications networks to retain, for a 
+certain pe riod, data relating to a pe rson’s private life and to his communications, such as th ose 
+referred to in Article 5 of the dir ective, constitutes in itself an interference with th e rights guaranteed 
+by Article 7 of the Ch arter.
+16 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+35 Furthermore, the access o f the compe tent national authorities to th e da ta constitutes a f urther 
+interference with th at fundamental right (see, as regards Article 8 of the ECHR, Eur. Court H.R., 
+Leander v. Sweden, 26 March 1987 , § 48 , Series A no 116; Rotaru v. Romania [G C], no. 28341 /95, § 
+46, ECHR 2000 -V; and W eber and Saravia v. Germany (dec.), no. 54934 /00, § 79 , ECHR 2006 -XI). 
+Accordingly, Articles 4 and 8 of Directive 2006 /24 laying down rules relating to th e access o f the 
+compe tent national authorities to the data also constitute an interference with th e rights guaranteed by 
+Article 7 of the Ch arter.
+36 Likewise, Directive 2006 /24 c onstitutes an interference with th e fundamental right to the protection o f 
+personal data guaranteed by Article 8 of the Ch arter because it provides for the processing of personal 
+data.
+37 It must be stated th at the interference caused by Directive 2006 /24 w ith th e fundamental rights laid 
+down in A rticles 7 and 8 of the Ch arter is, as th e Advocate G eneral has also pointed out, in 
+particular, in paragraphs 77 a nd 80 o f his Opinion, wide-ranging, and it must be considered to be 
+particularly serious. Furthermore, as the Advocate General has pointed out in paragraphs 52 a nd 72 o f 
+his Opinion, the fact that data are retained and subsequently used without the subscriber or registered 
+user being informed is likely to generate in th e minds of the pe rsons concerned th e feeling that their 
+private lives are the subject of constant surveillance.
+Justification o f the interference with th e rights guaranteed by Articles 7 and 8 of the Ch arter
+38 Article 52(1) of the Ch arter provides that any limitation on th e exercise of the rights and freedoms laid 
+down by the Ch arter must be provided for by law, respect their essence and, subject to the principle of 
+proportionality, limitations may be made to th ose rights and freedoms on ly if they are necessary and 
+genuinely mee t objectives of general interest recognised by th e Union o r the need to protect the 
+rights and freedoms of others.
+39 So far as concerns the essence of the fundamental right to privacy and th e other rights laid d own in 
+Article 7 of the Ch arter, it must be held that, eve n th ough th e retention o f data required by Directive 
+2006 /24 c onstitutes a p articularly serious interference with th ose rights, it is no t such as to ad versely 
+affect the essence of those rights given th at, as follows from A rticle 1(2) of the dir ective, the dir ective 
+does no t pe rmit the acquisition o f kno wledge of the content of the electronic communications as 
+such.
+40 Nor is that retention o f data such as to ad versely affect the essence of the fundamental right to th e 
+protection o f pe rsonal da ta enshrined in A rticle 8 of the Ch arter, because Article 7 of Directive 
+2006 /24 p rovides, in relation t o da ta protection a nd da ta security, that, w ithout prejudice to th e 
+provisions ad opted pursuant to Directives 95 /46 a nd 2002 /58, certain principles of data protection 
+and da ta security m ust be respected by providers of publicly available electronic communications 
+services or of public communications networks. According to th ose principles, Member States are to 
+ensure th at appropriate technical and organisational me asures ar e ad opted against accidental or 
+unlawful destruction, accidental loss or alteration o f the data.
+41 As regards the question o f whether that interference satisfies an objective o f general interest, it should 
+be observed th at, whilst Directive 2006 /24 ai ms to harmonise M ember States’ provisions concerning 
+the obligations of those providers with respect to the retention o f certain da ta which are generated or 
+processed by them, the material objective o f that dir ective is, as follows from A rticle 1(1) thereof, to 
+ensure that the da ta are available for the purpose of the investigation, detection a nd prosecution o f 
+serious crime, as defined by each M ember State in its national law. The material objective o f that 
+directive is, therefore, to contribute to th e fight against serious crime a nd th us, ultimately, to public 
+security.
+ECLI:EU:C:2014 :238 17JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+42 It is apparent from th e case-law of the Court that the fight against international terrorism in order to 
+maintain international peace and security constitutes an objective of general interest (see, to that effect, 
+Cases C-402/05 P and C-415/05 P Kadi and Al Barakaat International Foundation v C ouncil and 
+Comm ission EU:C:2008 :461, paragraph 363, and Cases C-539/10 P and C-550/10 P Al-Aqsa v C ouncil 
+EU:C:2012 :711, paragraph 130). The same i s true of the fight against serious crime i n order to ensure 
+public security (see, to th at effect, Case C-145/09 T sakouridis EU:C:2010 :708, paragraphs 46 a nd 47). 
+Furthermore, it should be no ted, in th is respect, th at Article 6 of the Ch arter lays down th e right o f 
+any person no t only to liberty, but also to security.
+43 In th is respect, it is apparent from recital 7 in th e preamble to Directive 2006 /24 th at, because of the 
+significant growth in th e possibilities afforded by electronic communications, the Justice and Home 
+Affairs C ouncil of 19 December 2002 c oncluded th at da ta relating to th e use of electronic 
+communications are particularly important and therefore a v aluable tool in th e prevention o f offences 
+and the fight against crime, in particular organised crime.
+44 It must therefore be held that the retention o f data for the purpose of allowing the compe tent national 
+authorities to have p ossible access to th ose da ta, as required by Directive 2006 /24, genuinely satisfies 
+an objective of general interest.
+45 In those circumstances, it is necessary to verify the proportionality of the interference found to exist.
+46 In th at regard, according to the settled case-law of the Court, the principle of proportionality requires 
+that acts of the EU institutions be appropriate for attaining th e legitimate objectives pursued by the 
+legislation a t issue and do no t exceed th e limits of what is appropriate and necessary in order to 
+achieve th ose o bjectives (see, to th at effect, C ase C -343/09 A fton C hemical EU:C:2010 :419, 
+paragraph 45; Volker und M arkus Schecke and Ei fert EU:C:2010 :662, paragraph 74; Cases C-581/10 
+and C-629/10 N elson and O thers EU:C:2012 :657, paragraph 71; Case C -283/11 Sk y Ö sterreich 
+EU:C:2013 :28, paragraph 50; and Case C-101/12 S chaible EU:C:2013 :661, paragraph 29).
+47 With r egard t o judicial review o f compliance w ith th ose conditions, where interferences with 
+fundamental rights are at issue, the extent of the EU legislature’s discretion m ay prove to be limited, 
+depending on a n umber of factors, including, in particular, the area concerned, the nature of the right 
+at issue guaranteed by th e Ch arter, the nature and seriousness o f the interference and th e object 
+pursued by th e interference (see, by analogy, as regards Article 8 of the ECHR, Eur. Court H.R., 
+S. and M arper v. the United K ingdom [G C], nos. 30562 /04 a nd 30566 /04, § 102 , ECHR 2008 -V).
+48 In the present case, in view of the important role played by the protection o f personal data in the light 
+of the fundamental right to respect for private life and th e extent and seriousness of the interference 
+with th at right caused by Directive 2006 /24, the EU legislature’s discretion is reduced, with th e result 
+that review of that discretion s hould be strict.
+49 As regards the question o f whether the retention o f data is appropriate for attaining th e objective 
+pursued by Directive 2006 /24, it must be held th at, having regard t o th e growing importance of 
+means of electronic communication, data which must be retained pursuant to that dir ective allow th e 
+national authorities which are compe tent for criminal prosecutions to have addi tional opportunities to 
+shed light on s erious crime a nd, in th is respect, th ey ar e th erefore a v aluable tool for criminal 
+investigations. Consequently, the retention o f such da ta m ay be considered to be appropriate for 
+attaining the objective p ursued by that dir ective.
+50 That assessment cannot be called into question b y the fact relied upon in particular by M r Tschohl 
+and M r Seitlinger and by the Portuguese Government in th eir written observations submitted to th e 
+Court that there are several me thods of electronic communication w hich do no t fall within th e scope 
+of Directive 2006 /24 o r which allow anonymous communication. Wh ilst, ad mittedly, that fact is such
+18 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+ as to limit the ability of the da ta retention me asure to attain th e objective p ursued, it is no t, however, 
+such as to make th at me asure inappropriate, as the Advocate General has pointed out in paragraph 137 
+of his Opinion.
+51 As regards the necessity for the retention o f data required by Directive 2006 /24, it must be held th at 
+the fight against serious crime, in particular against organised crime a nd terrorism, is indeed of the 
+utmost importance in order to ensure public security and its effectiveness m ay depend to a g reat 
+extent on th e use of modern investigation t echniques. However, such an objective o f general interest, 
+however fundamental it may be, does no t, in itself, justify a r etention me asure such as that established 
+by Directive 2006 /24 b eing considered to be necessary for the purpose of that fight.
+52 So far as concerns the right to respect for private life, the protection o f that fundamental right requires, 
+according to the Court’s settled case-law, in any eve nt, th at derogations and limitations in relation t o 
+the protection o f personal data must apply on ly in so far as is strictly necessary (Case C-473/12 IPI 
+EU:C:2013 :715, paragraph 39 a nd the case-law cited).
+53 In th at regard, it should be no ted th at the protection o f pe rsonal data resulting from th e explicit 
+obligation laid d own in Article 8(1) of the Ch arter is especially important for the right to respect for 
+private life enshrined in Article 7 of the Ch arter.
+54 Consequently, the EU legislation in question m ust lay down clear and precise rules governing the scope 
+and application o f the me asure in question a nd imposing m inimum safeguards so th at the pe rsons 
+whose da ta have b een retained have s ufficient guarantees to effectively protect their pe rsonal data 
+against the risk of abuse and against any unlawful access and use of that data (see, by analogy, as 
+regards Article 8 of the ECHR, Eur. Court H.R., Liberty and Others v. the United K ingdom, 1 July 
+2008 , no. 58243 /00, § 62 a nd 63; Rotaru v. Romania, § 57 t o 59, and S. and M arper v. the United 
+Kingdom, § 99 ).
+55 The need for such safeguards is all the greater where, as laid d own in Directive 2006 /24, personal data 
+are subjected to automatic processing and where there is a s ignificant risk of unlawful access to those 
+data (see, by analogy, as regards Article 8 of the ECHR, S. and M arper v. the United K ingdom, § 103 , 
+and M . K. v. France, 18 April 2013 , no. 19522 /09, § 35 ).
+56 As for the question o f whether the interference caused by Directive 2006 /24 is limited to what is 
+strictly necessary, it should be observed th at, in accordance with A rticle 3 read in conjunction w ith 
+Article 5(1) of that dir ective, the dir ective requires the retention o f all traffic da ta concerning fixed 
+telephony, mobile telephony, Internet access, Internet e-mail and Internet telephony. It therefore 
+applies to all me ans of electronic communication, the use of which is very widespread a nd of growing 
+importance in pe ople’s eve ryday lives. Furthermore, in accordance with A rticle 3 of Directive 2006 /24, 
+the dir ective c overs all subscribers and registered users. It therefore entails an interference with th e 
+fundamental rights of practically the entire European population.
+57 In th is respect, it must be no ted, first, th at Directive 2006 /24 c overs, in a g eneralised m anner, all 
+persons and all me ans of electronic communication a s w ell as all traffic da ta w ithout any 
+differentiation, limitation o r exception b eing m ade in th e light o f the objective o f fighting against 
+serious crime.
+58 Directive 2006 /24 a ffects, in a c omprehensive m anner, all pe rsons using electronic communications 
+services, but without the pe rsons whose da ta are retained being, eve n indirectly, in a s ituation w hich 
+is liable to give ri se to criminal prosecutions. It therefore applies eve n to pe rsons for whom th ere is 
+no ev idence capable of suggesting th at their conduct might h ave a l ink, eve n an indirect or remote 
+one, with serious crime. Furthermore, it does no t provide for any exception, with th e result that it 
+applies eve n to pe rsons whose communications are subject, according to rules of national law, to th e 
+obligation o f professional secrecy.
+ECLI:EU:C:2014 :238 19JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+59 Moreover, whilst seeking to contribute to th e fight against serious crime, Directive 2006 /24 d oes no t 
+require any relationship between th e da ta whose retention i s provided for and a th reat to public 
+security and, in particular, it is no t restricted to a r etention i n relation ( i) to da ta pe rtaining to a 
+particular time pe riod and/or a p articular geographical zone and/or to a c ircle of particular pe rsons 
+likely to be involved, in on e way or another, in a s erious crime, or (ii) to pe rsons who could, for other 
+reasons, contribute, by th e retention o f their da ta, to th e prevention, detection o r prosecution o f 
+serious offences.
+60 Secondly, not only is there a g eneral absence of limits in Directive 2006 /24 b ut Directive 2006 /24 a lso 
+fails to lay down any objective c riterion b y which to determine th e limits of the access o f the 
+compe tent national authorities to th e da ta and th eir subsequent use for the purposes of prevention, 
+detection o r criminal prosecutions concerning offences that, in view of the extent and seriousness of 
+the interference with th e fundamental rights enshrined in Articles 7 and 8 of the Ch arter, may be 
+considered to be sufficiently serious to justify such an interference. On the contrary, Directive 2006 /24 
+simply refers, in Article 1(1), in a g eneral manner to serious crime, as defined by each M ember State in 
+its national law.
+61 Furthermore, Directive 2006 /24 d oes no t contain substantive and procedural conditions relating to the 
+access of the compe tent national authorities to th e da ta and to th eir subsequent use. Article 4 of the 
+directive, which governs th e access o f those authorities to th e da ta retained, does no t expressly 
+provide that that access and th e subsequent use of the da ta in question m ust be strictly restricted to 
+the purpose of preventing and detecting precisely defined serious offences or of conducting criminal 
+prosecutions relating thereto; it me rely provides that each M ember State is to define the procedures 
+to be followed and th e conditions to be fulfilled in order to gain access to th e retained da ta in 
+accordance with necessity and proportionality requirements.
+62 In particular, Directive 2006 /24 d oes no t lay down any objective c riterion b y which th e number of 
+persons authorised to access and subsequently use th e da ta retained is limited to what is strictly 
+necessary in th e light o f the objective p ursued. Above a ll, the access b y th e compe tent national 
+authorities to the da ta retained is no t made dependent on a p rior review carried out by a c ourt or by 
+an independent administrative b ody whose decision s eeks to limit access to th e da ta and th eir use to 
+what is strictly necessary for the purpose of attaining th e objective p ursued and which intervenes 
+following a r easoned request of those authorities submitted within th e framework of procedures of 
+prevention, detection o r criminal prosecutions. Nor does it lay down a s pecific obligation on M ember 
+States designed to establish such limits.
+63 Thirdly, so far as concerns the data retention pe riod, Article 6 of Directive 2006 /24 requires that those 
+data be retained for a pe riod of at least six months, without any distinction b eing made between th e 
+categories of data set out in Article 5 of that dir ective on th e basis of their possible usefulness for the 
+purposes of the objective p ursued or according to the persons concerned.
+64 Furthermore, that period is set at between a m inimum of 6 m onths and a m aximum of 24 m onths, but 
+it is no t stated that the determination o f the pe riod of retention m ust be based on o bjective criteria in 
+order to ensure that it is limited to what is strictly necessary.
+65 It follows from th e above th at Directive 2006 /24 d oes no t lay down clear and precise rules governing 
+the extent of the interference with th e fundamental rights enshrined in A rticles 7 and 8 of the 
+Charter. It must therefore be held th at Directive 2006 /24 e ntails a w ide-ranging and particularly 
+serious interference with th ose fundamental rights in th e legal order of the EU, without such an 
+interference being precisely circumscribed by provisions to ensure that it is actually limited to what is 
+strictly necessary.
+20 ECLI:EU:C:2014 :238JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+66 Moreover, as far a s concerns the rules relating to th e security and protection o f da ta retained by 
+providers of publicly available electronic communications services or of public communications 
+networks, it must be held th at Directive 2006 /24 d oes no t provide for sufficient safeguards, as 
+required by Article 8 of the Ch arter, to ensure effective p rotection o f the data retained against the risk 
+of abuse and against any unlawful access and use of that data. In th e first place, Article 7 of Directive 
+2006 /24 d oes no t lay down rules which are specific and ada pted to (i) the vast quantity of data whose 
+retention is required by that dir ective, (ii) the sensitive n ature of that data and (iii) the risk of unlawful 
+access to that data, rules which would serve, in particular, to govern the protection a nd security of the 
+data in question in a c lear and strict manner in order to ensure their full integrity and confidentiality. 
+Furthermore, a s pecific obligation on M ember States to establish such rules has also no t been laid 
+down.
+67 Article 7 of Directive 2006 /24, read in conjunction w ith A rticle 4(1) of Directive 2002 /58 a nd th e 
+second subparagraph of Article 17(1) of Directive 95 /46, does no t ensure that a p articularly high level 
+of protection a nd security is applied by th ose providers by me ans of technical and organisational 
+measures, but permits those providers in particular to have regard t o economic considerations when 
+determining th e level of security which th ey apply, as regards th e costs of implementing security 
+measures. In particular, Directive 2006 /24 d oes no t ensure the irr eversible destruction o f the da ta at 
+the end of the data retention pe riod.
+68 In th e second place, it should be add ed that that dir ective d oes no t require the da ta in question to be 
+retained within th e European Union, with th e result that it cannot be held th at the control, explicitly 
+required by A rticle 8(3) of th e Ch arter, by an independent authority of compliance w ith th e 
+requirements of protection a nd security, as referred to in th e two previous paragraphs, is fully 
+ensured. Su ch a c ontrol, carried out on th e basis of EU law, is an essential component of the 
+protection o f individuals with r egard t o th e processing of pe rsonal da ta (see, to th at effect, Case 
+C-614/10 C omm ission v A ustria EU:C:2012 :631, paragraph 37).
+69 Having regard t o all the foregoing considerations, it must be held that, by ad opting Directive 2006 /24, 
+the EU legislature has exceeded the limits imposed by compliance with th e principle of proportionality 
+in the light of Articles 7, 8 a nd 52(1) of the Ch arter.
+70 In th ose circumstances, there is no n eed to examine the validity of Directive 2006 /24 in th e light o f 
+Article 11 o f the Ch arter.
+71 Consequently, the answer to th e second question, parts (b) to (d), in Case C-293/12 a nd th e first 
+question in Case C-594/12 is that Directive 2006 /24 is invalid.
+The first question and the second question, parts (a) and (e), and the third question in Ca se C -293/12 
+and the second question in Ca se C -594/12
+72 It follows from w hat was held in th e previous paragraph th at there is no n eed to answer the first 
+question, the second question, parts (a) and (e), and th e th ird q uestion i n Case C-293/12 o r the 
+second question in Case C-594/12.
+Costs
+73 Since th ese proceedings are, for the parties to th e main proceedings, a s tep in th e action pe nding 
+before th e national courts, the decision on c osts is a m atter for th ose courts. Costs incurred in 
+submitting observations to the Court, other than the costs of those parties, are no t recoverable.
+ECLI:EU:C:2014 :238 21JUDGMENT O F8.4.2014 —JOINEDCASESC-293/12 A ND C-594/12
+DIGITALRIGHTSIRELAND AND OTHERS
+On those grounds, the Court (Grand Ch amber) hereby rules:
+Directive 2 0 0 6 / 2 4 / E C of the European Parliament and of the Council of 1 5 Mar c h 2 0 0 6 o n the 
+retention of data generated o r processed i n connection w ith the provision of publicly available 
+electronic comm unications ser vices or of public comm unications networks and a mending 
+Directive 2 0 0 2 / 5 8 / E C is invalid.
+[Signatures]
