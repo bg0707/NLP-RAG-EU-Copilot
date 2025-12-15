@@ -9,10 +9,11 @@ def retrieval_task_factory(retriever):
     return Task(
         description=(
             "Retrieve the 3-7 most relevant EU legal provisions "
-            "based on the legal issue identified in the previous step."
+            "and RETURN them as JSON."
         ),
-        expected_output="List of relevant EU legal articles with metadata.",
+        expected_output="JSON list of EU legal documents.",
         agent=retrieval_agent,
         tools=[retrieval_tool],
         output_key="retrieved_documents"
     )
+

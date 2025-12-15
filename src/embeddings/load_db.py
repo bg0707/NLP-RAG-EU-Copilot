@@ -1,9 +1,8 @@
 from chromadb import PersistentClient
 
+
+# Load the vector store from the persistent ChromaDB
 def load_vectorstore():
-    """
-    Load the persisted Chroma collection for querying.
-    """
     client = PersistentClient(path="db/chroma")
 
     collection = client.get_collection(

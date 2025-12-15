@@ -1,11 +1,13 @@
 from crewai import LLM
 
-# define the LLM configuration
-# we use Groq Llama 3.3 70B Versatile 
+# define the LLM for the crew
+# this uses a fine-tuned GPT-4.1-mini model
+# we tried to do some fine tunning to make it better at legal tasks
+# still needs more work though
 def get_llm():
     return LLM(
-        model="groq/llama-3.3-70b-versatile",
+        model="ft:gpt-4.1-mini-2025-04-14:personal:legal-rag-v1:CmjvnDy0",
         temperature=0.0,
-        max_tokens=512,       
+        max_tokens=512,
         top_p=1.0
     )

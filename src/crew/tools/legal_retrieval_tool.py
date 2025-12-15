@@ -1,6 +1,8 @@
 from crewai.tools import BaseTool
 from pydantic import PrivateAttr
 
+# define the legal retrieval tool
+# This tool uses the retriever from the RAG module
 class LegalRetrievalTool(BaseTool):
     name: str = "eu_legal_retriever"
     description: str = (

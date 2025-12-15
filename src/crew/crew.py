@@ -7,24 +7,25 @@ from src.crew.tasks.interpretation_task import interpretation_task
 from src.crew.tasks.retrieval_task import retrieval_task_factory
 from src.crew.tasks.reasoning_task import reasoning_task
 from src.crew.tasks.verification_task import verification_task
-from src.embeddings.embedder import get_embedding_model
-from src.rag.retriever import LegalRetriever
 
 
-def build_crew(vectorstore):
-    embedder = get_embedding_model()
-    retriever = LegalRetriever(vectorstore, embedder)
 
-    # Instantiate tasks
+# build the crew with task dependencies
+def build_crew(retriever) -> Crew:
+
+    # Define tasks
     interpretation = interpretation_task
-    retrieval = retrieval_task_factory(retriever)
+    retrieval = retrieval_task_factory(retriever)  
     reasoning = reasoning_task
     verification = verification_task
 
+    # Set task dependencies
     retrieval.context = [interpretation]
     reasoning.context = [retrieval]
     verification.context = [reasoning, retrieval]
 
+    # Create the crew
+    # Sequential process
     crew = Crew(
         agents=[
             interpretation_agent,
@@ -41,6 +42,5 @@ def build_crew(vectorstore):
         process=Process.sequential,
         verbose=True
     )
-
 
     return crew
