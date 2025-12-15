@@ -3,20 +3,23 @@ import uuid
 from sentence_transformers import SentenceTransformer
 
 
-_MODEL_NAME = "sentence-transformers/all-mpnet-base-v2"
+# Name of the embedding model we use for transforming text into vectors
+# This model works well for semantic similarity
+model_name = "sentence-transformers/all-mpnet-base-v2"
+
+# Global variable to store the model instance
+# This is used to avoid loading the model multiple times
 _model = None
 
 def get_embedding_model():
-    """
-    Returns a singleton SentenceTransformer model
-    for runtime query embedding.
-    """
+
     global _model
     if _model is None:
-        _model = SentenceTransformer(_MODEL_NAME)
+        _model = SentenceTransformer(model_name)
     return _model
 
 
+# load the chunks from a JSON file
 def load_chunks(path):
     texts = []
     metadatas = []
@@ -25,27 +28,24 @@ def load_chunks(path):
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f) 
 
-    if not isinstance(data, list):
-        raise ValueError("Expected a JSON array of chunk objects")
-
-    for obj in data:
-        unique_id = f'{obj["chunk_id"]}_{uuid.uuid4().hex}'
+    for object in data:
+        unique_id = f'{object["chunk_id"]}_{uuid.uuid4().hex}'
 
         ids.append(unique_id)
-        texts.append(obj["article_text"])
+        texts.append(object["article_text"])
 
-        metadata = {k: obj[k] for k in obj if k != "article_text"}
+        metadata = {k: object[k] for k in object if k != "article_text"}
         metadatas.append(metadata)
 
     return texts, metadatas, ids
 
 
-
+# embed the chunks using the specified model
 def embed_chunks(
-    model_name=_MODEL_NAME,
+    model_name=model_name,
     chunk_path="data/processed/all_chunks_combined.json"
 ):
-    print("Loading embedding model:", model_name)
+    print("Loading embedding model: ", model_name)
     model = SentenceTransformer(model_name)
 
     print("Loading chunks...")

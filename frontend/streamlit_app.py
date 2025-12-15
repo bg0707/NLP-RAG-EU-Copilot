@@ -1,10 +1,20 @@
+import os
 import streamlit as st
+import sys 
+import re 
 from chromadb import PersistentClient
+from dotenv import load_dotenv  
+
 from src.crew.crew import build_crew
+from src.rag.retriever import LegalRetriever
+from src.embeddings.embedder import get_embedding_model
+
+# Try to load the key from .env file
+load_dotenv()
 
 st.set_page_config(
     page_title="EU Legal Copilot",
-    layout="centered"
+    layout="wide"
 )
 
 st.title("EU Legal Copilot")
@@ -13,13 +23,68 @@ st.caption(
     "based on official legal texts (e.g. GDPR)."
 )
 
+# Create a sidebar for API key input
+with st.sidebar:
+    st.header("Configuration")
+    
+    # Check if API key exists in env
+    env_api_key = os.getenv("OPENAI_API_KEY")
+    
+    if env_api_key:
+        st.success("✅ API Key loaded from environment")
+        st.caption("Using API key from `.env` file")
+        api_key = env_api_key
+    else:
+        api_key = st.text_input(
+            "OpenAI API Key",
+            type="password",
+            help="Enter your OpenAI API key. Get one at https://platform.openai.com/api-keys",
+            placeholder="sk-..."
+        )
+        
+        if api_key:
+            os.environ["OPENAI_API_KEY"] = api_key
+            st.success("✅ API Key configured!")
+        else:
+            st.warning("⚠️ Please enter your OpenAI API key to use the assistant.")
+    
+    st.divider()
+    
+    st.markdown("""
+    ### About
+    This legal assistant uses:
+    - **RAG** (Retrieval Augmented Generation)
+    - **Multi-agent reasoning** with CrewAI
+    - **Official EU legal texts** (GDPR, etc.)
+    
+    ### Privacy
+    - Your API key is not stored
+    - Queries are processed via OpenAI
+    - Legal texts are stored locally
+    """)
+
+
 @st.cache_resource
 def load_crew():
     client = PersistentClient(path="db/chroma")
     vectorstore = client.get_or_create_collection("eu_law_articles")
-    return build_crew(vectorstore)
 
-crew = load_crew()
+    retriever = LegalRetriever(
+        collection=vectorstore,
+        embedder=get_embedding_model(),
+    )
+
+    return build_crew(
+        retriever=retriever,
+    )
+
+
+# Only load crew if API key is provided
+if api_key:
+    crew = load_crew()
+else:
+    crew = None
+
 
 if "chat_history" not in st.session_state:
     st.session_state.chat_history = []
@@ -27,44 +92,80 @@ if "chat_history" not in st.session_state:
 for turn in st.session_state.chat_history:
     with st.chat_message("user"):
         st.write(turn["question"])
-
     with st.chat_message("assistant"):
         st.write(turn["answer"])
 
 
 user_query = st.chat_input(
-    "Ask a question about EU law (e.g. GDPR, data protection)…"
+    "Ask a question about EU law (e.g. GDPR, data protection)…",
+    disabled=not api_key
+)
+
+st.caption(
+    "💡 **Tip**: This AI assistant may make mistakes. "
+    "Please double-check important information with official legal sources."
 )
 
 
 if user_query:
-    # Show user message immediately
+    if not api_key:
+        st.error("⚠️ Please enter your OpenAI API key in the sidebar to use the assistant.")
+        st.stop()
+    
     with st.chat_message("user"):
         st.write(user_query)
 
-    with st.spinner("Analyzing under EU law…"):
-        try:
-            crew_output = crew.kickoff(inputs={"user_query": user_query})
+    try:
+        with st.chat_message("assistant"):
+            from io import StringIO
+            import contextlib
+            
+            log_buffer = StringIO()
+            
+            with st.spinner("Agents analyzing under EU law..."):
+                with contextlib.redirect_stdout(log_buffer):
+                    crew_output = crew.kickoff(
+                        inputs={"user_query": user_query}
+                    )
+            
+            agent_log = log_buffer.getvalue()
+            clean_log = re.sub(r'\x1B\[[0-9;]*[mK]', '', agent_log)
+            
+            st.markdown("### Legal Analysis")
+            st.subheader("", divider="rainbow")
             final_answer = crew_output.raw
+            st.markdown(final_answer)
+            
+            st.divider() 
+            st.caption(
+                "⚠️ **Important**: This AI-generated analysis may contain errors or omissions. "
+                "Always verify legal information with official sources and consult a qualified "
+                "legal professional for advice specific to your situation. "
+                "This response is generated using retrieved EU legal texts "
+                "and structured legal reasoning (interpretation → retrieval → application → verification)."
+            )
 
-            # Store in history
+            if clean_log.strip():
+                with st.expander("**Agent Reasoning Process** (click to view detailed execution)", expanded=False):
+                    st.markdown("*This shows the step-by-step reasoning of the AI agents as they analyzed your query:*")
+                    st.markdown("")  
+        
+                    # Process the log to add extra spacing between sections
+                    formatted_log = clean_log.replace("🤖 Agent Started", "\n\n🤖 Agent Started")
+                    formatted_log = formatted_log.replace("✅ Agent Final Answer", "\n\n✅ Agent Final Answer")
+                    formatted_log = formatted_log.replace("🔧 Agent Tool Execution", "\n\n🔧 Agent Tool Execution")
+                    formatted_log = formatted_log.replace("Task Completion", "\n\nTask Completion")
+                    formatted_log = formatted_log.replace("╭─", "\n╭─")  
+                    formatted_log = formatted_log.replace("\n\n\n", "\n\n") 
+        
+                    st.code(formatted_log, language="text", line_numbers=False)
+
             st.session_state.chat_history.append({
                 "question": user_query,
                 "answer": final_answer
             })
 
-            # Display assistant answer
-            with st.chat_message("assistant"):
-                st.write(final_answer)
-
-                with st.expander("ℹ️ About this answer"):
-                    st.info(
-                        "This response is generated using retrieved EU legal texts "
-                        "and structured legal reasoning (legal provisions, "
-                        "interpretation, application, conclusion)."
-                    )
-
-        except Exception as e:
-            with st.chat_message("assistant"):
-                st.error("An error occurred while processing your question.")
-                st.exception(e)
+    except Exception as e:
+        with st.chat_message("assistant"):
+            st.error("An error occurred while processing your question.")
+            st.exception(e)

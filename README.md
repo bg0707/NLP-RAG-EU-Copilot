@@ -25,7 +25,29 @@ python -m streamlit run frontend\streamlit_app.py
 > Disclaimer 
 > Don't forget to check if you have the env file
 
+### Mac/Linux 
 
-frontend -> Streamlit 
+#### Create and activate a virtual environment
+```bash
+python3 -m venv venv
 
-app -> Backend 
+```
+
+#### Activate it
+```bash
+source venv/bin/activate
+```
+
+#### Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+#### Run the Streamlit app
+```bash
+python -m streamlit run frontend/streamlit_app.py
+```
+
+> Disclaimer
+
+> Make sure you have a .env file with the required environment variables (e.g. OpenAI API key).
