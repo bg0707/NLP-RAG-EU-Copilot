@@ -1,5 +1,23 @@
 # EU Legal Copilot
 
+<img src="images/demo.png" alt="EU Legal Copilot Demo" width="600">
+
+
+The EU Legal Copilot is an interactive AI-powered assistant designed to support legal reasoning in the context of European Union law. The system helps users explore and understand EU legal questions by combining Retrieval-Augmented Generation (RAG) with a multi-agent reasoning architecture.
+
+Unlike generic legal chatbots, this copilot emphasizes grounded and transparent reasoning. For every user query, the system retrieves relevant legal texts (such as EU regulations, directives, and treaty articles) from EUR-Lex, interprets them, and applies them step by step to the user’s scenario. Each response is explicitly supported by cited legal sources, reducing hallucinations and improving trustworthiness.
+
+🔍 Key Features
+- EU-focused legal assistance based on official EUR-Lex documents
+- Retrieval-Augmented Generation (RAG) to ensure answers are grounded in real legislation
+- Multi-agent workflow, including:
+    - Interpretation of the legal issue
+    - Retrieval of relevant legal provisions
+    - Structured legal reasoning
+    - Verification of correctness and citations
+- Transparent explanations with referenced legal articles
+- Interactive Streamlit interface for asking questions and inspecting results
+
 ## 1. Running the Project
 
 ### Windows 
@@ -48,6 +66,3 @@ pip install -r requirements.txt
 python -m streamlit run frontend/streamlit_app.py
 ```
 
-> Disclaimer
-
-> Make sure you have a .env file with the required environment variables (e.g. OpenAI API key).

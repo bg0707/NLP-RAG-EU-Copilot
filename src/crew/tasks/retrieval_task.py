@@ -1,9 +1,8 @@
 from crewai import Task
-from src.crew.agents.retrieval_agent import retrieval_agent
 from src.crew.tools.legal_retrieval_tool import LegalRetrievalTool
 
 # define the retrieval task factory
-def retrieval_task_factory(retriever):
+def build_retrieval_task(agent, retriever):
     retrieval_tool = LegalRetrievalTool(retriever)
 
     return Task(
@@ -12,8 +11,7 @@ def retrieval_task_factory(retriever):
             "and RETURN them as JSON."
         ),
         expected_output="JSON list of EU legal documents.",
-        agent=retrieval_agent,
+        agent=agent,
         tools=[retrieval_tool],
         output_key="retrieved_documents"
     )
-

@@ -8,6 +8,6 @@ def get_llm():
     return LLM(
         model="ft:gpt-4.1-mini-2025-04-14:personal:legal-rag-v1:CmjvnDy0",
         temperature=0.0,
-        max_tokens=512,
+        max_tokens=1000,
         top_p=1.0
     )

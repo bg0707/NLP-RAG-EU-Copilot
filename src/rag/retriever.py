@@ -7,7 +7,7 @@ class LegalRetriever:
         self.collection = collection
         self.embedder = embedder
 
-    def retrieve(self, query: str, k: int = 5, candidate_pool: int = 20):
+    def retrieve(self, query: str, k: int = 10, candidate_pool: int = 20):
 
         # 1. Embed question
         query_embedding = self.embedder.encode(

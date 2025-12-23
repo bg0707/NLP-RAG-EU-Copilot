@@ -9,6 +9,25 @@ from src.crew.crew import build_crew
 from src.rag.retriever import LegalRetriever
 from src.embeddings.embedder import get_embedding_model
 
+from pathlib import Path
+
+ENV_PATH = Path(".env")
+
+def save_api_key_to_env(api_key: str):
+    lines = []
+
+    if ENV_PATH.exists():
+        lines = ENV_PATH.read_text().splitlines()
+
+    # Remove existing key
+    lines = [l for l in lines if not l.startswith("OPENAI_API_KEY=")]
+
+    # Add new key
+    lines.append(f"OPENAI_API_KEY={api_key}")
+
+    ENV_PATH.write_text("\n".join(lines))
+
+
 # Try to load the key from .env file
 load_dotenv()
 
@@ -43,8 +62,12 @@ with st.sidebar:
         )
         
         if api_key:
-            os.environ["OPENAI_API_KEY"] = api_key
-            st.success("✅ API Key configured!")
+            save_api_key_to_env(api_key)                 # ← persist
+            os.environ["OPENAI_API_KEY"] = api_key       # ← use immediately
+
+            st.success("✅ API Key saved")
+            st.caption("Stored in `.env`. Restart not required for this session.")
+
         else:
             st.warning("⚠️ Please enter your OpenAI API key to use the assistant.")
     
@@ -65,7 +88,8 @@ with st.sidebar:
 
 
 @st.cache_resource
-def load_crew():
+def load_crew(api_key: str):
+    # At this point the key already exists in os.environ
     client = PersistentClient(path="db/chroma")
     vectorstore = client.get_or_create_collection("eu_law_articles")
 
@@ -74,14 +98,12 @@ def load_crew():
         embedder=get_embedding_model(),
     )
 
-    return build_crew(
-        retriever=retriever,
-    )
+    return build_crew(retriever=retriever)
 
 
 # Only load crew if API key is provided
 if api_key:
-    crew = load_crew()
+    crew = load_crew(api_key)
 else:
     crew = None
 
@@ -105,6 +127,19 @@ st.caption(
     "💡 **Tip**: This AI assistant may make mistakes. "
     "Please double-check important information with official legal sources."
 )
+
+def colorize_agent_log(log: str) -> str:
+    replacements = {
+        "Interpretation Agent": "🟦 **Interpretation Agent**",
+        "Retrieval Agent": "🟩 **Retrieval Agent**",
+        "Reasoning Agent": "🟨 **Reasoning Agent**",
+        "Verification Agent": "🟪 **Verification Agent**",
+    }
+
+    for key, value in replacements.items():
+        log = log.replace(key, value)
+
+    return log
 
 
 if user_query:
@@ -151,7 +186,7 @@ if user_query:
                     st.markdown("")  
         
                     # Process the log to add extra spacing between sections
-                    formatted_log = clean_log.replace("🤖 Agent Started", "\n\n🤖 Agent Started")
+                    formatted_log = colorize_agent_log(clean_log)
                     formatted_log = formatted_log.replace("✅ Agent Final Answer", "\n\n✅ Agent Final Answer")
                     formatted_log = formatted_log.replace("🔧 Agent Tool Execution", "\n\n🔧 Agent Tool Execution")
                     formatted_log = formatted_log.replace("Task Completion", "\n\nTask Completion")
